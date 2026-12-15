@@ -3,6 +3,8 @@
 **Hypergraph-Guided Efficient Personal Memory Activation via Hidden-State Utility Scoring for AI PCs**<br>
 Diandong Liu, Jinyao He, and Yongyi Han
 
+For questions about HyperAct, contact the corresponding author, Yongyi Han, at [yongyihan@emails.bjut.edu.cn](mailto:yongyihan@emails.bjut.edu.cn).
+
 > [!NOTE]
 > We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **December 20, 2026, Anywhere on Earth (AoE, UTC-12)**.
 >
