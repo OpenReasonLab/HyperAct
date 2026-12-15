@@ -37,6 +37,8 @@ HyperAct helps a small language model running on a PC find the memories it needs
 2. **Score each candidate.** A lightweight convolutional neural network trained for the local model reads its hidden states to estimate how useful each memory is for the current question.
 3. **Expand the search by one hop.** HyperAct visits the immediate neighbors of the highest-scoring memories, scores the new candidates, and selects the most useful memories that fit the token budget.
 
+A hypergraph's main advantage over a pairwise graph is that a single hyperedge can link many related memory nodes, letting HyperAct use hidden-state utility scores to efficiently select useful memories and skip entire groups of irrelevant nodes.
+
 ## Results
 
 We evaluated four local language models on three adapted benchmarks, LoCoMo+-Act, LongMemEval-Act, and EverMemBench-Act. Across all 12 combinations, HyperAct scored **3.00 percentage points higher** on average than ARTEM while using **51.3% fewer memory tokens** in the final prompt (Table 1).
