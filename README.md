@@ -1,0 +1,38 @@
+# HyperAct
+
+**Hypergraph-Guided Efficient Personal Memory Activation via Hidden-State Utility Scoring for AI PCs**<br>
+Diandong Liu, Jinyao He, and Yongyi Han
+
+> [!NOTE]
+> We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **December 20, 2026, Anywhere on Earth (AoE, UTC-12)**.
+>
+> Thank you for your interest in HyperAct!
+
+## Which memories change the answer?
+
+Imagine asking your assistant to plan your first morning in Tokyo. It remembers the bookstore you saved in Jinbocho and suggests leaving at 9 a.m. But you once mentioned that you prefer to head out after 10 a.m. on vacation. Remembering both details moves the suggested departure to 10:30.
+
+HyperAct helps a small language model running on a PC find the memories it needs to answer a particular question, even when those memories appear in separate conversations.
+
+<details>
+<summary>Figure 1. Explore four examples from the paper</summary>
+
+![Four examples show how a departure preference, a pending quote, a scheduling conflict, and a past quiz change an assistant's advice.](figures/memory-examples.png)
+
+</details>
+
+## How HyperAct works
+
+![HyperAct trains a scorer offline, then uses it to select and expand a set of connected memories for a local language model.](figures/hyperact-overview.png)
+
+*Figure 2. A family's Saturday plans change twice. The final answer reflects the cancellation and explains why the family called off the outing.*
+
+1. **Connect related memories.** A versioned hypergraph links user states, events, intentions, and dependencies as plans change.
+2. **Score each candidate.** A lightweight convolutional neural network trained for the local model reads its hidden states to estimate how useful each memory is for the current question.
+3. **Expand the search by one hop.** HyperAct visits the immediate neighbors of the highest-scoring memories, scores the new candidates, and selects the most useful memories that fit the token budget.
+
+## Results
+
+We evaluated four local language models on three adapted benchmarks, LoCoMo+-Act, LongMemEval-Act, and EverMemBench-Act. Across all 12 combinations, HyperAct scored **3.00 percentage points higher** on average than ARTEM while using **51.3% fewer memory tokens** in the final prompt (Table 1).
+
+The token count covers only the memories passed to the model for answer generation. Scoring each candidate requires a separate forward pass.
