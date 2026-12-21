@@ -7,6 +7,7 @@ Diandong Liu, Jinyao He, and Yongyi Han
 > We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **Christmas Day, December 25, 2026, Anywhere on Earth (AoE, UTC-12)**.
 >
 > Thank you for your interest in HyperAct!
+> We appreciate your patience and wish you all a Merry Christmas in advance!
 
 ## Meeting in Montreal
 
