@@ -4,7 +4,7 @@
 Diandong Liu, Jinyao He, and Yongyi Han
 
 > [!NOTE]
-> We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **December 20, 2026, Anywhere on Earth (AoE, UTC-12)**.
+> We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **Christmas Day, December 25, 2026, Anywhere on Earth (AoE, UTC-12)**.
 >
 > Thank you for your interest in HyperAct!
 
