@@ -9,7 +9,7 @@ Diandong Liu, Jinyao He, and Yongyi Han
 > **Around New Year 2027**, we plan to publish the applicable open-source licenses and explain how to obtain the full training set.
 >
 > Thank you for your interest in HyperAct!
-> We appreciate your patience and wish you all a Merry Christmas in advance! 🎄
+> We appreciate your patience and wish you all a Happy New Year in advance! 🎉
 
 ## Meeting in Montreal
 
