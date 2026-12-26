@@ -1,0 +1,72 @@
+{
+  "question": "Where is my pottery class and what should I bring?",
+  "memories": [
+    {
+      "id": "art:1",
+      "text": "My pottery class meets at Willow Studio.",
+      "speaker": "Maya",
+      "time": "Monday",
+      "order": 1
+    },
+    {
+      "id": "art:2",
+      "text": "The instructor asked us to bring an apron and a towel.",
+      "speaker": "Maya",
+      "time": "Monday",
+      "order": 2
+    },
+    {
+      "id": "art:3",
+      "text": "The cafe next door closes at five.",
+      "speaker": "Leo",
+      "time": "Monday",
+      "order": 3
+    },
+    {
+      "id": "music:1",
+      "text": "My piano lesson starts at nine.",
+      "speaker": "Leo",
+      "time": "Tuesday",
+      "order": 4
+    },
+    {
+      "id": "music:2",
+      "text": "I practice scales every morning.",
+      "speaker": "Maya",
+      "time": "Tuesday",
+      "order": 5
+    },
+    {
+      "id": "trip:1",
+      "text": "Our train to the coast leaves at noon.",
+      "speaker": "Maya",
+      "time": "Friday",
+      "order": 6
+    },
+    {
+      "id": "trip:2",
+      "text": "I have the train tickets on my phone.",
+      "speaker": "Leo",
+      "time": "Friday",
+      "order": 7
+    }
+  ],
+  "tokens": {
+    "art:1": 19,
+    "art:2": 24,
+    "art:3": 20,
+    "music:1": 18,
+    "music:2": 17,
+    "trip:1": 20,
+    "trip:2": 20
+  },
+  "utility": {
+    "art:1": 3.064562,
+    "art:2": 0.213155,
+    "art:3": -0.439266,
+    "music:1": 1.379648,
+    "music:2": -0.975844,
+    "trip:1": -1.912755,
+    "trip:2": -2.546776
+  }
+}

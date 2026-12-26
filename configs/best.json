@@ -1,0 +1,19 @@
+{
+ "context_w": 4,
+ "link_k": 4,
+ "person_k": 4,
+ "topic_max": 10,
+ "edge_weight": {
+  "CONTEXT": 0.5,
+  "LINK": 0.5,
+  "PERSON": 1.0,
+  "TOPIC": 1.0
+ },
+ "rank_k": 20,
+ "k0": 30,
+ "n_seeds": 5,
+ "expand_cap": 10,
+ "recall_weight": 5.0,
+ "max_memories": 20,
+ "token_budget": 2048
+}

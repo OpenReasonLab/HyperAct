@@ -4,7 +4,9 @@
 Diandong Liu, Jinyao He, and Yongyi Han
 
 > [!NOTE]
-> We are preparing the **prompts, datasets, appendix, and experimental parameters**. We will publish all four here by **Christmas Day, December 25, 2026, Anywhere on Earth (AoE, UTC-12)**.
+> We have released **4 of the 5 modules (80%)** in our memory selection experiment. These cover hypergraph construction, retrieval, hidden-state utility scoring, and memory selection. The benchmark evaluation module is still pending. [Try the demo](hyperselect/README.md) with just NumPy.
+>
+> **Around New Year 2027**, we plan to publish the applicable open-source licenses and explain how to obtain the full training set.
 >
 > Thank you for your interest in HyperAct!
 > We appreciate your patience and wish you all a Merry Christmas in advance! 🎄
