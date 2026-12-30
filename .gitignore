@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.env
+/checkpoints/
+/data/
+/models/
+/runs/
+*.safetensors
+/benchmarks/prepared/
+/votes.jsonl
+/scores.json
+/work/
+/trial/
+/experiments/

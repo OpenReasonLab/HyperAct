@@ -1,0 +1,90 @@
+{
+  "status": "final",
+  "source_sha256": "9d62c1751870ddbe250515231bdb0614d2735fd0cc19bca06c78d24004d80cf4",
+  "files": [
+    {
+      "path": "data/core/train.jsonl",
+      "sha256": "a13f0a924ddd8e63f7bebb0cc49588a23f6ede541b98eb66f741f81f4ae68da9",
+      "bytes": 10413153,
+      "rows": 15000
+    },
+    {
+      "path": "data/core/val.jsonl",
+      "sha256": "800c42f1684ed8f2edba6b456058cdb8e8a30e85284165463dcc0791c7076f2d",
+      "bytes": 8838580,
+      "rows": 11795
+    },
+    {
+      "path": "data/high_order/questions_high_order_val.jsonl",
+      "sha256": "9455f0d8f960a8a299e5fd4ba87420c912514f67847da2dea56f5972ae083ae6",
+      "bytes": 131735,
+      "rows": 417
+    },
+    {
+      "path": "data/high_order/train_high_order.jsonl",
+      "sha256": "a886a556e9b7cf1a2c5adfbf9d844bb530f2304d90bff65a099416be7bacedae",
+      "bytes": 8815016,
+      "rows": 14000
+    },
+    {
+      "path": "data/high_order/val_high_order.jsonl",
+      "sha256": "507de967f7817dbacf8f869eb1c07ee93e1f2ce51c7e1405b09183a48fe7a08a",
+      "bytes": 5447954,
+      "rows": 8058
+    },
+    {
+      "path": "data/memory_store/hyperedges_core_train.jsonl",
+      "sha256": "06c2dbd07b7620d126ec55ae9fc7efdbdc97b90508f242746c80aeaea6d39008",
+      "bytes": 1067228,
+      "rows": 6621
+    },
+    {
+      "path": "data/memory_store/hyperedges_core_val.jsonl",
+      "sha256": "29a3d541dfa9a7b2ac4b78f7e46f3b3d29a54d1450cd3a055e39768f3f325cc8",
+      "bytes": 302225,
+      "rows": 1874
+    },
+    {
+      "path": "data/memory_store/hyperedges_high_order_train.jsonl",
+      "sha256": "d8b4958babf4db6005b0ccec314828809e36213f921508aeaa00e0ff072e67af",
+      "bytes": 1090748,
+      "rows": 6955
+    },
+    {
+      "path": "data/memory_store/hyperedges_high_order_val.jsonl",
+      "sha256": "750f836b68b832c7e195658a5f5c93d1c73d51a40d70d3d77002e742bb5a516b",
+      "bytes": 159204,
+      "rows": 1027
+    },
+    {
+      "path": "data/memory_store/memories_core_train.jsonl",
+      "sha256": "0db635130282332210779349c95a2c6ce118e97efce2a50a338e2acbc5b64a0e",
+      "bytes": 6461803,
+      "rows": 17837
+    },
+    {
+      "path": "data/memory_store/memories_core_val.jsonl",
+      "sha256": "59a6a136f467b21f53227781bb061de4a1205dba179724a113b97b2405e4efbe",
+      "bytes": 1686891,
+      "rows": 4670
+    },
+    {
+      "path": "data/memory_store/memories_high_order_train.jsonl",
+      "sha256": "b325a7bcda661317deabd153f2bc21f60fa84698ed68af667ad2518fe80f44ce",
+      "bytes": 4859131,
+      "rows": 17841
+    },
+    {
+      "path": "data/memory_store/memories_high_order_val.jsonl",
+      "sha256": "1e1228365f1dc8936cc803cb019f5d6ce00159949df5dddcafbc579ae6f3a1ff",
+      "bytes": 712399,
+      "rows": 2625
+    },
+    {
+      "path": "data/optional/train_linked.jsonl",
+      "sha256": "0511edc17d5bbd5c5022458e20784ad3ea83e78be6f82ae35019bf518d0781de",
+      "bytes": 5097730,
+      "rows": 6000
+    }
+  ]
+}

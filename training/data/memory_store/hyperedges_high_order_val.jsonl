@@ -1,0 +1,1027 @@
+{"edge_id": "k001-e01", "user_id": "k001", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k001-s1B", "k001-s1C", "k001-s1A", "k001-s1D"]}
+{"edge_id": "k001-e02", "user_id": "k001", "type": "STATE", "title": "the time was changed", "members": ["k001-s1O", "k001-s1A"]}
+{"edge_id": "k001-e03", "user_id": "k001", "type": "STATE", "title": "how long the way takes", "members": ["k001-s1P", "k001-s1C"]}
+{"edge_id": "k001-e04", "user_id": "k001", "type": "EVENT", "title": "the appointment", "members": ["k001-s1O", "k001-s1B", "k001-s1C", "k001-s1E", "k001-s1A", "k001-s1F", "k001-s1D"]}
+{"edge_id": "k001-e05", "user_id": "k001", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k001-s2A", "k001-s2B", "k001-s2C"]}
+{"edge_id": "k001-e06", "user_id": "k001", "type": "EVENT", "title": "spending around the class fund", "members": ["k001-s2B", "k001-s2C", "k001-s2G", "k001-s2H"]}
+{"edge_id": "k001-e07", "user_id": "k001", "type": "EVENT", "title": "my museums", "members": ["k001-s3C", "k001-s3A", "k001-s3B"]}
+{"edge_id": "k001-e08", "user_id": "k001", "type": "EVENT", "title": "everything about museums", "members": ["k001-s3F", "k001-s3C", "k001-s3G", "k001-s3H", "k001-s3A", "k001-s3B"]}
+{"edge_id": "k001-e09", "user_id": "k001", "type": "INTENT", "title": "plans", "members": ["k001-s3F", "k001-s3H"]}
+{"edge_id": "k001-e10", "user_id": "k001", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k001-s4B", "k001-s4A", "k001-s4C", "k001-s4D"]}
+{"edge_id": "k001-e11", "user_id": "k001", "type": "INTENT", "title": "preparing the trip", "members": ["k001-s4A", "k001-s4F", "k001-s4E"]}
+{"edge_id": "k001-e12", "user_id": "k001", "type": "STATE", "title": "the passport", "members": ["k001-s4B", "k001-s4D"]}
+{"edge_id": "k001-e13", "user_id": "k001", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k001-s5B", "k001-s5A", "k001-s5H", "k001-s5C"]}
+{"edge_id": "k001-e14", "user_id": "k001", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k001-s5F", "k001-s5G", "k001-s5E", "k001-s5D"]}
+{"edge_id": "k001-e15", "user_id": "k001", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k001-s5B", "k001-s5F", "k001-s5G", "k001-s5E", "k001-s5A", "k001-s5C", "k001-s5D"]}
+{"edge_id": "k001-e16", "user_id": "k001", "type": "EVENT", "title": "messages from these weeks", "members": ["k001-s5B", "k001-s5F", "k001-s5I", "k001-s5G", "k001-s5E", "k001-s5A", "k001-s5H", "k001-s5C", "k001-s5D"]}
+{"edge_id": "k001-e17", "user_id": "k001", "type": "EVENT", "title": "home dinner", "members": ["k001-s6D", "k001-s6A", "k001-s6B", "k001-s6C", "k001-s6E", "k001-s6F", "k001-s6G"]}
+{"edge_id": "k001-e18", "user_id": "k001", "type": "STATE", "title": "me", "members": ["k001-s6D", "k001-s6A", "k001-s6F"]}
+{"edge_id": "k001-e19", "user_id": "k001", "type": "STATE", "title": "Farrah", "members": ["k001-s6B", "k001-s6E", "k001-s6G2"]}
+{"edge_id": "k001-e20", "user_id": "k001", "type": "STATE", "title": "Thaddeus", "members": ["k001-s6C", "k001-s6G", "k001-s6C2"]}
+{"edge_id": "k001-e21", "user_id": "k001", "type": "DEPENDENCY", "title": "belongs together", "members": ["k001-s6A", "k001-s6B"]}
+{"edge_id": "k001-e22", "user_id": "k001", "type": "DEPENDENCY", "title": "belongs together", "members": ["k001-s6F", "k001-s6G"]}
+{"edge_id": "k001-e23", "user_id": "k001", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k001-s7A", "k001-s7B", "k001-s7C"]}
+{"edge_id": "k001-e24", "user_id": "k001", "type": "EVENT", "title": "the project", "members": ["k001-s7A", "k001-s7B", "k001-s7C", "k001-s7E", "k001-s7D"]}
+{"edge_id": "k001-e25", "user_id": "k001", "type": "INTENT", "title": "dates to remember", "members": ["k001-s7A", "k001-s7B", "k001-s7C", "k001-s7F"]}
+{"edge_id": "k001-e26", "user_id": "k001", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k001-s8A", "k001-s8B", "k001-s8C", "k001-s8D", "k001-s8E"]}
+{"edge_id": "k001-e27", "user_id": "k001", "type": "STATE", "title": "who has the permit", "members": ["k001-s8B", "k001-s8C", "k001-s8D"]}
+{"edge_id": "k001-e28", "user_id": "k001", "type": "EVENT", "title": "messages of the week", "members": ["k001-s8A", "k001-s8B", "k001-s8G", "k001-s8C", "k001-s8D", "k001-s8F", "k001-s8E"]}
+{"edge_id": "k001-e29", "user_id": "k001", "type": "INTENT", "title": "what my aunt likes and doesn't like", "members": ["k001-s9C", "k001-s9B", "k001-s9A"]}
+{"edge_id": "k001-e30", "user_id": "k001", "type": "STATE", "title": "my aunt", "members": ["k001-s9D", "k001-s9C", "k001-s9B", "k001-s9A"]}
+{"edge_id": "k001-e31", "user_id": "k001", "type": "STATE", "title": "my mother-in-law", "members": ["k001-s9G", "k001-s9E", "k001-s9F"]}
+{"edge_id": "k001-e32", "user_id": "k001", "type": "STATE", "title": "health in the family", "members": ["k001-s9G", "k001-s9D"]}
+{"edge_id": "k001-e33", "user_id": "k001", "type": "EVENT", "title": "warehouse stock", "members": ["k001-s10A", "k001-s10B", "k001-s10C", "k001-s10D", "k001-s10E", "k001-s10F", "k001-s10G", "k001-s10H"]}
+{"edge_id": "k001-e34", "user_id": "k001", "type": "STATE", "title": "Katya", "members": ["k001-s10A", "k001-s10E", "k001-s10F"]}
+{"edge_id": "k001-e35", "user_id": "k001", "type": "STATE", "title": "Oona", "members": ["k001-s10C", "k001-s10G", "k001-s10C2"]}
+{"edge_id": "k001-e36", "user_id": "k001", "type": "STATE", "title": "changed over time", "members": ["k001-s10A", "k001-s10B", "k001-s10C"]}
+{"edge_id": "k001-e37", "user_id": "k001", "type": "DEPENDENCY", "title": "belongs together", "members": ["k001-s10A", "k001-s10B", "k001-s10C", "k001-s10F"]}
+{"edge_id": "k001-e38", "user_id": "k001", "type": "DEPENDENCY", "title": "belongs together", "members": ["k001-s10C", "k001-s10G"]}
+{"edge_id": "k002-e01", "user_id": "k002", "type": "STATE", "title": "Eunice", "members": ["k002-s1B", "k002-s1A", "k002-s1D", "k002-s1C"]}
+{"edge_id": "k002-e02", "user_id": "k002", "type": "STATE", "title": "Mireille", "members": ["k002-s1G", "k002-s1H", "k002-s1E", "k002-s1F"]}
+{"edge_id": "k002-e03", "user_id": "k002", "type": "EVENT", "title": "favours that friends did for me", "members": ["k002-s1A", "k002-s1E"]}
+{"edge_id": "k002-e04", "user_id": "k002", "type": "STATE", "title": "what my friends don't eat", "members": ["k002-s1B", "k002-s1H", "k002-s1C"]}
+{"edge_id": "k002-e05", "user_id": "k002", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k002-s2B", "k002-s2C", "k002-s2A"]}
+{"edge_id": "k002-e06", "user_id": "k002", "type": "STATE", "title": "rules", "members": ["k002-s2E", "k002-s2A"]}
+{"edge_id": "k002-e07", "user_id": "k002", "type": "EVENT", "title": "the matter", "members": ["k002-s2B", "k002-s2C", "k002-s2F", "k002-s2D", "k002-s2E", "k002-s2A"]}
+{"edge_id": "k002-e08", "user_id": "k002", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k002-s3A", "k002-s3E", "k002-s3B", "k002-s3C", "k002-s3D"]}
+{"edge_id": "k002-e09", "user_id": "k002", "type": "STATE", "title": "who has the permit", "members": ["k002-s3B", "k002-s3C", "k002-s3D"]}
+{"edge_id": "k002-e10", "user_id": "k002", "type": "EVENT", "title": "messages of the week", "members": ["k002-s3A", "k002-s3E", "k002-s3G", "k002-s3B", "k002-s3F", "k002-s3C", "k002-s3D"]}
+{"edge_id": "k002-e11", "user_id": "k002", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k002-s4B", "k002-s4D", "k002-s4A", "k002-s4C"]}
+{"edge_id": "k002-e12", "user_id": "k002", "type": "STATE", "title": "the time was changed", "members": ["k002-s4O", "k002-s4A"]}
+{"edge_id": "k002-e13", "user_id": "k002", "type": "STATE", "title": "how long the way takes", "members": ["k002-s4P", "k002-s4C"]}
+{"edge_id": "k002-e14", "user_id": "k002", "type": "EVENT", "title": "the appointment", "members": ["k002-s4O", "k002-s4B", "k002-s4D", "k002-s4A", "k002-s4F", "k002-s4C", "k002-s4E"]}
+{"edge_id": "k002-e15", "user_id": "k002", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k002-s5A", "k002-s5B", "k002-s5C", "k002-s5D"]}
+{"edge_id": "k002-e16", "user_id": "k002", "type": "STATE", "title": "where everybody is", "members": ["k002-s5A", "k002-s5C"]}
+{"edge_id": "k002-e17", "user_id": "k002", "type": "INTENT", "title": "the new prices", "members": ["k002-s5D", "k002-s5F"]}
+{"edge_id": "k002-e18", "user_id": "k002", "type": "EVENT", "title": "where the camping stove went", "members": ["k002-s6A", "k002-s6B", "k002-s6C"]}
+{"edge_id": "k002-e19", "user_id": "k002", "type": "STATE", "title": "things that were lent or found", "members": ["k002-s6A", "k002-s6D"]}
+{"edge_id": "k002-e20", "user_id": "k002", "type": "EVENT", "title": "wedding toast", "members": ["k002-s7A", "k002-s7B", "k002-s7C", "k002-s7H", "k002-s7D", "k002-s7I", "k002-s7E", "k002-s7F", "k002-s7G"]}
+{"edge_id": "k002-e21", "user_id": "k002", "type": "STATE", "title": "me", "members": ["k002-s7A", "k002-s7C", "k002-s7C2", "k002-s7D", "k002-s7E", "k002-s7E2", "k002-s7G"]}
+{"edge_id": "k002-e22", "user_id": "k002", "type": "STATE", "title": "who is busy on which day", "members": ["k002-s8O", "k002-s8C", "k002-s8A", "k002-s8E", "k002-s8B"]}
+{"edge_id": "k002-e23", "user_id": "k002", "type": "DEPENDENCY", "title": "finding a day for the dinner at Basil & Smoke", "members": ["k002-s8C", "k002-s8A", "k002-s8D", "k002-s8B"]}
+{"edge_id": "k002-e24", "user_id": "k002", "type": "STATE", "title": "a fixed date that has moved", "members": ["k002-s8O", "k002-s8A"]}
+{"edge_id": "k002-e25", "user_id": "k002", "type": "EVENT", "title": "messages from these weeks", "members": ["k002-s8C", "k002-s8A", "k002-s8G", "k002-s8F", "k002-s8E", "k002-s8D", "k002-s8B"]}
+{"edge_id": "k002-e26", "user_id": "k002", "type": "EVENT", "title": "my plants", "members": ["k002-s9D", "k002-s9C", "k002-s9A", "k002-s9B"]}
+{"edge_id": "k002-e27", "user_id": "k002", "type": "EVENT", "title": "everything about plants", "members": ["k002-s9G", "k002-s9H", "k002-s9D", "k002-s9C", "k002-s9F", "k002-s9A", "k002-s9B"]}
+{"edge_id": "k002-e28", "user_id": "k002", "type": "INTENT", "title": "plans", "members": ["k002-s9H", "k002-s9F"]}
+{"edge_id": "k002-e29", "user_id": "k002", "type": "EVENT", "title": "choir solo", "members": ["k002-s10A", "k002-s10B", "k002-s10C", "k002-s10D", "k002-s10E", "k002-s10F", "k002-s10G"]}
+{"edge_id": "k002-e30", "user_id": "k002", "type": "STATE", "title": "Kezia", "members": ["k002-s10A", "k002-s10C", "k002-s10D", "k002-s10D2", "k002-s10F", "k002-s10G"]}
+{"edge_id": "k002-e31", "user_id": "k002", "type": "STATE", "title": "changed over time", "members": ["k002-s10D", "k002-s10G"]}
+{"edge_id": "k002-e32", "user_id": "k002", "type": "DEPENDENCY", "title": "belongs together", "members": ["k002-s10A", "k002-s10B", "k002-s10F"]}
+{"edge_id": "k003-e01", "user_id": "k003", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k003-s1B", "k003-s1C", "k003-s1A"]}
+{"edge_id": "k003-e02", "user_id": "k003", "type": "STATE", "title": "rules", "members": ["k003-s1E", "k003-s1A"]}
+{"edge_id": "k003-e03", "user_id": "k003", "type": "EVENT", "title": "the matter", "members": ["k003-s1B", "k003-s1C", "k003-s1D", "k003-s1F", "k003-s1E", "k003-s1A"]}
+{"edge_id": "k003-e04", "user_id": "k003", "type": "STATE", "title": "who is busy on which day", "members": ["k003-s2C", "k003-s2B", "k003-s2A", "k003-s2E"]}
+{"edge_id": "k003-e05", "user_id": "k003", "type": "DEPENDENCY", "title": "finding a day for the game night at Yvonne's place", "members": ["k003-s2C", "k003-s2B", "k003-s2D", "k003-s2A"]}
+{"edge_id": "k003-e06", "user_id": "k003", "type": "EVENT", "title": "messages from these weeks", "members": ["k003-s2F", "k003-s2C", "k003-s2B", "k003-s2D", "k003-s2A", "k003-s2E", "k003-s2G"]}
+{"edge_id": "k003-e07", "user_id": "k003", "type": "STATE", "title": "Yusuf", "members": ["k003-s3B", "k003-s3D", "k003-s3A", "k003-s3C"]}
+{"edge_id": "k003-e08", "user_id": "k003", "type": "STATE", "title": "Rita", "members": ["k003-s3G", "k003-s3H", "k003-s3F", "k003-s3E"]}
+{"edge_id": "k003-e09", "user_id": "k003", "type": "EVENT", "title": "favours that friends did for me", "members": ["k003-s3E", "k003-s3A"]}
+{"edge_id": "k003-e10", "user_id": "k003", "type": "STATE", "title": "what my friends don't eat", "members": ["k003-s3B", "k003-s3H", "k003-s3C"]}
+{"edge_id": "k003-e11", "user_id": "k003", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k003-s4B", "k003-s4A", "k003-s4C"]}
+{"edge_id": "k003-e12", "user_id": "k003", "type": "EVENT", "title": "the project", "members": ["k003-s4B", "k003-s4E", "k003-s4D", "k003-s4A", "k003-s4C"]}
+{"edge_id": "k003-e13", "user_id": "k003", "type": "INTENT", "title": "dates to remember", "members": ["k003-s4B", "k003-s4A", "k003-s4F", "k003-s4C"]}
+{"edge_id": "k003-e14", "user_id": "k003", "type": "EVENT", "title": "home dinner", "members": ["k003-s5D", "k003-s5A", "k003-s5B", "k003-s5C", "k003-s5E", "k003-s5F", "k003-s5G"]}
+{"edge_id": "k003-e15", "user_id": "k003", "type": "STATE", "title": "me", "members": ["k003-s5D", "k003-s5A", "k003-s5F"]}
+{"edge_id": "k003-e16", "user_id": "k003", "type": "STATE", "title": "Theodora", "members": ["k003-s5B", "k003-s5E", "k003-s5G2"]}
+{"edge_id": "k003-e17", "user_id": "k003", "type": "STATE", "title": "Hector", "members": ["k003-s5C", "k003-s5G", "k003-s5C2"]}
+{"edge_id": "k003-e18", "user_id": "k003", "type": "DEPENDENCY", "title": "belongs together", "members": ["k003-s5A", "k003-s5B"]}
+{"edge_id": "k003-e19", "user_id": "k003", "type": "DEPENDENCY", "title": "belongs together", "members": ["k003-s5F", "k003-s5G"]}
+{"edge_id": "k003-e20", "user_id": "k003", "type": "EVENT", "title": "where the sewing machine went", "members": ["k003-s6A", "k003-s6B", "k003-s6C"]}
+{"edge_id": "k003-e21", "user_id": "k003", "type": "STATE", "title": "things that were lent or found", "members": ["k003-s6A", "k003-s6D"]}
+{"edge_id": "k003-e22", "user_id": "k003", "type": "INTENT", "title": "what my grandfather likes and doesn't like", "members": ["k003-s7C", "k003-s7B", "k003-s7A"]}
+{"edge_id": "k003-e23", "user_id": "k003", "type": "STATE", "title": "my grandfather", "members": ["k003-s7C", "k003-s7D", "k003-s7B", "k003-s7A"]}
+{"edge_id": "k003-e24", "user_id": "k003", "type": "STATE", "title": "my partner", "members": ["k003-s7F", "k003-s7G", "k003-s7E"]}
+{"edge_id": "k003-e25", "user_id": "k003", "type": "STATE", "title": "health in the family", "members": ["k003-s7D", "k003-s7G"]}
+{"edge_id": "k003-e26", "user_id": "k003", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k003-s8D", "k003-s8A", "k003-s8B", "k003-s8C"]}
+{"edge_id": "k003-e27", "user_id": "k003", "type": "STATE", "title": "the halls", "members": ["k003-s8A", "k003-s8C"]}
+{"edge_id": "k003-e28", "user_id": "k003", "type": "EVENT", "title": "flowers", "members": ["k003-s8D", "k003-s8B"]}
+{"edge_id": "k003-e29", "user_id": "k003", "type": "EVENT", "title": "pottery gift", "members": ["k003-s9A", "k003-s9B", "k003-s9C", "k003-s9D", "k003-s9E", "k003-s9F"]}
+{"edge_id": "k003-e30", "user_id": "k003", "type": "STATE", "title": "me", "members": ["k003-s9A", "k003-s9B", "k003-s9D", "k003-s9E", "k003-s9E2", "k003-s9F", "k003-s9F2"]}
+{"edge_id": "k003-e31", "user_id": "k003", "type": "DEPENDENCY", "title": "belongs together", "members": ["k003-s9A", "k003-s9F"]}
+{"edge_id": "k003-e32", "user_id": "k003", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k003-s10C", "k003-s10A", "k003-s10B", "k003-s10H"]}
+{"edge_id": "k003-e33", "user_id": "k003", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k003-s10E", "k003-s10F", "k003-s10D", "k003-s10G"]}
+{"edge_id": "k003-e34", "user_id": "k003", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k003-s10E", "k003-s10C", "k003-s10F", "k003-s10A", "k003-s10D", "k003-s10B", "k003-s10G"]}
+{"edge_id": "k003-e35", "user_id": "k003", "type": "EVENT", "title": "messages from these weeks", "members": ["k003-s10E", "k003-s10C", "k003-s10F", "k003-s10A", "k003-s10D", "k003-s10I", "k003-s10B", "k003-s10G", "k003-s10H"]}
+{"edge_id": "k004-e01", "user_id": "k004", "type": "EVENT", "title": "my museums", "members": ["k004-s1E", "k004-s1B", "k004-s1C", "k004-s1D", "k004-s1A"]}
+{"edge_id": "k004-e02", "user_id": "k004", "type": "EVENT", "title": "everything about museums", "members": ["k004-s1H", "k004-s1G", "k004-s1E", "k004-s1B", "k004-s1C", "k004-s1D", "k004-s1A", "k004-s1F"]}
+{"edge_id": "k004-e03", "user_id": "k004", "type": "INTENT", "title": "plans", "members": ["k004-s1H", "k004-s1F"]}
+{"edge_id": "k004-e04", "user_id": "k004", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k004-s2B", "k004-s2A", "k004-s2C", "k004-s2D"]}
+{"edge_id": "k004-e05", "user_id": "k004", "type": "STATE", "title": "Biscuit", "members": ["k004-s2B", "k004-s2F"]}
+{"edge_id": "k004-e06", "user_id": "k004", "type": "EVENT", "title": "the storm", "members": ["k004-s2C", "k004-s2E", "k004-s2D"]}
+{"edge_id": "k004-e07", "user_id": "k004", "type": "EVENT", "title": "where the drill went", "members": ["k004-s3A", "k004-s3B", "k004-s3C"]}
+{"edge_id": "k004-e08", "user_id": "k004", "type": "STATE", "title": "things that were lent or found", "members": ["k004-s3A", "k004-s3D"]}
+{"edge_id": "k004-e09", "user_id": "k004", "type": "INTENT", "title": "what my grandfather likes and doesn't like", "members": ["k004-s4B", "k004-s4A", "k004-s4C"]}
+{"edge_id": "k004-e10", "user_id": "k004", "type": "STATE", "title": "my grandfather", "members": ["k004-s4B", "k004-s4D", "k004-s4A", "k004-s4C"]}
+{"edge_id": "k004-e11", "user_id": "k004", "type": "STATE", "title": "my old teacher", "members": ["k004-s4E", "k004-s4G", "k004-s4F"]}
+{"edge_id": "k004-e12", "user_id": "k004", "type": "STATE", "title": "health in the family", "members": ["k004-s4D", "k004-s4G"]}
+{"edge_id": "k004-e13", "user_id": "k004", "type": "STATE", "title": "who is busy on which day", "members": ["k004-s5O", "k004-s5E", "k004-s5A", "k004-s5B", "k004-s5C"]}
+{"edge_id": "k004-e14", "user_id": "k004", "type": "DEPENDENCY", "title": "finding a day for the game night at Neil's place", "members": ["k004-s5A", "k004-s5D", "k004-s5B", "k004-s5C"]}
+{"edge_id": "k004-e15", "user_id": "k004", "type": "STATE", "title": "a fixed date that has moved", "members": ["k004-s5O", "k004-s5A"]}
+{"edge_id": "k004-e16", "user_id": "k004", "type": "EVENT", "title": "messages from these weeks", "members": ["k004-s5E", "k004-s5A", "k004-s5D", "k004-s5B", "k004-s5F", "k004-s5G", "k004-s5C"]}
+{"edge_id": "k004-e17", "user_id": "k004", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k004-s6A", "k004-s6B", "k004-s6C"]}
+{"edge_id": "k004-e18", "user_id": "k004", "type": "EVENT", "title": "the project", "members": ["k004-s6A", "k004-s6B", "k004-s6D", "k004-s6C", "k004-s6E"]}
+{"edge_id": "k004-e19", "user_id": "k004", "type": "INTENT", "title": "dates to remember", "members": ["k004-s6F", "k004-s6A", "k004-s6B", "k004-s6C"]}
+{"edge_id": "k004-e20", "user_id": "k004", "type": "EVENT", "title": "kids party", "members": ["k004-s7A", "k004-s7B", "k004-s7C", "k004-s7H", "k004-s7D", "k004-s7E", "k004-s7F", "k004-s7G", "k004-s7I"]}
+{"edge_id": "k004-e21", "user_id": "k004", "type": "STATE", "title": "me", "members": ["k004-s7A", "k004-s7C", "k004-s7E", "k004-s7C2", "k004-s7F", "k004-s7E2", "k004-s7G"]}
+{"edge_id": "k004-e22", "user_id": "k004", "type": "DEPENDENCY", "title": "belongs together", "members": ["k004-s7C", "k004-s7H"]}
+{"edge_id": "k004-e23", "user_id": "k004", "type": "DEPENDENCY", "title": "belongs together", "members": ["k004-s7A", "k004-s7B", "k004-s7F"]}
+{"edge_id": "k004-e24", "user_id": "k004", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k004-s8A", "k004-s8B", "k004-s8C", "k004-s8D"]}
+{"edge_id": "k004-e25", "user_id": "k004", "type": "EVENT", "title": "spending around the class fund", "members": ["k004-s8B", "k004-s8C", "k004-s8D", "k004-s8G", "k004-s8H"]}
+{"edge_id": "k004-e26", "user_id": "k004", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k004-s9B", "k004-s9C", "k004-s9A"]}
+{"edge_id": "k004-e27", "user_id": "k004", "type": "STATE", "title": "rules", "members": ["k004-s9A", "k004-s9E"]}
+{"edge_id": "k004-e28", "user_id": "k004", "type": "EVENT", "title": "the matter", "members": ["k004-s9B", "k004-s9D", "k004-s9F", "k004-s9C", "k004-s9A", "k004-s9E"]}
+{"edge_id": "k004-e29", "user_id": "k004", "type": "EVENT", "title": "contract renewal", "members": ["k004-s10A", "k004-s10B", "k004-s10C", "k004-s10D", "k004-s10E", "k004-s10F", "k004-s10G"]}
+{"edge_id": "k004-e30", "user_id": "k004", "type": "STATE", "title": "Rita", "members": ["k004-s10B", "k004-s10E", "k004-s10G", "k004-s10G2"]}
+{"edge_id": "k004-e31", "user_id": "k004", "type": "STATE", "title": "Anouk", "members": ["k004-s10C", "k004-s10F", "k004-s10F2"]}
+{"edge_id": "k004-e32", "user_id": "k004", "type": "STATE", "title": "changed over time", "members": ["k004-s10B", "k004-s10C", "k004-s10F"]}
+{"edge_id": "k005-e01", "user_id": "k005", "type": "STATE", "title": "Matteo", "members": ["k005-s1A", "k005-s1C", "k005-s1B", "k005-s1D"]}
+{"edge_id": "k005-e02", "user_id": "k005", "type": "STATE", "title": "Boris", "members": ["k005-s1H", "k005-s1E", "k005-s1F", "k005-s1G"]}
+{"edge_id": "k005-e03", "user_id": "k005", "type": "EVENT", "title": "favours that friends did for me", "members": ["k005-s1E", "k005-s1A"]}
+{"edge_id": "k005-e04", "user_id": "k005", "type": "STATE", "title": "what my friends don't eat", "members": ["k005-s1H", "k005-s1C", "k005-s1B"]}
+{"edge_id": "k005-e05", "user_id": "k005", "type": "STATE", "title": "who is busy on which day", "members": ["k005-s2C", "k005-s2A", "k005-s2B", "k005-s2E"]}
+{"edge_id": "k005-e06", "user_id": "k005", "type": "DEPENDENCY", "title": "finding a day for the dinner at The Long Spoon", "members": ["k005-s2C", "k005-s2A", "k005-s2D", "k005-s2B"]}
+{"edge_id": "k005-e07", "user_id": "k005", "type": "EVENT", "title": "messages from these weeks", "members": ["k005-s2C", "k005-s2A", "k005-s2D", "k005-s2F", "k005-s2B", "k005-s2E", "k005-s2G"]}
+{"edge_id": "k005-e08", "user_id": "k005", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k005-s3A", "k005-s3D", "k005-s3B", "k005-s3C"]}
+{"edge_id": "k005-e09", "user_id": "k005", "type": "STATE", "title": "the time was changed", "members": ["k005-s3O", "k005-s3A"]}
+{"edge_id": "k005-e10", "user_id": "k005", "type": "STATE", "title": "how long the way takes", "members": ["k005-s3P", "k005-s3C"]}
+{"edge_id": "k005-e11", "user_id": "k005", "type": "EVENT", "title": "the appointment", "members": ["k005-s3O", "k005-s3A", "k005-s3D", "k005-s3F", "k005-s3B", "k005-s3C", "k005-s3E"]}
+{"edge_id": "k005-e12", "user_id": "k005", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k005-s4D", "k005-s4A", "k005-s4B", "k005-s4C"]}
+{"edge_id": "k005-e13", "user_id": "k005", "type": "STATE", "title": "the halls", "members": ["k005-s4A", "k005-s4C"]}
+{"edge_id": "k005-e14", "user_id": "k005", "type": "EVENT", "title": "flowers", "members": ["k005-s4D", "k005-s4B"]}
+{"edge_id": "k005-e15", "user_id": "k005", "type": "EVENT", "title": "my plants", "members": ["k005-s5A", "k005-s5B", "k005-s5C"]}
+{"edge_id": "k005-e16", "user_id": "k005", "type": "EVENT", "title": "everything about plants", "members": ["k005-s5G", "k005-s5F", "k005-s5A", "k005-s5B", "k005-s5H", "k005-s5C"]}
+{"edge_id": "k005-e17", "user_id": "k005", "type": "INTENT", "title": "plans", "members": ["k005-s5F", "k005-s5H"]}
+{"edge_id": "k005-e18", "user_id": "k005", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k005-s6A", "k005-s6B", "k005-s6C", "k005-s6D", "k005-s6F"]}
+{"edge_id": "k005-e19", "user_id": "k005", "type": "EVENT", "title": "spending around the class fund", "members": ["k005-s6B", "k005-s6C", "k005-s6D", "k005-s6F", "k005-s6G", "k005-s6H"]}
+{"edge_id": "k005-e20", "user_id": "k005", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k005-s7A", "k005-s7B", "k005-s7E", "k005-s7C", "k005-s7D"]}
+{"edge_id": "k005-e21", "user_id": "k005", "type": "STATE", "title": "who has the permit", "members": ["k005-s7B", "k005-s7C", "k005-s7D"]}
+{"edge_id": "k005-e22", "user_id": "k005", "type": "EVENT", "title": "messages of the week", "members": ["k005-s7A", "k005-s7B", "k005-s7E", "k005-s7F", "k005-s7C", "k005-s7D", "k005-s7G"]}
+{"edge_id": "k005-e23", "user_id": "k005", "type": "EVENT", "title": "contract renewal", "members": ["k005-s8A", "k005-s8B", "k005-s8C", "k005-s8D", "k005-s8E", "k005-s8F", "k005-s8G"]}
+{"edge_id": "k005-e24", "user_id": "k005", "type": "STATE", "title": "Saoirse", "members": ["k005-s8B", "k005-s8E", "k005-s8G", "k005-s8G2"]}
+{"edge_id": "k005-e25", "user_id": "k005", "type": "STATE", "title": "Gwen", "members": ["k005-s8C", "k005-s8F", "k005-s8F2"]}
+{"edge_id": "k005-e26", "user_id": "k005", "type": "STATE", "title": "changed over time", "members": ["k005-s8B", "k005-s8C", "k005-s8F"]}
+{"edge_id": "k005-e27", "user_id": "k005", "type": "EVENT", "title": "toddler routine", "members": ["k005-s9A", "k005-s9B", "k005-s9C", "k005-s9D", "k005-s9E", "k005-s9F", "k005-s9G"]}
+{"edge_id": "k005-e28", "user_id": "k005", "type": "STATE", "title": "me", "members": ["k005-s9A", "k005-s9B", "k005-s9E", "k005-s9B2", "k005-s9F", "k005-s9A2"]}
+{"edge_id": "k005-e29", "user_id": "k005", "type": "STATE", "title": "Colette", "members": ["k005-s9C", "k005-s9D", "k005-s9G"]}
+{"edge_id": "k005-e30", "user_id": "k005", "type": "DEPENDENCY", "title": "belongs together", "members": ["k005-s9B", "k005-s9C"]}
+{"edge_id": "k005-e31", "user_id": "k005", "type": "DEPENDENCY", "title": "belongs together", "members": ["k005-s9A", "k005-s9D"]}
+{"edge_id": "k005-e32", "user_id": "k005", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k005-s10H", "k005-s10A", "k005-s10C", "k005-s10B"]}
+{"edge_id": "k005-e33", "user_id": "k005", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k005-s10F", "k005-s10G", "k005-s10E", "k005-s10D"]}
+{"edge_id": "k005-e34", "user_id": "k005", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k005-s10A", "k005-s10F", "k005-s10G", "k005-s10E", "k005-s10C", "k005-s10B", "k005-s10D"]}
+{"edge_id": "k005-e35", "user_id": "k005", "type": "EVENT", "title": "messages from these weeks", "members": ["k005-s10H", "k005-s10A", "k005-s10F", "k005-s10I", "k005-s10G", "k005-s10E", "k005-s10C", "k005-s10B", "k005-s10D"]}
+{"edge_id": "k006-e01", "user_id": "k006", "type": "INTENT", "title": "what Dad likes and doesn't like", "members": ["k006-s1A", "k006-s1B", "k006-s1C"]}
+{"edge_id": "k006-e02", "user_id": "k006", "type": "STATE", "title": "Dad", "members": ["k006-s1A", "k006-s1B", "k006-s1D", "k006-s1C"]}
+{"edge_id": "k006-e03", "user_id": "k006", "type": "STATE", "title": "my grandfather", "members": ["k006-s1E", "k006-s1G", "k006-s1F"]}
+{"edge_id": "k006-e04", "user_id": "k006", "type": "STATE", "title": "health in the family", "members": ["k006-s1G", "k006-s1D"]}
+{"edge_id": "k006-e05", "user_id": "k006", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k006-s2A", "k006-s2B", "k006-s2C", "k006-s2D", "k006-s2F"]}
+{"edge_id": "k006-e06", "user_id": "k006", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k006-s2B", "k006-s2C", "k006-s2D", "k006-s2F", "k006-s2G", "k006-s2H"]}
+{"edge_id": "k006-e07", "user_id": "k006", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k006-s3A", "k006-s3D", "k006-s3B", "k006-s3E", "k006-s3C"]}
+{"edge_id": "k006-e08", "user_id": "k006", "type": "STATE", "title": "who has the permit", "members": ["k006-s3D", "k006-s3B", "k006-s3C"]}
+{"edge_id": "k006-e09", "user_id": "k006", "type": "EVENT", "title": "messages of the week", "members": ["k006-s3A", "k006-s3D", "k006-s3F", "k006-s3B", "k006-s3E", "k006-s3G", "k006-s3C"]}
+{"edge_id": "k006-e10", "user_id": "k006", "type": "EVENT", "title": "kids party", "members": ["k006-s4A", "k006-s4B", "k006-s4C", "k006-s4H", "k006-s4D", "k006-s4E", "k006-s4F", "k006-s4G", "k006-s4I"]}
+{"edge_id": "k006-e11", "user_id": "k006", "type": "STATE", "title": "me", "members": ["k006-s4A", "k006-s4C", "k006-s4E", "k006-s4C2", "k006-s4F", "k006-s4E2", "k006-s4G"]}
+{"edge_id": "k006-e12", "user_id": "k006", "type": "DEPENDENCY", "title": "belongs together", "members": ["k006-s4C", "k006-s4H"]}
+{"edge_id": "k006-e13", "user_id": "k006", "type": "DEPENDENCY", "title": "belongs together", "members": ["k006-s4A", "k006-s4B", "k006-s4F"]}
+{"edge_id": "k006-e14", "user_id": "k006", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k006-s5A", "k006-s5B", "k006-s5C", "k006-s5D"]}
+{"edge_id": "k006-e15", "user_id": "k006", "type": "STATE", "title": "where everybody is", "members": ["k006-s5A", "k006-s5C"]}
+{"edge_id": "k006-e16", "user_id": "k006", "type": "INTENT", "title": "the new prices", "members": ["k006-s5D", "k006-s5F"]}
+{"edge_id": "k006-e17", "user_id": "k006", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k006-s6H", "k006-s6B", "k006-s6C", "k006-s6A"]}
+{"edge_id": "k006-e18", "user_id": "k006", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k006-s6E", "k006-s6F", "k006-s6G", "k006-s6D"]}
+{"edge_id": "k006-e19", "user_id": "k006", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k006-s6E", "k006-s6B", "k006-s6C", "k006-s6A", "k006-s6F", "k006-s6G", "k006-s6D"]}
+{"edge_id": "k006-e20", "user_id": "k006", "type": "EVENT", "title": "messages from these weeks", "members": ["k006-s6H", "k006-s6E", "k006-s6B", "k006-s6C", "k006-s6A", "k006-s6F", "k006-s6G", "k006-s6D", "k006-s6I"]}
+{"edge_id": "k006-e21", "user_id": "k006", "type": "STATE", "title": "Tamsin", "members": ["k006-s7A", "k006-s7C", "k006-s7D", "k006-s7B"]}
+{"edge_id": "k006-e22", "user_id": "k006", "type": "STATE", "title": "Petra", "members": ["k006-s7H", "k006-s7F", "k006-s7G", "k006-s7E"]}
+{"edge_id": "k006-e23", "user_id": "k006", "type": "EVENT", "title": "favours that friends did for me", "members": ["k006-s7A", "k006-s7E"]}
+{"edge_id": "k006-e24", "user_id": "k006", "type": "STATE", "title": "what my friends don't eat", "members": ["k006-s7H", "k006-s7C", "k006-s7B"]}
+{"edge_id": "k006-e25", "user_id": "k006", "type": "EVENT", "title": "house plants", "members": ["k006-s8A", "k006-s8B", "k006-s8C", "k006-s8H", "k006-s8D", "k006-s8I", "k006-s8E", "k006-s8F", "k006-s8G"]}
+{"edge_id": "k006-e26", "user_id": "k006", "type": "STATE", "title": "me", "members": ["k006-s8A", "k006-s8C", "k006-s8D", "k006-s8E", "k006-s8D2", "k006-s8G", "k006-s8G2"]}
+{"edge_id": "k006-e27", "user_id": "k006", "type": "DEPENDENCY", "title": "belongs together", "members": ["k006-s8B", "k006-s8C", "k006-s8D", "k006-s8I"]}
+{"edge_id": "k006-e28", "user_id": "k006", "type": "STATE", "title": "changed over time", "members": ["k006-s8A", "k006-s8G"]}
+{"edge_id": "k006-e29", "user_id": "k006", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k006-s9B", "k006-s9A", "k006-s9C"]}
+{"edge_id": "k006-e30", "user_id": "k006", "type": "STATE", "title": "rules", "members": ["k006-s9A", "k006-s9E"]}
+{"edge_id": "k006-e31", "user_id": "k006", "type": "EVENT", "title": "the matter", "members": ["k006-s9B", "k006-s9D", "k006-s9A", "k006-s9C", "k006-s9E", "k006-s9F"]}
+{"edge_id": "k006-e32", "user_id": "k006", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k006-s10B", "k006-s10A", "k006-s10C"]}
+{"edge_id": "k006-e33", "user_id": "k006", "type": "EVENT", "title": "the project", "members": ["k006-s10B", "k006-s10A", "k006-s10E", "k006-s10C", "k006-s10D"]}
+{"edge_id": "k006-e34", "user_id": "k006", "type": "INTENT", "title": "dates to remember", "members": ["k006-s10B", "k006-s10A", "k006-s10F", "k006-s10C"]}
+{"edge_id": "k007-e01", "user_id": "k007", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k007-s1B", "k007-s1A", "k007-s1C", "k007-s1D"]}
+{"edge_id": "k007-e02", "user_id": "k007", "type": "INTENT", "title": "preparing the trip", "members": ["k007-s1A", "k007-s1F", "k007-s1E"]}
+{"edge_id": "k007-e03", "user_id": "k007", "type": "STATE", "title": "the passport", "members": ["k007-s1B", "k007-s1D"]}
+{"edge_id": "k007-e04", "user_id": "k007", "type": "EVENT", "title": "kids party", "members": ["k007-s2A", "k007-s2B", "k007-s2C", "k007-s2H", "k007-s2D", "k007-s2E", "k007-s2F", "k007-s2G", "k007-s2I"]}
+{"edge_id": "k007-e05", "user_id": "k007", "type": "STATE", "title": "me", "members": ["k007-s2A", "k007-s2C", "k007-s2E", "k007-s2C2", "k007-s2F", "k007-s2E2", "k007-s2G"]}
+{"edge_id": "k007-e06", "user_id": "k007", "type": "DEPENDENCY", "title": "belongs together", "members": ["k007-s2C", "k007-s2H"]}
+{"edge_id": "k007-e07", "user_id": "k007", "type": "DEPENDENCY", "title": "belongs together", "members": ["k007-s2A", "k007-s2B", "k007-s2F"]}
+{"edge_id": "k007-e08", "user_id": "k007", "type": "EVENT", "title": "where the ladder went", "members": ["k007-s3A", "k007-s3B", "k007-s3C"]}
+{"edge_id": "k007-e09", "user_id": "k007", "type": "STATE", "title": "things that were lent or found", "members": ["k007-s3A", "k007-s3D"]}
+{"edge_id": "k007-e10", "user_id": "k007", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k007-s4A", "k007-s4C", "k007-s4D", "k007-s4B", "k007-s4E"]}
+{"edge_id": "k007-e11", "user_id": "k007", "type": "STATE", "title": "who has the permit", "members": ["k007-s4C", "k007-s4D", "k007-s4B"]}
+{"edge_id": "k007-e12", "user_id": "k007", "type": "EVENT", "title": "messages of the week", "members": ["k007-s4A", "k007-s4C", "k007-s4D", "k007-s4G", "k007-s4B", "k007-s4E", "k007-s4F"]}
+{"edge_id": "k007-e13", "user_id": "k007", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k007-s5C", "k007-s5A", "k007-s5B"]}
+{"edge_id": "k007-e14", "user_id": "k007", "type": "EVENT", "title": "the project", "members": ["k007-s5C", "k007-s5D", "k007-s5E", "k007-s5A", "k007-s5B"]}
+{"edge_id": "k007-e15", "user_id": "k007", "type": "INTENT", "title": "dates to remember", "members": ["k007-s5C", "k007-s5A", "k007-s5B", "k007-s5F"]}
+{"edge_id": "k007-e16", "user_id": "k007", "type": "EVENT", "title": "charity run", "members": ["k007-s6A", "k007-s6B", "k007-s6C", "k007-s6D", "k007-s6E", "k007-s6F", "k007-s6G", "k007-s6H"]}
+{"edge_id": "k007-e17", "user_id": "k007", "type": "STATE", "title": "Timur", "members": ["k007-s6A", "k007-s6E", "k007-s6H"]}
+{"edge_id": "k007-e18", "user_id": "k007", "type": "STATE", "title": "Yasmin", "members": ["k007-s6B", "k007-s6D", "k007-s6D2"]}
+{"edge_id": "k007-e19", "user_id": "k007", "type": "STATE", "title": "Walid", "members": ["k007-s6C", "k007-s6F", "k007-s6F2"]}
+{"edge_id": "k007-e20", "user_id": "k007", "type": "DEPENDENCY", "title": "belongs together", "members": ["k007-s6E", "k007-s6F"]}
+{"edge_id": "k007-e21", "user_id": "k007", "type": "DEPENDENCY", "title": "belongs together", "members": ["k007-s6B", "k007-s6D"]}
+{"edge_id": "k007-e22", "user_id": "k007", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k007-s7A", "k007-s7C", "k007-s7H", "k007-s7B"]}
+{"edge_id": "k007-e23", "user_id": "k007", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k007-s7E", "k007-s7G", "k007-s7D"]}
+{"edge_id": "k007-e24", "user_id": "k007", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k007-s7E", "k007-s7A", "k007-s7G", "k007-s7D", "k007-s7B"]}
+{"edge_id": "k007-e25", "user_id": "k007", "type": "EVENT", "title": "messages from these weeks", "members": ["k007-s7I", "k007-s7E", "k007-s7A", "k007-s7C", "k007-s7H", "k007-s7G", "k007-s7D", "k007-s7B"]}
+{"edge_id": "k007-e26", "user_id": "k007", "type": "STATE", "title": "Philippa", "members": ["k007-s8A", "k007-s8D", "k007-s8B", "k007-s8C"]}
+{"edge_id": "k007-e27", "user_id": "k007", "type": "STATE", "title": "Cyrus", "members": ["k007-s8H", "k007-s8G", "k007-s8F", "k007-s8E"]}
+{"edge_id": "k007-e28", "user_id": "k007", "type": "EVENT", "title": "favours that friends did for me", "members": ["k007-s8E", "k007-s8A"]}
+{"edge_id": "k007-e29", "user_id": "k007", "type": "STATE", "title": "what my friends don't eat", "members": ["k007-s8H", "k007-s8B", "k007-s8C"]}
+{"edge_id": "k007-e30", "user_id": "k007", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k007-s9D", "k007-s9A", "k007-s9B", "k007-s9C"]}
+{"edge_id": "k007-e31", "user_id": "k007", "type": "STATE", "title": "the time was changed", "members": ["k007-s9O", "k007-s9A"]}
+{"edge_id": "k007-e32", "user_id": "k007", "type": "STATE", "title": "how long the way takes", "members": ["k007-s9P", "k007-s9C"]}
+{"edge_id": "k007-e33", "user_id": "k007", "type": "EVENT", "title": "the appointment", "members": ["k007-s9O", "k007-s9D", "k007-s9E", "k007-s9A", "k007-s9F", "k007-s9B", "k007-s9C"]}
+{"edge_id": "k007-e34", "user_id": "k007", "type": "STATE", "title": "who is busy on which day", "members": ["k007-s10O", "k007-s10E", "k007-s10B", "k007-s10C", "k007-s10A"]}
+{"edge_id": "k007-e35", "user_id": "k007", "type": "DEPENDENCY", "title": "finding a day for the game night at Una's place", "members": ["k007-s10B", "k007-s10C", "k007-s10D", "k007-s10A"]}
+{"edge_id": "k007-e36", "user_id": "k007", "type": "STATE", "title": "a fixed date that has moved", "members": ["k007-s10O", "k007-s10A"]}
+{"edge_id": "k007-e37", "user_id": "k007", "type": "EVENT", "title": "messages from these weeks", "members": ["k007-s10E", "k007-s10G", "k007-s10B", "k007-s10C", "k007-s10F", "k007-s10D", "k007-s10A"]}
+{"edge_id": "k008-e01", "user_id": "k008", "type": "EVENT", "title": "cinema night", "members": ["k008-s1F", "k008-s1A", "k008-s1B", "k008-s1C", "k008-s1D", "k008-s1E"]}
+{"edge_id": "k008-e02", "user_id": "k008", "type": "STATE", "title": "me", "members": ["k008-s1F", "k008-s1B", "k008-s1F2"]}
+{"edge_id": "k008-e03", "user_id": "k008", "type": "STATE", "title": "Nora", "members": ["k008-s1C", "k008-s1D", "k008-s1C2"]}
+{"edge_id": "k008-e04", "user_id": "k008", "type": "DEPENDENCY", "title": "belongs together", "members": ["k008-s1A", "k008-s1E"]}
+{"edge_id": "k008-e05", "user_id": "k008", "type": "DEPENDENCY", "title": "belongs together", "members": ["k008-s1B", "k008-s1C"]}
+{"edge_id": "k008-e06", "user_id": "k008", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k008-s2B", "k008-s2A", "k008-s2C", "k008-s2D"]}
+{"edge_id": "k008-e07", "user_id": "k008", "type": "STATE", "title": "Otto", "members": ["k008-s2B", "k008-s2F"]}
+{"edge_id": "k008-e08", "user_id": "k008", "type": "EVENT", "title": "the storm", "members": ["k008-s2C", "k008-s2E", "k008-s2D"]}
+{"edge_id": "k008-e09", "user_id": "k008", "type": "INTENT", "title": "what my aunt likes and doesn't like", "members": ["k008-s3B", "k008-s3C", "k008-s3A"]}
+{"edge_id": "k008-e10", "user_id": "k008", "type": "STATE", "title": "my aunt", "members": ["k008-s3B", "k008-s3D", "k008-s3C", "k008-s3A"]}
+{"edge_id": "k008-e11", "user_id": "k008", "type": "STATE", "title": "Dad", "members": ["k008-s3G", "k008-s3F", "k008-s3E"]}
+{"edge_id": "k008-e12", "user_id": "k008", "type": "STATE", "title": "health in the family", "members": ["k008-s3G", "k008-s3D"]}
+{"edge_id": "k008-e13", "user_id": "k008", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k008-s4A", "k008-s4B", "k008-s4C"]}
+{"edge_id": "k008-e14", "user_id": "k008", "type": "STATE", "title": "the time was changed", "members": ["k008-s4O", "k008-s4A"]}
+{"edge_id": "k008-e15", "user_id": "k008", "type": "STATE", "title": "how long the way takes", "members": ["k008-s4P", "k008-s4C"]}
+{"edge_id": "k008-e16", "user_id": "k008", "type": "EVENT", "title": "the appointment", "members": ["k008-s4O", "k008-s4F", "k008-s4E", "k008-s4A", "k008-s4B", "k008-s4C"]}
+{"edge_id": "k008-e17", "user_id": "k008", "type": "EVENT", "title": "my museums", "members": ["k008-s5B", "k008-s5D", "k008-s5C", "k008-s5A"]}
+{"edge_id": "k008-e18", "user_id": "k008", "type": "EVENT", "title": "everything about museums", "members": ["k008-s5B", "k008-s5G", "k008-s5H", "k008-s5D", "k008-s5F", "k008-s5C", "k008-s5A"]}
+{"edge_id": "k008-e19", "user_id": "k008", "type": "INTENT", "title": "plans", "members": ["k008-s5H", "k008-s5F"]}
+{"edge_id": "k008-e20", "user_id": "k008", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k008-s6B", "k008-s6C", "k008-s6A"]}
+{"edge_id": "k008-e21", "user_id": "k008", "type": "STATE", "title": "rules", "members": ["k008-s6E", "k008-s6A"]}
+{"edge_id": "k008-e22", "user_id": "k008", "type": "EVENT", "title": "the matter", "members": ["k008-s6B", "k008-s6C", "k008-s6D", "k008-s6E", "k008-s6F", "k008-s6A"]}
+{"edge_id": "k008-e23", "user_id": "k008", "type": "EVENT", "title": "where the camping stove went", "members": ["k008-s7A", "k008-s7B", "k008-s7C"]}
+{"edge_id": "k008-e24", "user_id": "k008", "type": "STATE", "title": "things that were lent or found", "members": ["k008-s7A", "k008-s7D"]}
+{"edge_id": "k008-e25", "user_id": "k008", "type": "STATE", "title": "Yusuf", "members": ["k008-s8B", "k008-s8A", "k008-s8D", "k008-s8C"]}
+{"edge_id": "k008-e26", "user_id": "k008", "type": "STATE", "title": "Danika", "members": ["k008-s8F", "k008-s8G", "k008-s8E", "k008-s8H"]}
+{"edge_id": "k008-e27", "user_id": "k008", "type": "EVENT", "title": "favours that friends did for me", "members": ["k008-s8A", "k008-s8E"]}
+{"edge_id": "k008-e28", "user_id": "k008", "type": "STATE", "title": "what my friends don't eat", "members": ["k008-s8B", "k008-s8C", "k008-s8H"]}
+{"edge_id": "k008-e29", "user_id": "k008", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k008-s9A", "k008-s9B", "k008-s9C", "k008-s9F"]}
+{"edge_id": "k008-e30", "user_id": "k008", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k008-s9B", "k008-s9C", "k008-s9F", "k008-s9G", "k008-s9H"]}
+{"edge_id": "k008-e31", "user_id": "k008", "type": "EVENT", "title": "pottery gift", "members": ["k008-s10A", "k008-s10B", "k008-s10C", "k008-s10D", "k008-s10E", "k008-s10F"]}
+{"edge_id": "k008-e32", "user_id": "k008", "type": "STATE", "title": "me", "members": ["k008-s10A", "k008-s10B", "k008-s10D", "k008-s10E", "k008-s10E2", "k008-s10F", "k008-s10F2"]}
+{"edge_id": "k008-e33", "user_id": "k008", "type": "DEPENDENCY", "title": "belongs together", "members": ["k008-s10A", "k008-s10F"]}
+{"edge_id": "k009-e01", "user_id": "k009", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k009-s1A", "k009-s1E", "k009-s1C", "k009-s1B", "k009-s1D"]}
+{"edge_id": "k009-e02", "user_id": "k009", "type": "STATE", "title": "who has the permit", "members": ["k009-s1C", "k009-s1B", "k009-s1D"]}
+{"edge_id": "k009-e03", "user_id": "k009", "type": "EVENT", "title": "messages of the week", "members": ["k009-s1A", "k009-s1E", "k009-s1F", "k009-s1C", "k009-s1B", "k009-s1D", "k009-s1G"]}
+{"edge_id": "k009-e04", "user_id": "k009", "type": "EVENT", "title": "car repair", "members": ["k009-s2D", "k009-s2A", "k009-s2B", "k009-s2C", "k009-s2G", "k009-s2E", "k009-s2F"]}
+{"edge_id": "k009-e05", "user_id": "k009", "type": "STATE", "title": "me", "members": ["k009-s2A", "k009-s2B", "k009-s2B2", "k009-s2E", "k009-s2F", "k009-s2F2"]}
+{"edge_id": "k009-e06", "user_id": "k009", "type": "STATE", "title": "Ambrose", "members": ["k009-s2D", "k009-s2C", "k009-s2G"]}
+{"edge_id": "k009-e07", "user_id": "k009", "type": "DEPENDENCY", "title": "belongs together", "members": ["k009-s2G", "k009-s2E"]}
+{"edge_id": "k009-e08", "user_id": "k009", "type": "STATE", "title": "changed over time", "members": ["k009-s2A", "k009-s2B", "k009-s2F"]}
+{"edge_id": "k009-e09", "user_id": "k009", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k009-s3A", "k009-s3C", "k009-s3B", "k009-s3H"]}
+{"edge_id": "k009-e10", "user_id": "k009", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k009-s3G", "k009-s3D", "k009-s3E"]}
+{"edge_id": "k009-e11", "user_id": "k009", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k009-s3G", "k009-s3A", "k009-s3D", "k009-s3B", "k009-s3E"]}
+{"edge_id": "k009-e12", "user_id": "k009", "type": "EVENT", "title": "messages from these weeks", "members": ["k009-s3G", "k009-s3A", "k009-s3C", "k009-s3D", "k009-s3B", "k009-s3E", "k009-s3H", "k009-s3I"]}
+{"edge_id": "k009-e13", "user_id": "k009", "type": "EVENT", "title": "building site", "members": ["k009-s4A", "k009-s4B", "k009-s4C", "k009-s4D", "k009-s4E", "k009-s4F", "k009-s4G"]}
+{"edge_id": "k009-e14", "user_id": "k009", "type": "STATE", "title": "Ulla", "members": ["k009-s4B", "k009-s4D", "k009-s4G"]}
+{"edge_id": "k009-e15", "user_id": "k009", "type": "DEPENDENCY", "title": "belongs together", "members": ["k009-s4A", "k009-s4B", "k009-s4G"]}
+{"edge_id": "k009-e16", "user_id": "k009", "type": "DEPENDENCY", "title": "belongs together", "members": ["k009-s4A", "k009-s4B", "k009-s4F", "k009-s4G"]}
+{"edge_id": "k009-e17", "user_id": "k009", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k009-s5A", "k009-s5C", "k009-s5B"]}
+{"edge_id": "k009-e18", "user_id": "k009", "type": "EVENT", "title": "the project", "members": ["k009-s5D", "k009-s5A", "k009-s5C", "k009-s5B", "k009-s5E"]}
+{"edge_id": "k009-e19", "user_id": "k009", "type": "INTENT", "title": "dates to remember", "members": ["k009-s5F", "k009-s5A", "k009-s5C", "k009-s5B"]}
+{"edge_id": "k009-e20", "user_id": "k009", "type": "EVENT", "title": "my museums", "members": ["k009-s6C", "k009-s6B", "k009-s6D", "k009-s6A"]}
+{"edge_id": "k009-e21", "user_id": "k009", "type": "EVENT", "title": "everything about museums", "members": ["k009-s6C", "k009-s6B", "k009-s6G", "k009-s6H", "k009-s6F", "k009-s6D", "k009-s6A"]}
+{"edge_id": "k009-e22", "user_id": "k009", "type": "INTENT", "title": "plans", "members": ["k009-s6H", "k009-s6F"]}
+{"edge_id": "k009-e23", "user_id": "k009", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k009-s7A", "k009-s7B", "k009-s7C", "k009-s7D"]}
+{"edge_id": "k009-e24", "user_id": "k009", "type": "STATE", "title": "where everybody is", "members": ["k009-s7A", "k009-s7C"]}
+{"edge_id": "k009-e25", "user_id": "k009", "type": "INTENT", "title": "the new prices", "members": ["k009-s7D", "k009-s7F"]}
+{"edge_id": "k009-e26", "user_id": "k009", "type": "STATE", "title": "who is busy on which day", "members": ["k009-s8B", "k009-s8A", "k009-s8C", "k009-s8E"]}
+{"edge_id": "k009-e27", "user_id": "k009", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k009-s8B", "k009-s8D", "k009-s8A", "k009-s8C"]}
+{"edge_id": "k009-e28", "user_id": "k009", "type": "EVENT", "title": "messages from these weeks", "members": ["k009-s8B", "k009-s8G", "k009-s8D", "k009-s8F", "k009-s8A", "k009-s8C", "k009-s8E"]}
+{"edge_id": "k009-e29", "user_id": "k009", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k009-s9A", "k009-s9B", "k009-s9C", "k009-s9D"]}
+{"edge_id": "k009-e30", "user_id": "k009", "type": "EVENT", "title": "spending around the class fund", "members": ["k009-s9B", "k009-s9C", "k009-s9D", "k009-s9G", "k009-s9H"]}
+{"edge_id": "k009-e31", "user_id": "k009", "type": "INTENT", "title": "what my grandfather likes and doesn't like", "members": ["k009-s10B", "k009-s10A", "k009-s10C"]}
+{"edge_id": "k009-e32", "user_id": "k009", "type": "STATE", "title": "my grandfather", "members": ["k009-s10D", "k009-s10B", "k009-s10A", "k009-s10C"]}
+{"edge_id": "k009-e33", "user_id": "k009", "type": "STATE", "title": "my partner", "members": ["k009-s10F", "k009-s10E", "k009-s10G"]}
+{"edge_id": "k009-e34", "user_id": "k009", "type": "STATE", "title": "health in the family", "members": ["k009-s10D", "k009-s10G"]}
+{"edge_id": "k010-e01", "user_id": "k010", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k010-s1A", "k010-s1D", "k010-s1B", "k010-s1E", "k010-s1C"]}
+{"edge_id": "k010-e02", "user_id": "k010", "type": "STATE", "title": "who has the permit", "members": ["k010-s1D", "k010-s1B", "k010-s1C"]}
+{"edge_id": "k010-e03", "user_id": "k010", "type": "EVENT", "title": "messages of the week", "members": ["k010-s1A", "k010-s1D", "k010-s1F", "k010-s1G", "k010-s1B", "k010-s1E", "k010-s1C"]}
+{"edge_id": "k010-e04", "user_id": "k010", "type": "EVENT", "title": "charity run", "members": ["k010-s2A", "k010-s2B", "k010-s2C", "k010-s2D", "k010-s2E", "k010-s2F", "k010-s2G", "k010-s2H"]}
+{"edge_id": "k010-e05", "user_id": "k010", "type": "STATE", "title": "Percival", "members": ["k010-s2A", "k010-s2E", "k010-s2H"]}
+{"edge_id": "k010-e06", "user_id": "k010", "type": "STATE", "title": "Consuelo", "members": ["k010-s2B", "k010-s2D", "k010-s2D2"]}
+{"edge_id": "k010-e07", "user_id": "k010", "type": "STATE", "title": "Osvaldo", "members": ["k010-s2C", "k010-s2F", "k010-s2F2"]}
+{"edge_id": "k010-e08", "user_id": "k010", "type": "DEPENDENCY", "title": "belongs together", "members": ["k010-s2E", "k010-s2F"]}
+{"edge_id": "k010-e09", "user_id": "k010", "type": "DEPENDENCY", "title": "belongs together", "members": ["k010-s2B", "k010-s2D"]}
+{"edge_id": "k010-e10", "user_id": "k010", "type": "EVENT", "title": "my plants", "members": ["k010-s3C", "k010-s3A", "k010-s3B"]}
+{"edge_id": "k010-e11", "user_id": "k010", "type": "EVENT", "title": "everything about plants", "members": ["k010-s3C", "k010-s3H", "k010-s3A", "k010-s3G", "k010-s3B", "k010-s3F"]}
+{"edge_id": "k010-e12", "user_id": "k010", "type": "INTENT", "title": "plans", "members": ["k010-s3H", "k010-s3F"]}
+{"edge_id": "k010-e13", "user_id": "k010", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k010-s4A", "k010-s4B", "k010-s4C", "k010-s4D"]}
+{"edge_id": "k010-e14", "user_id": "k010", "type": "EVENT", "title": "spending around the class fund", "members": ["k010-s4B", "k010-s4C", "k010-s4D", "k010-s4G", "k010-s4H"]}
+{"edge_id": "k010-e15", "user_id": "k010", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k010-s5B", "k010-s5A", "k010-s5C"]}
+{"edge_id": "k010-e16", "user_id": "k010", "type": "STATE", "title": "rules", "members": ["k010-s5A", "k010-s5E"]}
+{"edge_id": "k010-e17", "user_id": "k010", "type": "EVENT", "title": "the matter", "members": ["k010-s5B", "k010-s5A", "k010-s5F", "k010-s5E", "k010-s5C", "k010-s5D"]}
+{"edge_id": "k010-e18", "user_id": "k010", "type": "EVENT", "title": "where the suitcase went", "members": ["k010-s6A", "k010-s6B", "k010-s6C"]}
+{"edge_id": "k010-e19", "user_id": "k010", "type": "STATE", "title": "things that were lent or found", "members": ["k010-s6A", "k010-s6D"]}
+{"edge_id": "k010-e20", "user_id": "k010", "type": "EVENT", "title": "warehouse stock", "members": ["k010-s7A", "k010-s7B", "k010-s7C", "k010-s7D", "k010-s7E", "k010-s7F", "k010-s7G", "k010-s7H"]}
+{"edge_id": "k010-e21", "user_id": "k010", "type": "STATE", "title": "Hyejin", "members": ["k010-s7A", "k010-s7E", "k010-s7F"]}
+{"edge_id": "k010-e22", "user_id": "k010", "type": "STATE", "title": "Petra", "members": ["k010-s7C", "k010-s7G", "k010-s7C2"]}
+{"edge_id": "k010-e23", "user_id": "k010", "type": "STATE", "title": "changed over time", "members": ["k010-s7A", "k010-s7B", "k010-s7C"]}
+{"edge_id": "k010-e24", "user_id": "k010", "type": "DEPENDENCY", "title": "belongs together", "members": ["k010-s7A", "k010-s7B", "k010-s7C", "k010-s7F"]}
+{"edge_id": "k010-e25", "user_id": "k010", "type": "DEPENDENCY", "title": "belongs together", "members": ["k010-s7C", "k010-s7G"]}
+{"edge_id": "k010-e26", "user_id": "k010", "type": "STATE", "title": "Oona", "members": ["k010-s8B", "k010-s8D", "k010-s8C", "k010-s8A"]}
+{"edge_id": "k010-e27", "user_id": "k010", "type": "STATE", "title": "Thaddeus", "members": ["k010-s8H", "k010-s8E", "k010-s8F", "k010-s8G"]}
+{"edge_id": "k010-e28", "user_id": "k010", "type": "EVENT", "title": "favours that friends did for me", "members": ["k010-s8A", "k010-s8E"]}
+{"edge_id": "k010-e29", "user_id": "k010", "type": "STATE", "title": "what my friends don't eat", "members": ["k010-s8B", "k010-s8H", "k010-s8C"]}
+{"edge_id": "k010-e30", "user_id": "k010", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k010-s9D", "k010-s9C", "k010-s9B", "k010-s9A"]}
+{"edge_id": "k010-e31", "user_id": "k010", "type": "STATE", "title": "the time was changed", "members": ["k010-s9O", "k010-s9A"]}
+{"edge_id": "k010-e32", "user_id": "k010", "type": "STATE", "title": "how long the way takes", "members": ["k010-s9P", "k010-s9C"]}
+{"edge_id": "k010-e33", "user_id": "k010", "type": "EVENT", "title": "the appointment", "members": ["k010-s9O", "k010-s9D", "k010-s9E", "k010-s9C", "k010-s9F", "k010-s9B", "k010-s9A"]}
+{"edge_id": "k010-e34", "user_id": "k010", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k010-s10D", "k010-s10A", "k010-s10B", "k010-s10C"]}
+{"edge_id": "k010-e35", "user_id": "k010", "type": "STATE", "title": "the halls", "members": ["k010-s10A", "k010-s10C"]}
+{"edge_id": "k010-e36", "user_id": "k010", "type": "EVENT", "title": "flowers", "members": ["k010-s10D", "k010-s10B"]}
+{"edge_id": "k011-e01", "user_id": "k011", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k011-s1B", "k011-s1D", "k011-s1C", "k011-s1A"]}
+{"edge_id": "k011-e02", "user_id": "k011", "type": "STATE", "title": "the time was changed", "members": ["k011-s1O", "k011-s1A"]}
+{"edge_id": "k011-e03", "user_id": "k011", "type": "STATE", "title": "how long the way takes", "members": ["k011-s1P", "k011-s1C"]}
+{"edge_id": "k011-e04", "user_id": "k011", "type": "EVENT", "title": "the appointment", "members": ["k011-s1O", "k011-s1E", "k011-s1B", "k011-s1F", "k011-s1D", "k011-s1C", "k011-s1A"]}
+{"edge_id": "k011-e05", "user_id": "k011", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k011-s2B", "k011-s2A", "k011-s2C"]}
+{"edge_id": "k011-e06", "user_id": "k011", "type": "STATE", "title": "rules", "members": ["k011-s2E", "k011-s2A"]}
+{"edge_id": "k011-e07", "user_id": "k011", "type": "EVENT", "title": "the matter", "members": ["k011-s2B", "k011-s2E", "k011-s2A", "k011-s2D", "k011-s2F", "k011-s2C"]}
+{"edge_id": "k011-e08", "user_id": "k011", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k011-s3B", "k011-s3A", "k011-s3C", "k011-s3D"]}
+{"edge_id": "k011-e09", "user_id": "k011", "type": "STATE", "title": "Otto", "members": ["k011-s3B", "k011-s3F"]}
+{"edge_id": "k011-e10", "user_id": "k011", "type": "EVENT", "title": "the storm", "members": ["k011-s3C", "k011-s3E", "k011-s3D"]}
+{"edge_id": "k011-e11", "user_id": "k011", "type": "STATE", "title": "who is busy on which day", "members": ["k011-s4B", "k011-s4E", "k011-s4A", "k011-s4C"]}
+{"edge_id": "k011-e12", "user_id": "k011", "type": "DEPENDENCY", "title": "finding a day for the dinner at Two Sisters", "members": ["k011-s4B", "k011-s4D", "k011-s4A", "k011-s4C"]}
+{"edge_id": "k011-e13", "user_id": "k011", "type": "EVENT", "title": "messages from these weeks", "members": ["k011-s4B", "k011-s4E", "k011-s4D", "k011-s4A", "k011-s4F", "k011-s4G", "k011-s4C"]}
+{"edge_id": "k011-e14", "user_id": "k011", "type": "EVENT", "title": "where the suitcase went", "members": ["k011-s5A", "k011-s5B", "k011-s5C"]}
+{"edge_id": "k011-e15", "user_id": "k011", "type": "STATE", "title": "things that were lent or found", "members": ["k011-s5A", "k011-s5D"]}
+{"edge_id": "k011-e16", "user_id": "k011", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k011-s6C", "k011-s6B", "k011-s6A"]}
+{"edge_id": "k011-e17", "user_id": "k011", "type": "EVENT", "title": "the project", "members": ["k011-s6E", "k011-s6D", "k011-s6C", "k011-s6B", "k011-s6A"]}
+{"edge_id": "k011-e18", "user_id": "k011", "type": "INTENT", "title": "dates to remember", "members": ["k011-s6C", "k011-s6F", "k011-s6B", "k011-s6A"]}
+{"edge_id": "k011-e19", "user_id": "k011", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k011-s7A", "k011-s7H", "k011-s7B", "k011-s7C"]}
+{"edge_id": "k011-e20", "user_id": "k011", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k011-s7D", "k011-s7E", "k011-s7G"]}
+{"edge_id": "k011-e21", "user_id": "k011", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k011-s7A", "k011-s7D", "k011-s7E", "k011-s7B", "k011-s7G"]}
+{"edge_id": "k011-e22", "user_id": "k011", "type": "EVENT", "title": "messages from these weeks", "members": ["k011-s7A", "k011-s7I", "k011-s7D", "k011-s7E", "k011-s7H", "k011-s7B", "k011-s7C", "k011-s7G"]}
+{"edge_id": "k011-e23", "user_id": "k011", "type": "EVENT", "title": "outage review", "members": ["k011-s8A", "k011-s8B", "k011-s8C", "k011-s8D", "k011-s8E", "k011-s8F", "k011-s8G", "k011-s8H"]}
+{"edge_id": "k011-e24", "user_id": "k011", "type": "STATE", "title": "Fiona", "members": ["k011-s8B", "k011-s8E", "k011-s8B2", "k011-s8H", "k011-s8H2"]}
+{"edge_id": "k011-e25", "user_id": "k011", "type": "DEPENDENCY", "title": "belongs together", "members": ["k011-s8E", "k011-s8H"]}
+{"edge_id": "k011-e26", "user_id": "k011", "type": "DEPENDENCY", "title": "belongs together", "members": ["k011-s8F", "k011-s8G"]}
+{"edge_id": "k011-e27", "user_id": "k011", "type": "INTENT", "title": "what my grandfather likes and doesn't like", "members": ["k011-s9A", "k011-s9C", "k011-s9B"]}
+{"edge_id": "k011-e28", "user_id": "k011", "type": "STATE", "title": "my grandfather", "members": ["k011-s9A", "k011-s9C", "k011-s9D", "k011-s9B"]}
+{"edge_id": "k011-e29", "user_id": "k011", "type": "STATE", "title": "my mother-in-law", "members": ["k011-s9G", "k011-s9E", "k011-s9F"]}
+{"edge_id": "k011-e30", "user_id": "k011", "type": "STATE", "title": "health in the family", "members": ["k011-s9G", "k011-s9D"]}
+{"edge_id": "k011-e31", "user_id": "k011", "type": "EVENT", "title": "grandpa outing", "members": ["k011-s10B", "k011-s10A", "k011-s10C", "k011-s10D", "k011-s10E", "k011-s10F", "k011-s10G"]}
+{"edge_id": "k011-e32", "user_id": "k011", "type": "STATE", "title": "me", "members": ["k011-s10B", "k011-s10A", "k011-s10D", "k011-s10B2", "k011-s10F", "k011-s10D2", "k011-s10G"]}
+{"edge_id": "k011-e33", "user_id": "k011", "type": "DEPENDENCY", "title": "belongs together", "members": ["k011-s10B", "k011-s10C"]}
+{"edge_id": "k012-e01", "user_id": "k012", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k012-s1B", "k012-s1A", "k012-s1C", "k012-s1D"]}
+{"edge_id": "k012-e02", "user_id": "k012", "type": "INTENT", "title": "preparing the trip", "members": ["k012-s1A", "k012-s1F", "k012-s1E"]}
+{"edge_id": "k012-e03", "user_id": "k012", "type": "STATE", "title": "the passport", "members": ["k012-s1B", "k012-s1D"]}
+{"edge_id": "k012-e04", "user_id": "k012", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k012-s2C", "k012-s2A", "k012-s2B"]}
+{"edge_id": "k012-e05", "user_id": "k012", "type": "EVENT", "title": "the project", "members": ["k012-s2D", "k012-s2C", "k012-s2A", "k012-s2B", "k012-s2E"]}
+{"edge_id": "k012-e06", "user_id": "k012", "type": "INTENT", "title": "dates to remember", "members": ["k012-s2C", "k012-s2F", "k012-s2A", "k012-s2B"]}
+{"edge_id": "k012-e07", "user_id": "k012", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k012-s3A", "k012-s3B", "k012-s3C", "k012-s3D"]}
+{"edge_id": "k012-e08", "user_id": "k012", "type": "EVENT", "title": "spending around the class fund", "members": ["k012-s3B", "k012-s3C", "k012-s3D", "k012-s3G", "k012-s3H"]}
+{"edge_id": "k012-e09", "user_id": "k012", "type": "STATE", "title": "who is busy on which day", "members": ["k012-s4E", "k012-s4C", "k012-s4B", "k012-s4A"]}
+{"edge_id": "k012-e10", "user_id": "k012", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k012-s4C", "k012-s4D", "k012-s4B", "k012-s4A"]}
+{"edge_id": "k012-e11", "user_id": "k012", "type": "EVENT", "title": "messages from these weeks", "members": ["k012-s4E", "k012-s4C", "k012-s4D", "k012-s4B", "k012-s4F", "k012-s4G", "k012-s4A"]}
+{"edge_id": "k012-e12", "user_id": "k012", "type": "STATE", "title": "Rafael", "members": ["k012-s5B", "k012-s5C", "k012-s5D", "k012-s5A"]}
+{"edge_id": "k012-e13", "user_id": "k012", "type": "STATE", "title": "Renata", "members": ["k012-s5G", "k012-s5F", "k012-s5H", "k012-s5E"]}
+{"edge_id": "k012-e14", "user_id": "k012", "type": "EVENT", "title": "favours that friends did for me", "members": ["k012-s5A", "k012-s5E"]}
+{"edge_id": "k012-e15", "user_id": "k012", "type": "STATE", "title": "what my friends don't eat", "members": ["k012-s5B", "k012-s5C", "k012-s5H"]}
+{"edge_id": "k012-e16", "user_id": "k012", "type": "EVENT", "title": "house plants", "members": ["k012-s6A", "k012-s6B", "k012-s6C", "k012-s6H", "k012-s6D", "k012-s6I", "k012-s6E", "k012-s6F", "k012-s6G"]}
+{"edge_id": "k012-e17", "user_id": "k012", "type": "STATE", "title": "me", "members": ["k012-s6A", "k012-s6C", "k012-s6D", "k012-s6E", "k012-s6D2", "k012-s6G", "k012-s6G2"]}
+{"edge_id": "k012-e18", "user_id": "k012", "type": "DEPENDENCY", "title": "belongs together", "members": ["k012-s6B", "k012-s6C", "k012-s6D", "k012-s6I"]}
+{"edge_id": "k012-e19", "user_id": "k012", "type": "STATE", "title": "changed over time", "members": ["k012-s6A", "k012-s6G"]}
+{"edge_id": "k012-e20", "user_id": "k012", "type": "EVENT", "title": "my plants", "members": ["k012-s7C", "k012-s7B", "k012-s7D", "k012-s7A"]}
+{"edge_id": "k012-e21", "user_id": "k012", "type": "EVENT", "title": "everything about plants", "members": ["k012-s7C", "k012-s7G", "k012-s7B", "k012-s7D", "k012-s7A", "k012-s7F", "k012-s7H"]}
+{"edge_id": "k012-e22", "user_id": "k012", "type": "INTENT", "title": "plans", "members": ["k012-s7F", "k012-s7H"]}
+{"edge_id": "k012-e23", "user_id": "k012", "type": "INTENT", "title": "what Dad likes and doesn't like", "members": ["k012-s8C", "k012-s8B", "k012-s8A"]}
+{"edge_id": "k012-e24", "user_id": "k012", "type": "STATE", "title": "Dad", "members": ["k012-s8C", "k012-s8B", "k012-s8D", "k012-s8A"]}
+{"edge_id": "k012-e25", "user_id": "k012", "type": "STATE", "title": "Mum", "members": ["k012-s8E", "k012-s8G", "k012-s8F"]}
+{"edge_id": "k012-e26", "user_id": "k012", "type": "STATE", "title": "health in the family", "members": ["k012-s8G", "k012-s8D"]}
+{"edge_id": "k012-e27", "user_id": "k012", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k012-s9C", "k012-s9B", "k012-s9A"]}
+{"edge_id": "k012-e28", "user_id": "k012", "type": "STATE", "title": "the time was changed", "members": ["k012-s9O", "k012-s9A"]}
+{"edge_id": "k012-e29", "user_id": "k012", "type": "STATE", "title": "how long the way takes", "members": ["k012-s9P", "k012-s9C"]}
+{"edge_id": "k012-e30", "user_id": "k012", "type": "EVENT", "title": "the appointment", "members": ["k012-s9O", "k012-s9C", "k012-s9B", "k012-s9F", "k012-s9A", "k012-s9E"]}
+{"edge_id": "k012-e31", "user_id": "k012", "type": "EVENT", "title": "home dinner", "members": ["k012-s10D", "k012-s10A", "k012-s10B", "k012-s10C", "k012-s10E", "k012-s10F", "k012-s10G"]}
+{"edge_id": "k012-e32", "user_id": "k012", "type": "STATE", "title": "me", "members": ["k012-s10D", "k012-s10A", "k012-s10F"]}
+{"edge_id": "k012-e33", "user_id": "k012", "type": "STATE", "title": "Ayesha", "members": ["k012-s10B", "k012-s10E", "k012-s10G2"]}
+{"edge_id": "k012-e34", "user_id": "k012", "type": "STATE", "title": "Reuben", "members": ["k012-s10C", "k012-s10G", "k012-s10C2"]}
+{"edge_id": "k012-e35", "user_id": "k012", "type": "DEPENDENCY", "title": "belongs together", "members": ["k012-s10A", "k012-s10B"]}
+{"edge_id": "k012-e36", "user_id": "k012", "type": "DEPENDENCY", "title": "belongs together", "members": ["k012-s10F", "k012-s10G"]}
+{"edge_id": "k013-e01", "user_id": "k013", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k013-s1A", "k013-s1B", "k013-s1C", "k013-s1D"]}
+{"edge_id": "k013-e02", "user_id": "k013", "type": "STATE", "title": "where everybody is", "members": ["k013-s1A", "k013-s1C"]}
+{"edge_id": "k013-e03", "user_id": "k013", "type": "INTENT", "title": "the new prices", "members": ["k013-s1D", "k013-s1F"]}
+{"edge_id": "k013-e04", "user_id": "k013", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k013-s2A", "k013-s2H", "k013-s2B", "k013-s2C"]}
+{"edge_id": "k013-e05", "user_id": "k013", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k013-s2E", "k013-s2G", "k013-s2D"]}
+{"edge_id": "k013-e06", "user_id": "k013", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k013-s2A", "k013-s2E", "k013-s2B", "k013-s2G", "k013-s2D"]}
+{"edge_id": "k013-e07", "user_id": "k013", "type": "EVENT", "title": "messages from these weeks", "members": ["k013-s2A", "k013-s2H", "k013-s2I", "k013-s2E", "k013-s2B", "k013-s2G", "k013-s2C", "k013-s2D"]}
+{"edge_id": "k013-e08", "user_id": "k013", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k013-s3A", "k013-s3B", "k013-s3C", "k013-s3D", "k013-s3E"]}
+{"edge_id": "k013-e09", "user_id": "k013", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k013-s3B", "k013-s3C", "k013-s3D", "k013-s3E", "k013-s3G", "k013-s3H"]}
+{"edge_id": "k013-e10", "user_id": "k013", "type": "STATE", "title": "Idris", "members": ["k013-s4A", "k013-s4D", "k013-s4B", "k013-s4C"]}
+{"edge_id": "k013-e11", "user_id": "k013", "type": "STATE", "title": "Beatriz", "members": ["k013-s4F", "k013-s4H", "k013-s4G", "k013-s4E"]}
+{"edge_id": "k013-e12", "user_id": "k013", "type": "EVENT", "title": "favours that friends did for me", "members": ["k013-s4A", "k013-s4E"]}
+{"edge_id": "k013-e13", "user_id": "k013", "type": "STATE", "title": "what my friends don't eat", "members": ["k013-s4H", "k013-s4B", "k013-s4C"]}
+{"edge_id": "k013-e14", "user_id": "k013", "type": "EVENT", "title": "where the cool box went", "members": ["k013-s5A", "k013-s5B", "k013-s5C"]}
+{"edge_id": "k013-e15", "user_id": "k013", "type": "STATE", "title": "things that were lent or found", "members": ["k013-s5A", "k013-s5D"]}
+{"edge_id": "k013-e16", "user_id": "k013", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k013-s6C", "k013-s6A", "k013-s6D", "k013-s6B"]}
+{"edge_id": "k013-e17", "user_id": "k013", "type": "STATE", "title": "the time was changed", "members": ["k013-s6O", "k013-s6A"]}
+{"edge_id": "k013-e18", "user_id": "k013", "type": "STATE", "title": "how long the way takes", "members": ["k013-s6P", "k013-s6C"]}
+{"edge_id": "k013-e19", "user_id": "k013", "type": "EVENT", "title": "the appointment", "members": ["k013-s6O", "k013-s6C", "k013-s6F", "k013-s6A", "k013-s6D", "k013-s6E", "k013-s6B"]}
+{"edge_id": "k013-e20", "user_id": "k013", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k013-s7A", "k013-s7C", "k013-s7B", "k013-s7D", "k013-s7E"]}
+{"edge_id": "k013-e21", "user_id": "k013", "type": "STATE", "title": "who has the permit", "members": ["k013-s7C", "k013-s7B", "k013-s7D"]}
+{"edge_id": "k013-e22", "user_id": "k013", "type": "EVENT", "title": "messages of the week", "members": ["k013-s7A", "k013-s7G", "k013-s7C", "k013-s7B", "k013-s7D", "k013-s7E", "k013-s7F"]}
+{"edge_id": "k013-e23", "user_id": "k013", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k013-s8B", "k013-s8C", "k013-s8A"]}
+{"edge_id": "k013-e24", "user_id": "k013", "type": "STATE", "title": "rules", "members": ["k013-s8E", "k013-s8A"]}
+{"edge_id": "k013-e25", "user_id": "k013", "type": "EVENT", "title": "the matter", "members": ["k013-s8B", "k013-s8C", "k013-s8E", "k013-s8A", "k013-s8D", "k013-s8F"]}
+{"edge_id": "k013-e26", "user_id": "k013", "type": "EVENT", "title": "wedding toast", "members": ["k013-s9A", "k013-s9B", "k013-s9C", "k013-s9H", "k013-s9D", "k013-s9I", "k013-s9E", "k013-s9F", "k013-s9G"]}
+{"edge_id": "k013-e27", "user_id": "k013", "type": "STATE", "title": "me", "members": ["k013-s9A", "k013-s9C", "k013-s9C2", "k013-s9D", "k013-s9E", "k013-s9E2", "k013-s9G"]}
+{"edge_id": "k013-e28", "user_id": "k013", "type": "EVENT", "title": "cinema night", "members": ["k013-s10F", "k013-s10A", "k013-s10B", "k013-s10C", "k013-s10D", "k013-s10E"]}
+{"edge_id": "k013-e29", "user_id": "k013", "type": "STATE", "title": "me", "members": ["k013-s10F", "k013-s10B", "k013-s10F2"]}
+{"edge_id": "k013-e30", "user_id": "k013", "type": "STATE", "title": "Ayesha", "members": ["k013-s10C", "k013-s10D", "k013-s10C2"]}
+{"edge_id": "k013-e31", "user_id": "k013", "type": "DEPENDENCY", "title": "belongs together", "members": ["k013-s10A", "k013-s10E"]}
+{"edge_id": "k013-e32", "user_id": "k013", "type": "DEPENDENCY", "title": "belongs together", "members": ["k013-s10B", "k013-s10C"]}
+{"edge_id": "k014-e01", "user_id": "k014", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k014-s1B", "k014-s1C", "k014-s1A"]}
+{"edge_id": "k014-e02", "user_id": "k014", "type": "STATE", "title": "rules", "members": ["k014-s1E", "k014-s1A"]}
+{"edge_id": "k014-e03", "user_id": "k014", "type": "EVENT", "title": "the matter", "members": ["k014-s1B", "k014-s1E", "k014-s1C", "k014-s1A", "k014-s1F", "k014-s1D"]}
+{"edge_id": "k014-e04", "user_id": "k014", "type": "EVENT", "title": "my museums", "members": ["k014-s2C", "k014-s2B", "k014-s2A"]}
+{"edge_id": "k014-e05", "user_id": "k014", "type": "EVENT", "title": "everything about museums", "members": ["k014-s2C", "k014-s2B", "k014-s2A", "k014-s2F", "k014-s2H", "k014-s2G"]}
+{"edge_id": "k014-e06", "user_id": "k014", "type": "INTENT", "title": "plans", "members": ["k014-s2F", "k014-s2H"]}
+{"edge_id": "k014-e07", "user_id": "k014", "type": "EVENT", "title": "charity run", "members": ["k014-s3A", "k014-s3B", "k014-s3C", "k014-s3D", "k014-s3E", "k014-s3F", "k014-s3G", "k014-s3H"]}
+{"edge_id": "k014-e08", "user_id": "k014", "type": "STATE", "title": "Tariq", "members": ["k014-s3A", "k014-s3E", "k014-s3H"]}
+{"edge_id": "k014-e09", "user_id": "k014", "type": "STATE", "title": "Amara", "members": ["k014-s3B", "k014-s3D", "k014-s3D2"]}
+{"edge_id": "k014-e10", "user_id": "k014", "type": "STATE", "title": "Quentin", "members": ["k014-s3C", "k014-s3F", "k014-s3F2"]}
+{"edge_id": "k014-e11", "user_id": "k014", "type": "DEPENDENCY", "title": "belongs together", "members": ["k014-s3E", "k014-s3F"]}
+{"edge_id": "k014-e12", "user_id": "k014", "type": "DEPENDENCY", "title": "belongs together", "members": ["k014-s3B", "k014-s3D"]}
+{"edge_id": "k014-e13", "user_id": "k014", "type": "STATE", "title": "who is busy on which day", "members": ["k014-s4C", "k014-s4A", "k014-s4E", "k014-s4B"]}
+{"edge_id": "k014-e14", "user_id": "k014", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k014-s4C", "k014-s4D", "k014-s4A", "k014-s4B"]}
+{"edge_id": "k014-e15", "user_id": "k014", "type": "EVENT", "title": "messages from these weeks", "members": ["k014-s4C", "k014-s4D", "k014-s4A", "k014-s4G", "k014-s4F", "k014-s4E", "k014-s4B"]}
+{"edge_id": "k014-e16", "user_id": "k014", "type": "EVENT", "title": "where the cool box went", "members": ["k014-s5A", "k014-s5B", "k014-s5C"]}
+{"edge_id": "k014-e17", "user_id": "k014", "type": "STATE", "title": "things that were lent or found", "members": ["k014-s5A", "k014-s5D"]}
+{"edge_id": "k014-e18", "user_id": "k014", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k014-s6C", "k014-s6A", "k014-s6B"]}
+{"edge_id": "k014-e19", "user_id": "k014", "type": "EVENT", "title": "the project", "members": ["k014-s6C", "k014-s6D", "k014-s6A", "k014-s6B", "k014-s6E"]}
+{"edge_id": "k014-e20", "user_id": "k014", "type": "INTENT", "title": "dates to remember", "members": ["k014-s6C", "k014-s6A", "k014-s6B", "k014-s6F"]}
+{"edge_id": "k014-e21", "user_id": "k014", "type": "INTENT", "title": "what Dad likes and doesn't like", "members": ["k014-s7A", "k014-s7B", "k014-s7C"]}
+{"edge_id": "k014-e22", "user_id": "k014", "type": "STATE", "title": "Dad", "members": ["k014-s7A", "k014-s7B", "k014-s7C", "k014-s7D"]}
+{"edge_id": "k014-e23", "user_id": "k014", "type": "STATE", "title": "Mum", "members": ["k014-s7E", "k014-s7G", "k014-s7F"]}
+{"edge_id": "k014-e24", "user_id": "k014", "type": "STATE", "title": "health in the family", "members": ["k014-s7G", "k014-s7D"]}
+{"edge_id": "k014-e25", "user_id": "k014", "type": "EVENT", "title": "car repair", "members": ["k014-s8D", "k014-s8A", "k014-s8B", "k014-s8C", "k014-s8G", "k014-s8E", "k014-s8F"]}
+{"edge_id": "k014-e26", "user_id": "k014", "type": "STATE", "title": "me", "members": ["k014-s8A", "k014-s8B", "k014-s8B2", "k014-s8E", "k014-s8F", "k014-s8F2"]}
+{"edge_id": "k014-e27", "user_id": "k014", "type": "STATE", "title": "Mateus", "members": ["k014-s8D", "k014-s8C", "k014-s8G"]}
+{"edge_id": "k014-e28", "user_id": "k014", "type": "DEPENDENCY", "title": "belongs together", "members": ["k014-s8G", "k014-s8E"]}
+{"edge_id": "k014-e29", "user_id": "k014", "type": "STATE", "title": "changed over time", "members": ["k014-s8A", "k014-s8B", "k014-s8F"]}
+{"edge_id": "k014-e30", "user_id": "k014", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k014-s9C", "k014-s9H", "k014-s9B", "k014-s9A"]}
+{"edge_id": "k014-e31", "user_id": "k014", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k014-s9E", "k014-s9D", "k014-s9F", "k014-s9G"]}
+{"edge_id": "k014-e32", "user_id": "k014", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k014-s9E", "k014-s9D", "k014-s9F", "k014-s9C", "k014-s9G", "k014-s9B", "k014-s9A"]}
+{"edge_id": "k014-e33", "user_id": "k014", "type": "EVENT", "title": "messages from these weeks", "members": ["k014-s9E", "k014-s9D", "k014-s9F", "k014-s9C", "k014-s9G", "k014-s9H", "k014-s9I", "k014-s9B", "k014-s9A"]}
+{"edge_id": "k014-e34", "user_id": "k014", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k014-s10B", "k014-s10A", "k014-s10C", "k014-s10D"]}
+{"edge_id": "k014-e35", "user_id": "k014", "type": "INTENT", "title": "preparing the trip", "members": ["k014-s10A", "k014-s10F", "k014-s10E"]}
+{"edge_id": "k014-e36", "user_id": "k014", "type": "STATE", "title": "the passport", "members": ["k014-s10B", "k014-s10D"]}
+{"edge_id": "k015-e01", "user_id": "k015", "type": "STATE", "title": "who is busy on which day", "members": ["k015-s1B", "k015-s1C", "k015-s1A", "k015-s1E"]}
+{"edge_id": "k015-e02", "user_id": "k015", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k015-s1B", "k015-s1D", "k015-s1C", "k015-s1A"]}
+{"edge_id": "k015-e03", "user_id": "k015", "type": "EVENT", "title": "messages from these weeks", "members": ["k015-s1B", "k015-s1D", "k015-s1F", "k015-s1C", "k015-s1A", "k015-s1E", "k015-s1G"]}
+{"edge_id": "k015-e04", "user_id": "k015", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k015-s2C", "k015-s2A", "k015-s2B"]}
+{"edge_id": "k015-e05", "user_id": "k015", "type": "EVENT", "title": "the project", "members": ["k015-s2C", "k015-s2E", "k015-s2A", "k015-s2B", "k015-s2D"]}
+{"edge_id": "k015-e06", "user_id": "k015", "type": "INTENT", "title": "dates to remember", "members": ["k015-s2F", "k015-s2C", "k015-s2A", "k015-s2B"]}
+{"edge_id": "k015-e07", "user_id": "k015", "type": "EVENT", "title": "my museums", "members": ["k015-s3D", "k015-s3C", "k015-s3A", "k015-s3B"]}
+{"edge_id": "k015-e08", "user_id": "k015", "type": "EVENT", "title": "everything about museums", "members": ["k015-s3D", "k015-s3G", "k015-s3F", "k015-s3C", "k015-s3H", "k015-s3A", "k015-s3B"]}
+{"edge_id": "k015-e09", "user_id": "k015", "type": "INTENT", "title": "plans", "members": ["k015-s3F", "k015-s3H"]}
+{"edge_id": "k015-e10", "user_id": "k015", "type": "EVENT", "title": "solo trip", "members": ["k015-s4A", "k015-s4B", "k015-s4C", "k015-s4D", "k015-s4E", "k015-s4F", "k015-s4G"]}
+{"edge_id": "k015-e11", "user_id": "k015", "type": "STATE", "title": "me", "members": ["k015-s4A", "k015-s4D", "k015-s4E", "k015-s4E2", "k015-s4G"]}
+{"edge_id": "k015-e12", "user_id": "k015", "type": "STATE", "title": "changed over time", "members": ["k015-s4A", "k015-s4E"]}
+{"edge_id": "k015-e13", "user_id": "k015", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k015-s5B", "k015-s5A", "k015-s5C", "k015-s5D"]}
+{"edge_id": "k015-e14", "user_id": "k015", "type": "STATE", "title": "Otto", "members": ["k015-s5B", "k015-s5F"]}
+{"edge_id": "k015-e15", "user_id": "k015", "type": "EVENT", "title": "the storm", "members": ["k015-s5C", "k015-s5E", "k015-s5D"]}
+{"edge_id": "k015-e16", "user_id": "k015", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k015-s6B", "k015-s6C", "k015-s6A"]}
+{"edge_id": "k015-e17", "user_id": "k015", "type": "STATE", "title": "rules", "members": ["k015-s6E", "k015-s6A"]}
+{"edge_id": "k015-e18", "user_id": "k015", "type": "EVENT", "title": "the matter", "members": ["k015-s6B", "k015-s6C", "k015-s6F", "k015-s6E", "k015-s6D", "k015-s6A"]}
+{"edge_id": "k015-e19", "user_id": "k015", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k015-s7A", "k015-s7C", "k015-s7D", "k015-s7B", "k015-s7E"]}
+{"edge_id": "k015-e20", "user_id": "k015", "type": "STATE", "title": "who has the permit", "members": ["k015-s7C", "k015-s7D", "k015-s7B"]}
+{"edge_id": "k015-e21", "user_id": "k015", "type": "EVENT", "title": "messages of the week", "members": ["k015-s7A", "k015-s7F", "k015-s7C", "k015-s7D", "k015-s7B", "k015-s7E", "k015-s7G"]}
+{"edge_id": "k015-e22", "user_id": "k015", "type": "EVENT", "title": "strength training", "members": ["k015-s8A", "k015-s8B", "k015-s8C", "k015-s8H", "k015-s8D", "k015-s8E", "k015-s8F", "k015-s8I", "k015-s8G"]}
+{"edge_id": "k015-e23", "user_id": "k015", "type": "STATE", "title": "me", "members": ["k015-s8A", "k015-s8C", "k015-s8D", "k015-s8F", "k015-s8F2", "k015-s8G", "k015-s8G2"]}
+{"edge_id": "k015-e24", "user_id": "k015", "type": "STATE", "title": "changed over time", "members": ["k015-s8A", "k015-s8C", "k015-s8F"]}
+{"edge_id": "k015-e25", "user_id": "k015", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k015-s9C", "k015-s9H", "k015-s9A", "k015-s9B"]}
+{"edge_id": "k015-e26", "user_id": "k015", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k015-s9G", "k015-s9D", "k015-s9E"]}
+{"edge_id": "k015-e27", "user_id": "k015", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k015-s9G", "k015-s9A", "k015-s9D", "k015-s9B", "k015-s9E"]}
+{"edge_id": "k015-e28", "user_id": "k015", "type": "EVENT", "title": "messages from these weeks", "members": ["k015-s9C", "k015-s9G", "k015-s9H", "k015-s9A", "k015-s9D", "k015-s9B", "k015-s9E", "k015-s9I"]}
+{"edge_id": "k015-e29", "user_id": "k015", "type": "EVENT", "title": "where the sleeping bag went", "members": ["k015-s10A", "k015-s10B", "k015-s10C"]}
+{"edge_id": "k015-e30", "user_id": "k015", "type": "STATE", "title": "things that were lent or found", "members": ["k015-s10A", "k015-s10D"]}
+{"edge_id": "k016-e01", "user_id": "k016", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k016-s1D", "k016-s1A", "k016-s1C", "k016-s1B"]}
+{"edge_id": "k016-e02", "user_id": "k016", "type": "STATE", "title": "the time was changed", "members": ["k016-s1O", "k016-s1A"]}
+{"edge_id": "k016-e03", "user_id": "k016", "type": "STATE", "title": "how long the way takes", "members": ["k016-s1P", "k016-s1C"]}
+{"edge_id": "k016-e04", "user_id": "k016", "type": "EVENT", "title": "the appointment", "members": ["k016-s1O", "k016-s1D", "k016-s1A", "k016-s1E", "k016-s1C", "k016-s1F", "k016-s1B"]}
+{"edge_id": "k016-e05", "user_id": "k016", "type": "STATE", "title": "who is busy on which day", "members": ["k016-s2E", "k016-s2C", "k016-s2B", "k016-s2A"]}
+{"edge_id": "k016-e06", "user_id": "k016", "type": "DEPENDENCY", "title": "finding a day for the dinner at The Long Spoon", "members": ["k016-s2C", "k016-s2D", "k016-s2B", "k016-s2A"]}
+{"edge_id": "k016-e07", "user_id": "k016", "type": "EVENT", "title": "messages from these weeks", "members": ["k016-s2E", "k016-s2C", "k016-s2G", "k016-s2D", "k016-s2B", "k016-s2A", "k016-s2F"]}
+{"edge_id": "k016-e08", "user_id": "k016", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k016-s3A", "k016-s3B", "k016-s3C", "k016-s3D"]}
+{"edge_id": "k016-e09", "user_id": "k016", "type": "EVENT", "title": "spending around the class fund", "members": ["k016-s3B", "k016-s3C", "k016-s3D", "k016-s3G", "k016-s3H"]}
+{"edge_id": "k016-e10", "user_id": "k016", "type": "EVENT", "title": "work wardrobe", "members": ["k016-s4A", "k016-s4B", "k016-s4C", "k016-s4H", "k016-s4D", "k016-s4E", "k016-s4F", "k016-s4I"]}
+{"edge_id": "k016-e11", "user_id": "k016", "type": "STATE", "title": "me", "members": ["k016-s4A", "k016-s4A2", "k016-s4C", "k016-s4D", "k016-s4E", "k016-s4E2", "k016-s4F"]}
+{"edge_id": "k016-e12", "user_id": "k016", "type": "STATE", "title": "changed over time", "members": ["k016-s4A", "k016-s4B", "k016-s4E"]}
+{"edge_id": "k016-e13", "user_id": "k016", "type": "DEPENDENCY", "title": "belongs together", "members": ["k016-s4C", "k016-s4D", "k016-s4F", "k016-s4I"]}
+{"edge_id": "k016-e14", "user_id": "k016", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k016-s5D", "k016-s5A", "k016-s5B", "k016-s5C"]}
+{"edge_id": "k016-e15", "user_id": "k016", "type": "STATE", "title": "the halls", "members": ["k016-s5A", "k016-s5C"]}
+{"edge_id": "k016-e16", "user_id": "k016", "type": "EVENT", "title": "flowers", "members": ["k016-s5D", "k016-s5B"]}
+{"edge_id": "k016-e17", "user_id": "k016", "type": "STATE", "title": "Gwen", "members": ["k016-s6C", "k016-s6D", "k016-s6B", "k016-s6A"]}
+{"edge_id": "k016-e18", "user_id": "k016", "type": "STATE", "title": "Jurgen", "members": ["k016-s6F", "k016-s6G", "k016-s6E", "k016-s6H"]}
+{"edge_id": "k016-e19", "user_id": "k016", "type": "EVENT", "title": "favours that friends did for me", "members": ["k016-s6E", "k016-s6A"]}
+{"edge_id": "k016-e20", "user_id": "k016", "type": "STATE", "title": "what my friends don't eat", "members": ["k016-s6C", "k016-s6B", "k016-s6H"]}
+{"edge_id": "k016-e21", "user_id": "k016", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k016-s7A", "k016-s7B", "k016-s7C", "k016-s7D", "k016-s7E"]}
+{"edge_id": "k016-e22", "user_id": "k016", "type": "STATE", "title": "who has the permit", "members": ["k016-s7B", "k016-s7C", "k016-s7D"]}
+{"edge_id": "k016-e23", "user_id": "k016", "type": "EVENT", "title": "messages of the week", "members": ["k016-s7A", "k016-s7B", "k016-s7G", "k016-s7C", "k016-s7D", "k016-s7F", "k016-s7E"]}
+{"edge_id": "k016-e24", "user_id": "k016", "type": "INTENT", "title": "what Mum likes and doesn't like", "members": ["k016-s8B", "k016-s8A", "k016-s8C"]}
+{"edge_id": "k016-e25", "user_id": "k016", "type": "STATE", "title": "Mum", "members": ["k016-s8B", "k016-s8D", "k016-s8A", "k016-s8C"]}
+{"edge_id": "k016-e26", "user_id": "k016", "type": "STATE", "title": "my partner", "members": ["k016-s8E", "k016-s8F", "k016-s8G"]}
+{"edge_id": "k016-e27", "user_id": "k016", "type": "STATE", "title": "health in the family", "members": ["k016-s8D", "k016-s8G"]}
+{"edge_id": "k016-e28", "user_id": "k016", "type": "EVENT", "title": "charity run", "members": ["k016-s9A", "k016-s9B", "k016-s9C", "k016-s9D", "k016-s9E", "k016-s9F", "k016-s9G", "k016-s9H"]}
+{"edge_id": "k016-e29", "user_id": "k016", "type": "STATE", "title": "Desmond", "members": ["k016-s9A", "k016-s9E", "k016-s9H"]}
+{"edge_id": "k016-e30", "user_id": "k016", "type": "STATE", "title": "Dalia", "members": ["k016-s9B", "k016-s9D", "k016-s9D2"]}
+{"edge_id": "k016-e31", "user_id": "k016", "type": "STATE", "title": "Gideon", "members": ["k016-s9C", "k016-s9F", "k016-s9F2"]}
+{"edge_id": "k016-e32", "user_id": "k016", "type": "DEPENDENCY", "title": "belongs together", "members": ["k016-s9E", "k016-s9F"]}
+{"edge_id": "k016-e33", "user_id": "k016", "type": "DEPENDENCY", "title": "belongs together", "members": ["k016-s9B", "k016-s9D"]}
+{"edge_id": "k016-e34", "user_id": "k016", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k016-s10B", "k016-s10C", "k016-s10A"]}
+{"edge_id": "k016-e35", "user_id": "k016", "type": "STATE", "title": "rules", "members": ["k016-s10E", "k016-s10A"]}
+{"edge_id": "k016-e36", "user_id": "k016", "type": "EVENT", "title": "the matter", "members": ["k016-s10B", "k016-s10E", "k016-s10C", "k016-s10A", "k016-s10F", "k016-s10D"]}
+{"edge_id": "k017-e01", "user_id": "k017", "type": "EVENT", "title": "where the tent went", "members": ["k017-s1A", "k017-s1B", "k017-s1C"]}
+{"edge_id": "k017-e02", "user_id": "k017", "type": "STATE", "title": "things that were lent or found", "members": ["k017-s1A", "k017-s1D"]}
+{"edge_id": "k017-e03", "user_id": "k017", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k017-s2A", "k017-s2B", "k017-s2C", "k017-s2D"]}
+{"edge_id": "k017-e04", "user_id": "k017", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k017-s2B", "k017-s2C", "k017-s2D", "k017-s2G", "k017-s2H"]}
+{"edge_id": "k017-e05", "user_id": "k017", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k017-s3B", "k017-s3A", "k017-s3C", "k017-s3D"]}
+{"edge_id": "k017-e06", "user_id": "k017", "type": "INTENT", "title": "preparing the trip", "members": ["k017-s3A", "k017-s3F", "k017-s3E"]}
+{"edge_id": "k017-e07", "user_id": "k017", "type": "STATE", "title": "the passport", "members": ["k017-s3B", "k017-s3D"]}
+{"edge_id": "k017-e08", "user_id": "k017", "type": "STATE", "title": "Hamish", "members": ["k017-s4B", "k017-s4C", "k017-s4A", "k017-s4D"]}
+{"edge_id": "k017-e09", "user_id": "k017", "type": "STATE", "title": "Farrah", "members": ["k017-s4H", "k017-s4E", "k017-s4F", "k017-s4G"]}
+{"edge_id": "k017-e10", "user_id": "k017", "type": "EVENT", "title": "favours that friends did for me", "members": ["k017-s4E", "k017-s4A"]}
+{"edge_id": "k017-e11", "user_id": "k017", "type": "STATE", "title": "what my friends don't eat", "members": ["k017-s4H", "k017-s4B", "k017-s4C"]}
+{"edge_id": "k017-e12", "user_id": "k017", "type": "EVENT", "title": "my plants", "members": ["k017-s5A", "k017-s5D", "k017-s5C", "k017-s5B"]}
+{"edge_id": "k017-e13", "user_id": "k017", "type": "EVENT", "title": "everything about plants", "members": ["k017-s5A", "k017-s5H", "k017-s5D", "k017-s5F", "k017-s5C", "k017-s5B", "k017-s5G"]}
+{"edge_id": "k017-e14", "user_id": "k017", "type": "INTENT", "title": "plans", "members": ["k017-s5H", "k017-s5F"]}
+{"edge_id": "k017-e15", "user_id": "k017", "type": "INTENT", "title": "what my sister likes and doesn't like", "members": ["k017-s6C", "k017-s6A", "k017-s6B"]}
+{"edge_id": "k017-e16", "user_id": "k017", "type": "STATE", "title": "my sister", "members": ["k017-s6C", "k017-s6D", "k017-s6A", "k017-s6B"]}
+{"edge_id": "k017-e17", "user_id": "k017", "type": "STATE", "title": "Dad", "members": ["k017-s6E", "k017-s6G", "k017-s6F"]}
+{"edge_id": "k017-e18", "user_id": "k017", "type": "STATE", "title": "health in the family", "members": ["k017-s6D", "k017-s6G"]}
+{"edge_id": "k017-e19", "user_id": "k017", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k017-s7B", "k017-s7C", "k017-s7A"]}
+{"edge_id": "k017-e20", "user_id": "k017", "type": "STATE", "title": "the time was changed", "members": ["k017-s7O", "k017-s7A"]}
+{"edge_id": "k017-e21", "user_id": "k017", "type": "STATE", "title": "how long the way takes", "members": ["k017-s7P", "k017-s7C"]}
+{"edge_id": "k017-e22", "user_id": "k017", "type": "EVENT", "title": "the appointment", "members": ["k017-s7O", "k017-s7E", "k017-s7B", "k017-s7C", "k017-s7F", "k017-s7A"]}
+{"edge_id": "k017-e23", "user_id": "k017", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k017-s8B", "k017-s8A", "k017-s8H", "k017-s8C"]}
+{"edge_id": "k017-e24", "user_id": "k017", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k017-s8E", "k017-s8D", "k017-s8F", "k017-s8G"]}
+{"edge_id": "k017-e25", "user_id": "k017", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k017-s8E", "k017-s8D", "k017-s8B", "k017-s8F", "k017-s8A", "k017-s8G", "k017-s8C"]}
+{"edge_id": "k017-e26", "user_id": "k017", "type": "EVENT", "title": "messages from these weeks", "members": ["k017-s8E", "k017-s8D", "k017-s8B", "k017-s8F", "k017-s8I", "k017-s8A", "k017-s8G", "k017-s8H", "k017-s8C"]}
+{"edge_id": "k017-e27", "user_id": "k017", "type": "EVENT", "title": "choir solo", "members": ["k017-s9A", "k017-s9B", "k017-s9C", "k017-s9D", "k017-s9E", "k017-s9F", "k017-s9G"]}
+{"edge_id": "k017-e28", "user_id": "k017", "type": "STATE", "title": "Ulla", "members": ["k017-s9A", "k017-s9C", "k017-s9D", "k017-s9D2", "k017-s9F", "k017-s9G"]}
+{"edge_id": "k017-e29", "user_id": "k017", "type": "STATE", "title": "changed over time", "members": ["k017-s9D", "k017-s9G"]}
+{"edge_id": "k017-e30", "user_id": "k017", "type": "DEPENDENCY", "title": "belongs together", "members": ["k017-s9A", "k017-s9B", "k017-s9F"]}
+{"edge_id": "k017-e31", "user_id": "k017", "type": "EVENT", "title": "contract renewal", "members": ["k017-s10A", "k017-s10B", "k017-s10C", "k017-s10D", "k017-s10E", "k017-s10F", "k017-s10G"]}
+{"edge_id": "k017-e32", "user_id": "k017", "type": "STATE", "title": "Renata", "members": ["k017-s10B", "k017-s10E", "k017-s10G", "k017-s10G2"]}
+{"edge_id": "k017-e33", "user_id": "k017", "type": "STATE", "title": "Leilani", "members": ["k017-s10C", "k017-s10F", "k017-s10F2"]}
+{"edge_id": "k017-e34", "user_id": "k017", "type": "STATE", "title": "changed over time", "members": ["k017-s10B", "k017-s10C", "k017-s10F"]}
+{"edge_id": "k018-e01", "user_id": "k018", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k018-s1A", "k018-s1B", "k018-s1C", "k018-s1D"]}
+{"edge_id": "k018-e02", "user_id": "k018", "type": "STATE", "title": "where everybody is", "members": ["k018-s1A", "k018-s1C"]}
+{"edge_id": "k018-e03", "user_id": "k018", "type": "INTENT", "title": "the new prices", "members": ["k018-s1D", "k018-s1F"]}
+{"edge_id": "k018-e04", "user_id": "k018", "type": "EVENT", "title": "warehouse stock", "members": ["k018-s2A", "k018-s2B", "k018-s2C", "k018-s2D", "k018-s2E", "k018-s2F", "k018-s2G", "k018-s2H"]}
+{"edge_id": "k018-e05", "user_id": "k018", "type": "STATE", "title": "Sunniva", "members": ["k018-s2A", "k018-s2E", "k018-s2F"]}
+{"edge_id": "k018-e06", "user_id": "k018", "type": "STATE", "title": "Hanne", "members": ["k018-s2C", "k018-s2G", "k018-s2C2"]}
+{"edge_id": "k018-e07", "user_id": "k018", "type": "STATE", "title": "changed over time", "members": ["k018-s2A", "k018-s2B", "k018-s2C"]}
+{"edge_id": "k018-e08", "user_id": "k018", "type": "DEPENDENCY", "title": "belongs together", "members": ["k018-s2A", "k018-s2B", "k018-s2C", "k018-s2F"]}
+{"edge_id": "k018-e09", "user_id": "k018", "type": "DEPENDENCY", "title": "belongs together", "members": ["k018-s2C", "k018-s2G"]}
+{"edge_id": "k018-e10", "user_id": "k018", "type": "INTENT", "title": "what my old teacher likes and doesn't like", "members": ["k018-s3C", "k018-s3B", "k018-s3A"]}
+{"edge_id": "k018-e11", "user_id": "k018", "type": "STATE", "title": "my old teacher", "members": ["k018-s3C", "k018-s3D", "k018-s3B", "k018-s3A"]}
+{"edge_id": "k018-e12", "user_id": "k018", "type": "STATE", "title": "my mother-in-law", "members": ["k018-s3G", "k018-s3E", "k018-s3F"]}
+{"edge_id": "k018-e13", "user_id": "k018", "type": "STATE", "title": "health in the family", "members": ["k018-s3G", "k018-s3D"]}
+{"edge_id": "k018-e14", "user_id": "k018", "type": "EVENT", "title": "where the tent went", "members": ["k018-s4A", "k018-s4B", "k018-s4C"]}
+{"edge_id": "k018-e15", "user_id": "k018", "type": "STATE", "title": "things that were lent or found", "members": ["k018-s4A", "k018-s4D"]}
+{"edge_id": "k018-e16", "user_id": "k018", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k018-s5B", "k018-s5A", "k018-s5C"]}
+{"edge_id": "k018-e17", "user_id": "k018", "type": "STATE", "title": "rules", "members": ["k018-s5A", "k018-s5E"]}
+{"edge_id": "k018-e18", "user_id": "k018", "type": "EVENT", "title": "the matter", "members": ["k018-s5B", "k018-s5A", "k018-s5C", "k018-s5E", "k018-s5D", "k018-s5F"]}
+{"edge_id": "k018-e19", "user_id": "k018", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k018-s6A", "k018-s6C", "k018-s6B", "k018-s6E", "k018-s6D"]}
+{"edge_id": "k018-e20", "user_id": "k018", "type": "STATE", "title": "who has the permit", "members": ["k018-s6C", "k018-s6B", "k018-s6D"]}
+{"edge_id": "k018-e21", "user_id": "k018", "type": "EVENT", "title": "messages of the week", "members": ["k018-s6A", "k018-s6C", "k018-s6B", "k018-s6E", "k018-s6G", "k018-s6F", "k018-s6D"]}
+{"edge_id": "k018-e22", "user_id": "k018", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k018-s7A", "k018-s7B", "k018-s7C", "k018-s7D", "k018-s7E", "k018-s7F"]}
+{"edge_id": "k018-e23", "user_id": "k018", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k018-s7B", "k018-s7C", "k018-s7D", "k018-s7E", "k018-s7F", "k018-s7G", "k018-s7H"]}
+{"edge_id": "k018-e24", "user_id": "k018", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k018-s8H", "k018-s8B", "k018-s8A", "k018-s8C"]}
+{"edge_id": "k018-e25", "user_id": "k018", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k018-s8G", "k018-s8E", "k018-s8F", "k018-s8D"]}
+{"edge_id": "k018-e26", "user_id": "k018", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k018-s8G", "k018-s8B", "k018-s8A", "k018-s8E", "k018-s8F", "k018-s8C", "k018-s8D"]}
+{"edge_id": "k018-e27", "user_id": "k018", "type": "EVENT", "title": "messages from these weeks", "members": ["k018-s8I", "k018-s8H", "k018-s8G", "k018-s8B", "k018-s8A", "k018-s8E", "k018-s8F", "k018-s8C", "k018-s8D"]}
+{"edge_id": "k018-e28", "user_id": "k018", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k018-s9C", "k018-s9B", "k018-s9A"]}
+{"edge_id": "k018-e29", "user_id": "k018", "type": "EVENT", "title": "the project", "members": ["k018-s9E", "k018-s9C", "k018-s9D", "k018-s9B", "k018-s9A"]}
+{"edge_id": "k018-e30", "user_id": "k018", "type": "INTENT", "title": "dates to remember", "members": ["k018-s9F", "k018-s9C", "k018-s9B", "k018-s9A"]}
+{"edge_id": "k018-e31", "user_id": "k018", "type": "EVENT", "title": "cinema night", "members": ["k018-s10F", "k018-s10A", "k018-s10B", "k018-s10C", "k018-s10D", "k018-s10E"]}
+{"edge_id": "k018-e32", "user_id": "k018", "type": "STATE", "title": "me", "members": ["k018-s10F", "k018-s10B", "k018-s10F2"]}
+{"edge_id": "k018-e33", "user_id": "k018", "type": "STATE", "title": "Renata", "members": ["k018-s10C", "k018-s10D", "k018-s10C2"]}
+{"edge_id": "k018-e34", "user_id": "k018", "type": "DEPENDENCY", "title": "belongs together", "members": ["k018-s10A", "k018-s10E"]}
+{"edge_id": "k018-e35", "user_id": "k018", "type": "DEPENDENCY", "title": "belongs together", "members": ["k018-s10B", "k018-s10C"]}
+{"edge_id": "k019-e01", "user_id": "k019", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k019-s1A", "k019-s1C", "k019-s1E", "k019-s1B", "k019-s1D"]}
+{"edge_id": "k019-e02", "user_id": "k019", "type": "STATE", "title": "who has the permit", "members": ["k019-s1C", "k019-s1B", "k019-s1D"]}
+{"edge_id": "k019-e03", "user_id": "k019", "type": "EVENT", "title": "messages of the week", "members": ["k019-s1A", "k019-s1C", "k019-s1G", "k019-s1E", "k019-s1B", "k019-s1F", "k019-s1D"]}
+{"edge_id": "k019-e04", "user_id": "k019", "type": "EVENT", "title": "cinema night", "members": ["k019-s2F", "k019-s2A", "k019-s2B", "k019-s2C", "k019-s2D", "k019-s2E"]}
+{"edge_id": "k019-e05", "user_id": "k019", "type": "STATE", "title": "me", "members": ["k019-s2F", "k019-s2B", "k019-s2F2"]}
+{"edge_id": "k019-e06", "user_id": "k019", "type": "STATE", "title": "Rosalind", "members": ["k019-s2C", "k019-s2D", "k019-s2C2"]}
+{"edge_id": "k019-e07", "user_id": "k019", "type": "DEPENDENCY", "title": "belongs together", "members": ["k019-s2A", "k019-s2E"]}
+{"edge_id": "k019-e08", "user_id": "k019", "type": "DEPENDENCY", "title": "belongs together", "members": ["k019-s2B", "k019-s2C"]}
+{"edge_id": "k019-e09", "user_id": "k019", "type": "EVENT", "title": "my plants", "members": ["k019-s3B", "k019-s3C", "k019-s3A"]}
+{"edge_id": "k019-e10", "user_id": "k019", "type": "EVENT", "title": "everything about plants", "members": ["k019-s3F", "k019-s3G", "k019-s3H", "k019-s3B", "k019-s3C", "k019-s3A"]}
+{"edge_id": "k019-e11", "user_id": "k019", "type": "INTENT", "title": "plans", "members": ["k019-s3F", "k019-s3H"]}
+{"edge_id": "k019-e12", "user_id": "k019", "type": "EVENT", "title": "solo trip", "members": ["k019-s4A", "k019-s4B", "k019-s4C", "k019-s4D", "k019-s4E", "k019-s4F", "k019-s4G"]}
+{"edge_id": "k019-e13", "user_id": "k019", "type": "STATE", "title": "me", "members": ["k019-s4A", "k019-s4D", "k019-s4E", "k019-s4E2", "k019-s4G"]}
+{"edge_id": "k019-e14", "user_id": "k019", "type": "STATE", "title": "changed over time", "members": ["k019-s4A", "k019-s4E"]}
+{"edge_id": "k019-e15", "user_id": "k019", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k019-s5C", "k019-s5B", "k019-s5A"]}
+{"edge_id": "k019-e16", "user_id": "k019", "type": "EVENT", "title": "the project", "members": ["k019-s5C", "k019-s5E", "k019-s5B", "k019-s5A", "k019-s5D"]}
+{"edge_id": "k019-e17", "user_id": "k019", "type": "INTENT", "title": "dates to remember", "members": ["k019-s5C", "k019-s5F", "k019-s5B", "k019-s5A"]}
+{"edge_id": "k019-e18", "user_id": "k019", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k019-s6C", "k019-s6B", "k019-s6A", "k019-s6D"]}
+{"edge_id": "k019-e19", "user_id": "k019", "type": "STATE", "title": "the time was changed", "members": ["k019-s6O", "k019-s6A"]}
+{"edge_id": "k019-e20", "user_id": "k019", "type": "STATE", "title": "how long the way takes", "members": ["k019-s6P", "k019-s6C"]}
+{"edge_id": "k019-e21", "user_id": "k019", "type": "EVENT", "title": "the appointment", "members": ["k019-s6O", "k019-s6C", "k019-s6F", "k019-s6B", "k019-s6A", "k019-s6E", "k019-s6D"]}
+{"edge_id": "k019-e22", "user_id": "k019", "type": "STATE", "title": "who is busy on which day", "members": ["k019-s7E", "k019-s7C", "k019-s7A", "k019-s7B"]}
+{"edge_id": "k019-e23", "user_id": "k019", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k019-s7C", "k019-s7D", "k019-s7A", "k019-s7B"]}
+{"edge_id": "k019-e24", "user_id": "k019", "type": "EVENT", "title": "messages from these weeks", "members": ["k019-s7E", "k019-s7C", "k019-s7F", "k019-s7D", "k019-s7A", "k019-s7B", "k019-s7G"]}
+{"edge_id": "k019-e25", "user_id": "k019", "type": "STATE", "title": "Perla", "members": ["k019-s8D", "k019-s8A", "k019-s8C", "k019-s8B"]}
+{"edge_id": "k019-e26", "user_id": "k019", "type": "STATE", "title": "Bastien", "members": ["k019-s8F", "k019-s8G", "k019-s8E", "k019-s8H"]}
+{"edge_id": "k019-e27", "user_id": "k019", "type": "EVENT", "title": "favours that friends did for me", "members": ["k019-s8A", "k019-s8E"]}
+{"edge_id": "k019-e28", "user_id": "k019", "type": "STATE", "title": "what my friends don't eat", "members": ["k019-s8C", "k019-s8H", "k019-s8B"]}
+{"edge_id": "k019-e29", "user_id": "k019", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k019-s9B", "k019-s9A", "k019-s9C"]}
+{"edge_id": "k019-e30", "user_id": "k019", "type": "STATE", "title": "rules", "members": ["k019-s9A", "k019-s9E"]}
+{"edge_id": "k019-e31", "user_id": "k019", "type": "EVENT", "title": "the matter", "members": ["k019-s9B", "k019-s9F", "k019-s9D", "k019-s9A", "k019-s9E", "k019-s9C"]}
+{"edge_id": "k019-e32", "user_id": "k019", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k019-s10D", "k019-s10A", "k019-s10B", "k019-s10C"]}
+{"edge_id": "k019-e33", "user_id": "k019", "type": "STATE", "title": "the halls", "members": ["k019-s10A", "k019-s10C"]}
+{"edge_id": "k019-e34", "user_id": "k019", "type": "EVENT", "title": "flowers", "members": ["k019-s10D", "k019-s10B"]}
+{"edge_id": "k020-e01", "user_id": "k020", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k020-s1A", "k020-s1E", "k020-s1C", "k020-s1D", "k020-s1B"]}
+{"edge_id": "k020-e02", "user_id": "k020", "type": "STATE", "title": "who has the permit", "members": ["k020-s1C", "k020-s1D", "k020-s1B"]}
+{"edge_id": "k020-e03", "user_id": "k020", "type": "EVENT", "title": "messages of the week", "members": ["k020-s1A", "k020-s1E", "k020-s1G", "k020-s1C", "k020-s1D", "k020-s1B", "k020-s1F"]}
+{"edge_id": "k020-e04", "user_id": "k020", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k020-s2B", "k020-s2A", "k020-s2C", "k020-s2D"]}
+{"edge_id": "k020-e05", "user_id": "k020", "type": "STATE", "title": "Otto", "members": ["k020-s2B", "k020-s2F"]}
+{"edge_id": "k020-e06", "user_id": "k020", "type": "EVENT", "title": "the storm", "members": ["k020-s2C", "k020-s2E", "k020-s2D"]}
+{"edge_id": "k020-e07", "user_id": "k020", "type": "EVENT", "title": "contract renewal", "members": ["k020-s3A", "k020-s3B", "k020-s3C", "k020-s3D", "k020-s3E", "k020-s3F", "k020-s3G"]}
+{"edge_id": "k020-e08", "user_id": "k020", "type": "STATE", "title": "Renata", "members": ["k020-s3B", "k020-s3E", "k020-s3G", "k020-s3G2"]}
+{"edge_id": "k020-e09", "user_id": "k020", "type": "STATE", "title": "Lorna", "members": ["k020-s3C", "k020-s3F", "k020-s3F2"]}
+{"edge_id": "k020-e10", "user_id": "k020", "type": "STATE", "title": "changed over time", "members": ["k020-s3B", "k020-s3C", "k020-s3F"]}
+{"edge_id": "k020-e11", "user_id": "k020", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k020-s4C", "k020-s4A", "k020-s4B"]}
+{"edge_id": "k020-e12", "user_id": "k020", "type": "EVENT", "title": "the project", "members": ["k020-s4C", "k020-s4E", "k020-s4A", "k020-s4B", "k020-s4D"]}
+{"edge_id": "k020-e13", "user_id": "k020", "type": "INTENT", "title": "dates to remember", "members": ["k020-s4C", "k020-s4A", "k020-s4B", "k020-s4F"]}
+{"edge_id": "k020-e14", "user_id": "k020", "type": "EVENT", "title": "my plants", "members": ["k020-s5C", "k020-s5D", "k020-s5A", "k020-s5B"]}
+{"edge_id": "k020-e15", "user_id": "k020", "type": "EVENT", "title": "everything about plants", "members": ["k020-s5C", "k020-s5G", "k020-s5H", "k020-s5D", "k020-s5F", "k020-s5A", "k020-s5B"]}
+{"edge_id": "k020-e16", "user_id": "k020", "type": "INTENT", "title": "plans", "members": ["k020-s5H", "k020-s5F"]}
+{"edge_id": "k020-e17", "user_id": "k020", "type": "STATE", "title": "who is busy on which day", "members": ["k020-s6B", "k020-s6C", "k020-s6A", "k020-s6E"]}
+{"edge_id": "k020-e18", "user_id": "k020", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k020-s6B", "k020-s6C", "k020-s6A", "k020-s6D"]}
+{"edge_id": "k020-e19", "user_id": "k020", "type": "EVENT", "title": "messages from these weeks", "members": ["k020-s6B", "k020-s6G", "k020-s6F", "k020-s6C", "k020-s6A", "k020-s6E", "k020-s6D"]}
+{"edge_id": "k020-e20", "user_id": "k020", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k020-s7A", "k020-s7B", "k020-s7C"]}
+{"edge_id": "k020-e21", "user_id": "k020", "type": "EVENT", "title": "spending around the class fund", "members": ["k020-s7B", "k020-s7C", "k020-s7G", "k020-s7H"]}
+{"edge_id": "k020-e22", "user_id": "k020", "type": "EVENT", "title": "cinema night", "members": ["k020-s8F", "k020-s8A", "k020-s8B", "k020-s8C", "k020-s8D", "k020-s8E"]}
+{"edge_id": "k020-e23", "user_id": "k020", "type": "STATE", "title": "me", "members": ["k020-s8F", "k020-s8B", "k020-s8F2"]}
+{"edge_id": "k020-e24", "user_id": "k020", "type": "STATE", "title": "Saoirse", "members": ["k020-s8C", "k020-s8D", "k020-s8C2"]}
+{"edge_id": "k020-e25", "user_id": "k020", "type": "DEPENDENCY", "title": "belongs together", "members": ["k020-s8A", "k020-s8E"]}
+{"edge_id": "k020-e26", "user_id": "k020", "type": "DEPENDENCY", "title": "belongs together", "members": ["k020-s8B", "k020-s8C"]}
+{"edge_id": "k020-e27", "user_id": "k020", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k020-s9B", "k020-s9C", "k020-s9H", "k020-s9A"]}
+{"edge_id": "k020-e28", "user_id": "k020", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k020-s9G", "k020-s9D", "k020-s9E"]}
+{"edge_id": "k020-e29", "user_id": "k020", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k020-s9B", "k020-s9G", "k020-s9D", "k020-s9A", "k020-s9E"]}
+{"edge_id": "k020-e30", "user_id": "k020", "type": "EVENT", "title": "messages from these weeks", "members": ["k020-s9B", "k020-s9C", "k020-s9H", "k020-s9G", "k020-s9D", "k020-s9I", "k020-s9A", "k020-s9E"]}
+{"edge_id": "k020-e31", "user_id": "k020", "type": "STATE", "title": "Selma", "members": ["k020-s10C", "k020-s10A", "k020-s10B", "k020-s10D"]}
+{"edge_id": "k020-e32", "user_id": "k020", "type": "STATE", "title": "Albin", "members": ["k020-s10F", "k020-s10H", "k020-s10E", "k020-s10G"]}
+{"edge_id": "k020-e33", "user_id": "k020", "type": "EVENT", "title": "favours that friends did for me", "members": ["k020-s10A", "k020-s10E"]}
+{"edge_id": "k020-e34", "user_id": "k020", "type": "STATE", "title": "what my friends don't eat", "members": ["k020-s10C", "k020-s10B", "k020-s10H"]}
+{"edge_id": "k021-e01", "user_id": "k021", "type": "EVENT", "title": "car repair", "members": ["k021-s1D", "k021-s1A", "k021-s1B", "k021-s1C", "k021-s1G", "k021-s1E", "k021-s1F"]}
+{"edge_id": "k021-e02", "user_id": "k021", "type": "STATE", "title": "me", "members": ["k021-s1A", "k021-s1B", "k021-s1B2", "k021-s1E", "k021-s1F", "k021-s1F2"]}
+{"edge_id": "k021-e03", "user_id": "k021", "type": "STATE", "title": "Kenji", "members": ["k021-s1D", "k021-s1C", "k021-s1G"]}
+{"edge_id": "k021-e04", "user_id": "k021", "type": "DEPENDENCY", "title": "belongs together", "members": ["k021-s1G", "k021-s1E"]}
+{"edge_id": "k021-e05", "user_id": "k021", "type": "STATE", "title": "changed over time", "members": ["k021-s1A", "k021-s1B", "k021-s1F"]}
+{"edge_id": "k021-e06", "user_id": "k021", "type": "EVENT", "title": "choir solo", "members": ["k021-s2A", "k021-s2B", "k021-s2C", "k021-s2D", "k021-s2E", "k021-s2F", "k021-s2G"]}
+{"edge_id": "k021-e07", "user_id": "k021", "type": "STATE", "title": "Philippa", "members": ["k021-s2A", "k021-s2C", "k021-s2D", "k021-s2D2", "k021-s2F", "k021-s2G"]}
+{"edge_id": "k021-e08", "user_id": "k021", "type": "STATE", "title": "changed over time", "members": ["k021-s2D", "k021-s2G"]}
+{"edge_id": "k021-e09", "user_id": "k021", "type": "DEPENDENCY", "title": "belongs together", "members": ["k021-s2A", "k021-s2B", "k021-s2F"]}
+{"edge_id": "k021-e10", "user_id": "k021", "type": "INTENT", "title": "what my aunt likes and doesn't like", "members": ["k021-s3C", "k021-s3A", "k021-s3B"]}
+{"edge_id": "k021-e11", "user_id": "k021", "type": "STATE", "title": "my aunt", "members": ["k021-s3C", "k021-s3A", "k021-s3D", "k021-s3B"]}
+{"edge_id": "k021-e12", "user_id": "k021", "type": "STATE", "title": "Mum", "members": ["k021-s3F", "k021-s3G", "k021-s3E"]}
+{"edge_id": "k021-e13", "user_id": "k021", "type": "STATE", "title": "health in the family", "members": ["k021-s3D", "k021-s3G"]}
+{"edge_id": "k021-e14", "user_id": "k021", "type": "STATE", "title": "who is busy on which day", "members": ["k021-s4E", "k021-s4B", "k021-s4C", "k021-s4A"]}
+{"edge_id": "k021-e15", "user_id": "k021", "type": "DEPENDENCY", "title": "finding a day for the dinner at The Long Spoon", "members": ["k021-s4D", "k021-s4B", "k021-s4C", "k021-s4A"]}
+{"edge_id": "k021-e16", "user_id": "k021", "type": "EVENT", "title": "messages from these weeks", "members": ["k021-s4E", "k021-s4G", "k021-s4D", "k021-s4B", "k021-s4C", "k021-s4F", "k021-s4A"]}
+{"edge_id": "k021-e17", "user_id": "k021", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k021-s5A", "k021-s5B", "k021-s5C", "k021-s5D"]}
+{"edge_id": "k021-e18", "user_id": "k021", "type": "STATE", "title": "the time was changed", "members": ["k021-s5O", "k021-s5A"]}
+{"edge_id": "k021-e19", "user_id": "k021", "type": "STATE", "title": "how long the way takes", "members": ["k021-s5P", "k021-s5C"]}
+{"edge_id": "k021-e20", "user_id": "k021", "type": "EVENT", "title": "the appointment", "members": ["k021-s5O", "k021-s5E", "k021-s5A", "k021-s5B", "k021-s5C", "k021-s5F", "k021-s5D"]}
+{"edge_id": "k021-e21", "user_id": "k021", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k021-s6H", "k021-s6B", "k021-s6C", "k021-s6A"]}
+{"edge_id": "k021-e22", "user_id": "k021", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k021-s6F", "k021-s6G", "k021-s6E", "k021-s6D"]}
+{"edge_id": "k021-e23", "user_id": "k021", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k021-s6F", "k021-s6G", "k021-s6B", "k021-s6C", "k021-s6E", "k021-s6A", "k021-s6D"]}
+{"edge_id": "k021-e24", "user_id": "k021", "type": "EVENT", "title": "messages from these weeks", "members": ["k021-s6F", "k021-s6G", "k021-s6H", "k021-s6B", "k021-s6C", "k021-s6E", "k021-s6A", "k021-s6I", "k021-s6D"]}
+{"edge_id": "k021-e25", "user_id": "k021", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k021-s7B", "k021-s7A", "k021-s7C"]}
+{"edge_id": "k021-e26", "user_id": "k021", "type": "STATE", "title": "rules", "members": ["k021-s7E", "k021-s7A"]}
+{"edge_id": "k021-e27", "user_id": "k021", "type": "EVENT", "title": "the matter", "members": ["k021-s7B", "k021-s7E", "k021-s7A", "k021-s7F", "k021-s7C", "k021-s7D"]}
+{"edge_id": "k021-e28", "user_id": "k021", "type": "EVENT", "title": "where the sleeping bag went", "members": ["k021-s8A", "k021-s8B", "k021-s8C"]}
+{"edge_id": "k021-e29", "user_id": "k021", "type": "STATE", "title": "things that were lent or found", "members": ["k021-s8A", "k021-s8D"]}
+{"edge_id": "k021-e30", "user_id": "k021", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k021-s9B", "k021-s9A", "k021-s9C", "k021-s9D"]}
+{"edge_id": "k021-e31", "user_id": "k021", "type": "INTENT", "title": "preparing the trip", "members": ["k021-s9A", "k021-s9F", "k021-s9E"]}
+{"edge_id": "k021-e32", "user_id": "k021", "type": "STATE", "title": "the passport", "members": ["k021-s9B", "k021-s9D"]}
+{"edge_id": "k021-e33", "user_id": "k021", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k021-s10A", "k021-s10C", "k021-s10E", "k021-s10B", "k021-s10D"]}
+{"edge_id": "k021-e34", "user_id": "k021", "type": "STATE", "title": "who has the permit", "members": ["k021-s10C", "k021-s10B", "k021-s10D"]}
+{"edge_id": "k021-e35", "user_id": "k021", "type": "EVENT", "title": "messages of the week", "members": ["k021-s10A", "k021-s10C", "k021-s10G", "k021-s10E", "k021-s10B", "k021-s10F", "k021-s10D"]}
+{"edge_id": "k022-e01", "user_id": "k022", "type": "EVENT", "title": "warehouse stock", "members": ["k022-s1A", "k022-s1B", "k022-s1C", "k022-s1D", "k022-s1E", "k022-s1F", "k022-s1G", "k022-s1H"]}
+{"edge_id": "k022-e02", "user_id": "k022", "type": "STATE", "title": "Marisol", "members": ["k022-s1A", "k022-s1E", "k022-s1F"]}
+{"edge_id": "k022-e03", "user_id": "k022", "type": "STATE", "title": "Dalia", "members": ["k022-s1C", "k022-s1G", "k022-s1C2"]}
+{"edge_id": "k022-e04", "user_id": "k022", "type": "STATE", "title": "changed over time", "members": ["k022-s1A", "k022-s1B", "k022-s1C"]}
+{"edge_id": "k022-e05", "user_id": "k022", "type": "DEPENDENCY", "title": "belongs together", "members": ["k022-s1A", "k022-s1B", "k022-s1C", "k022-s1F"]}
+{"edge_id": "k022-e06", "user_id": "k022", "type": "DEPENDENCY", "title": "belongs together", "members": ["k022-s1C", "k022-s1G"]}
+{"edge_id": "k022-e07", "user_id": "k022", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k022-s2B", "k022-s2C", "k022-s2A"]}
+{"edge_id": "k022-e08", "user_id": "k022", "type": "STATE", "title": "the time was changed", "members": ["k022-s2O", "k022-s2A"]}
+{"edge_id": "k022-e09", "user_id": "k022", "type": "STATE", "title": "how long the way takes", "members": ["k022-s2P", "k022-s2C"]}
+{"edge_id": "k022-e10", "user_id": "k022", "type": "EVENT", "title": "the appointment", "members": ["k022-s2O", "k022-s2F", "k022-s2E", "k022-s2B", "k022-s2C", "k022-s2A"]}
+{"edge_id": "k022-e11", "user_id": "k022", "type": "EVENT", "title": "toddler routine", "members": ["k022-s3A", "k022-s3B", "k022-s3C", "k022-s3D", "k022-s3E", "k022-s3F", "k022-s3G"]}
+{"edge_id": "k022-e12", "user_id": "k022", "type": "STATE", "title": "me", "members": ["k022-s3A", "k022-s3B", "k022-s3E", "k022-s3B2", "k022-s3F", "k022-s3A2"]}
+{"edge_id": "k022-e13", "user_id": "k022", "type": "STATE", "title": "Farrah", "members": ["k022-s3C", "k022-s3D", "k022-s3G"]}
+{"edge_id": "k022-e14", "user_id": "k022", "type": "DEPENDENCY", "title": "belongs together", "members": ["k022-s3B", "k022-s3C"]}
+{"edge_id": "k022-e15", "user_id": "k022", "type": "DEPENDENCY", "title": "belongs together", "members": ["k022-s3A", "k022-s3D"]}
+{"edge_id": "k022-e16", "user_id": "k022", "type": "EVENT", "title": "where the tent went", "members": ["k022-s4A", "k022-s4B", "k022-s4C"]}
+{"edge_id": "k022-e17", "user_id": "k022", "type": "STATE", "title": "things that were lent or found", "members": ["k022-s4A", "k022-s4D"]}
+{"edge_id": "k022-e18", "user_id": "k022", "type": "STATE", "title": "Marek", "members": ["k022-s5D", "k022-s5A", "k022-s5C", "k022-s5B"]}
+{"edge_id": "k022-e19", "user_id": "k022", "type": "STATE", "title": "Philippa", "members": ["k022-s5G", "k022-s5H", "k022-s5E", "k022-s5F"]}
+{"edge_id": "k022-e20", "user_id": "k022", "type": "EVENT", "title": "favours that friends did for me", "members": ["k022-s5A", "k022-s5E"]}
+{"edge_id": "k022-e21", "user_id": "k022", "type": "STATE", "title": "what my friends don't eat", "members": ["k022-s5C", "k022-s5H", "k022-s5B"]}
+{"edge_id": "k022-e22", "user_id": "k022", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k022-s6A", "k022-s6B", "k022-s6C", "k022-s6D", "k022-s6F"]}
+{"edge_id": "k022-e23", "user_id": "k022", "type": "EVENT", "title": "spending around the class fund", "members": ["k022-s6B", "k022-s6C", "k022-s6D", "k022-s6F", "k022-s6G", "k022-s6H"]}
+{"edge_id": "k022-e24", "user_id": "k022", "type": "INTENT", "title": "what my partner likes and doesn't like", "members": ["k022-s7A", "k022-s7C", "k022-s7B"]}
+{"edge_id": "k022-e25", "user_id": "k022", "type": "STATE", "title": "my partner", "members": ["k022-s7A", "k022-s7C", "k022-s7D", "k022-s7B"]}
+{"edge_id": "k022-e26", "user_id": "k022", "type": "STATE", "title": "Dad", "members": ["k022-s7F", "k022-s7E", "k022-s7G"]}
+{"edge_id": "k022-e27", "user_id": "k022", "type": "STATE", "title": "health in the family", "members": ["k022-s7D", "k022-s7G"]}
+{"edge_id": "k022-e28", "user_id": "k022", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k022-s8B", "k022-s8A", "k022-s8C", "k022-s8D"]}
+{"edge_id": "k022-e29", "user_id": "k022", "type": "STATE", "title": "Biscuit", "members": ["k022-s8B", "k022-s8F"]}
+{"edge_id": "k022-e30", "user_id": "k022", "type": "EVENT", "title": "the storm", "members": ["k022-s8C", "k022-s8E", "k022-s8D"]}
+{"edge_id": "k022-e31", "user_id": "k022", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k022-s9A", "k022-s9B", "k022-s9C"]}
+{"edge_id": "k022-e32", "user_id": "k022", "type": "EVENT", "title": "the project", "members": ["k022-s9A", "k022-s9E", "k022-s9B", "k022-s9C", "k022-s9D"]}
+{"edge_id": "k022-e33", "user_id": "k022", "type": "INTENT", "title": "dates to remember", "members": ["k022-s9F", "k022-s9A", "k022-s9B", "k022-s9C"]}
+{"edge_id": "k022-e34", "user_id": "k022", "type": "EVENT", "title": "my plants", "members": ["k022-s10B", "k022-s10C", "k022-s10A"]}
+{"edge_id": "k022-e35", "user_id": "k022", "type": "EVENT", "title": "everything about plants", "members": ["k022-s10H", "k022-s10B", "k022-s10C", "k022-s10G", "k022-s10A", "k022-s10F"]}
+{"edge_id": "k022-e36", "user_id": "k022", "type": "INTENT", "title": "plans", "members": ["k022-s10H", "k022-s10F"]}
+{"edge_id": "k023-e01", "user_id": "k023", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k023-s1A", "k023-s1D", "k023-s1E", "k023-s1B", "k023-s1C"]}
+{"edge_id": "k023-e02", "user_id": "k023", "type": "STATE", "title": "who has the permit", "members": ["k023-s1D", "k023-s1B", "k023-s1C"]}
+{"edge_id": "k023-e03", "user_id": "k023", "type": "EVENT", "title": "messages of the week", "members": ["k023-s1A", "k023-s1D", "k023-s1G", "k023-s1E", "k023-s1F", "k023-s1B", "k023-s1C"]}
+{"edge_id": "k023-e04", "user_id": "k023", "type": "INTENT", "title": "what my old teacher likes and doesn't like", "members": ["k023-s2A", "k023-s2C", "k023-s2B"]}
+{"edge_id": "k023-e05", "user_id": "k023", "type": "STATE", "title": "my old teacher", "members": ["k023-s2A", "k023-s2C", "k023-s2D", "k023-s2B"]}
+{"edge_id": "k023-e06", "user_id": "k023", "type": "STATE", "title": "my mother-in-law", "members": ["k023-s2G", "k023-s2E", "k023-s2F"]}
+{"edge_id": "k023-e07", "user_id": "k023", "type": "STATE", "title": "health in the family", "members": ["k023-s2G", "k023-s2D"]}
+{"edge_id": "k023-e08", "user_id": "k023", "type": "EVENT", "title": "strength training", "members": ["k023-s3A", "k023-s3B", "k023-s3C", "k023-s3H", "k023-s3D", "k023-s3E", "k023-s3F", "k023-s3I", "k023-s3G"]}
+{"edge_id": "k023-e09", "user_id": "k023", "type": "STATE", "title": "me", "members": ["k023-s3A", "k023-s3C", "k023-s3D", "k023-s3F", "k023-s3F2", "k023-s3G", "k023-s3G2"]}
+{"edge_id": "k023-e10", "user_id": "k023", "type": "STATE", "title": "changed over time", "members": ["k023-s3A", "k023-s3C", "k023-s3F"]}
+{"edge_id": "k023-e11", "user_id": "k023", "type": "EVENT", "title": "my museums", "members": ["k023-s4A", "k023-s4B", "k023-s4C"]}
+{"edge_id": "k023-e12", "user_id": "k023", "type": "EVENT", "title": "everything about museums", "members": ["k023-s4A", "k023-s4F", "k023-s4B", "k023-s4G", "k023-s4C", "k023-s4H"]}
+{"edge_id": "k023-e13", "user_id": "k023", "type": "INTENT", "title": "plans", "members": ["k023-s4F", "k023-s4H"]}
+{"edge_id": "k023-e14", "user_id": "k023", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k023-s5A", "k023-s5B", "k023-s5C", "k023-s5D", "k023-s5F"]}
+{"edge_id": "k023-e15", "user_id": "k023", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k023-s5B", "k023-s5C", "k023-s5D", "k023-s5F", "k023-s5G", "k023-s5H"]}
+{"edge_id": "k023-e16", "user_id": "k023", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k023-s6B", "k023-s6C", "k023-s6A"]}
+{"edge_id": "k023-e17", "user_id": "k023", "type": "STATE", "title": "rules", "members": ["k023-s6E", "k023-s6A"]}
+{"edge_id": "k023-e18", "user_id": "k023", "type": "EVENT", "title": "the matter", "members": ["k023-s6B", "k023-s6E", "k023-s6C", "k023-s6A", "k023-s6F", "k023-s6D"]}
+{"edge_id": "k023-e19", "user_id": "k023", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k023-s7A", "k023-s7B", "k023-s7C", "k023-s7D"]}
+{"edge_id": "k023-e20", "user_id": "k023", "type": "STATE", "title": "where everybody is", "members": ["k023-s7A", "k023-s7C"]}
+{"edge_id": "k023-e21", "user_id": "k023", "type": "INTENT", "title": "the new prices", "members": ["k023-s7D", "k023-s7F"]}
+{"edge_id": "k023-e22", "user_id": "k023", "type": "DEPENDENCY", "title": "what has to happen before we can send the cookbook to the printer", "members": ["k023-s8B", "k023-s8A", "k023-s8C"]}
+{"edge_id": "k023-e23", "user_id": "k023", "type": "EVENT", "title": "the project", "members": ["k023-s8E", "k023-s8B", "k023-s8D", "k023-s8A", "k023-s8C"]}
+{"edge_id": "k023-e24", "user_id": "k023", "type": "INTENT", "title": "dates to remember", "members": ["k023-s8B", "k023-s8F", "k023-s8A", "k023-s8C"]}
+{"edge_id": "k023-e25", "user_id": "k023", "type": "EVENT", "title": "kids party", "members": ["k023-s9A", "k023-s9B", "k023-s9C", "k023-s9H", "k023-s9D", "k023-s9E", "k023-s9F", "k023-s9G", "k023-s9I"]}
+{"edge_id": "k023-e26", "user_id": "k023", "type": "STATE", "title": "me", "members": ["k023-s9A", "k023-s9C", "k023-s9E", "k023-s9C2", "k023-s9F", "k023-s9E2", "k023-s9G"]}
+{"edge_id": "k023-e27", "user_id": "k023", "type": "DEPENDENCY", "title": "belongs together", "members": ["k023-s9C", "k023-s9H"]}
+{"edge_id": "k023-e28", "user_id": "k023", "type": "DEPENDENCY", "title": "belongs together", "members": ["k023-s9A", "k023-s9B", "k023-s9F"]}
+{"edge_id": "k023-e29", "user_id": "k023", "type": "EVENT", "title": "where the camping stove went", "members": ["k023-s10A", "k023-s10B", "k023-s10C"]}
+{"edge_id": "k023-e30", "user_id": "k023", "type": "STATE", "title": "things that were lent or found", "members": ["k023-s10A", "k023-s10D"]}
+{"edge_id": "k024-e01", "user_id": "k024", "type": "EVENT", "title": "my museums", "members": ["k024-s1B", "k024-s1C", "k024-s1A", "k024-s1D"]}
+{"edge_id": "k024-e02", "user_id": "k024", "type": "EVENT", "title": "everything about museums", "members": ["k024-s1B", "k024-s1F", "k024-s1H", "k024-s1G", "k024-s1C", "k024-s1A", "k024-s1D"]}
+{"edge_id": "k024-e03", "user_id": "k024", "type": "INTENT", "title": "plans", "members": ["k024-s1F", "k024-s1H"]}
+{"edge_id": "k024-e04", "user_id": "k024", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k024-s2B", "k024-s2A", "k024-s2H", "k024-s2C"]}
+{"edge_id": "k024-e05", "user_id": "k024", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k024-s2D", "k024-s2G", "k024-s2E"]}
+{"edge_id": "k024-e06", "user_id": "k024", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k024-s2B", "k024-s2D", "k024-s2A", "k024-s2G", "k024-s2E"]}
+{"edge_id": "k024-e07", "user_id": "k024", "type": "EVENT", "title": "messages from these weeks", "members": ["k024-s2B", "k024-s2D", "k024-s2A", "k024-s2H", "k024-s2I", "k024-s2G", "k024-s2E", "k024-s2C"]}
+{"edge_id": "k024-e08", "user_id": "k024", "type": "STATE", "title": "who is busy on which day", "members": ["k024-s3A", "k024-s3C", "k024-s3E", "k024-s3B"]}
+{"edge_id": "k024-e09", "user_id": "k024", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k024-s3A", "k024-s3C", "k024-s3D", "k024-s3B"]}
+{"edge_id": "k024-e10", "user_id": "k024", "type": "EVENT", "title": "messages from these weeks", "members": ["k024-s3G", "k024-s3A", "k024-s3C", "k024-s3E", "k024-s3D", "k024-s3B", "k024-s3F"]}
+{"edge_id": "k024-e11", "user_id": "k024", "type": "INTENT", "title": "what Mum likes and doesn't like", "members": ["k024-s4B", "k024-s4A", "k024-s4C"]}
+{"edge_id": "k024-e12", "user_id": "k024", "type": "STATE", "title": "Mum", "members": ["k024-s4D", "k024-s4B", "k024-s4A", "k024-s4C"]}
+{"edge_id": "k024-e13", "user_id": "k024", "type": "STATE", "title": "Dad", "members": ["k024-s4F", "k024-s4G", "k024-s4E"]}
+{"edge_id": "k024-e14", "user_id": "k024", "type": "STATE", "title": "health in the family", "members": ["k024-s4D", "k024-s4G"]}
+{"edge_id": "k024-e15", "user_id": "k024", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k024-s5D", "k024-s5A", "k024-s5B", "k024-s5C"]}
+{"edge_id": "k024-e16", "user_id": "k024", "type": "STATE", "title": "the halls", "members": ["k024-s5A", "k024-s5C"]}
+{"edge_id": "k024-e17", "user_id": "k024", "type": "EVENT", "title": "flowers", "members": ["k024-s5D", "k024-s5B"]}
+{"edge_id": "k024-e18", "user_id": "k024", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k024-s6B", "k024-s6D", "k024-s6A", "k024-s6C"]}
+{"edge_id": "k024-e19", "user_id": "k024", "type": "STATE", "title": "the time was changed", "members": ["k024-s6O", "k024-s6A"]}
+{"edge_id": "k024-e20", "user_id": "k024", "type": "STATE", "title": "how long the way takes", "members": ["k024-s6P", "k024-s6C"]}
+{"edge_id": "k024-e21", "user_id": "k024", "type": "EVENT", "title": "the appointment", "members": ["k024-s6O", "k024-s6B", "k024-s6D", "k024-s6F", "k024-s6A", "k024-s6C", "k024-s6E"]}
+{"edge_id": "k024-e22", "user_id": "k024", "type": "STATE", "title": "Vito", "members": ["k024-s7B", "k024-s7A", "k024-s7D", "k024-s7C"]}
+{"edge_id": "k024-e23", "user_id": "k024", "type": "STATE", "title": "Laszlo", "members": ["k024-s7G", "k024-s7F", "k024-s7H", "k024-s7E"]}
+{"edge_id": "k024-e24", "user_id": "k024", "type": "EVENT", "title": "favours that friends did for me", "members": ["k024-s7A", "k024-s7E"]}
+{"edge_id": "k024-e25", "user_id": "k024", "type": "STATE", "title": "what my friends don't eat", "members": ["k024-s7B", "k024-s7H", "k024-s7C"]}
+{"edge_id": "k024-e26", "user_id": "k024", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k024-s8C", "k024-s8A", "k024-s8B"]}
+{"edge_id": "k024-e27", "user_id": "k024", "type": "EVENT", "title": "the project", "members": ["k024-s8C", "k024-s8A", "k024-s8D", "k024-s8E", "k024-s8B"]}
+{"edge_id": "k024-e28", "user_id": "k024", "type": "INTENT", "title": "dates to remember", "members": ["k024-s8F", "k024-s8C", "k024-s8A", "k024-s8B"]}
+{"edge_id": "k024-e29", "user_id": "k024", "type": "EVENT", "title": "solo trip", "members": ["k024-s9A", "k024-s9B", "k024-s9C", "k024-s9D", "k024-s9E", "k024-s9F", "k024-s9G"]}
+{"edge_id": "k024-e30", "user_id": "k024", "type": "STATE", "title": "me", "members": ["k024-s9A", "k024-s9D", "k024-s9E", "k024-s9E2", "k024-s9G"]}
+{"edge_id": "k024-e31", "user_id": "k024", "type": "STATE", "title": "changed over time", "members": ["k024-s9A", "k024-s9E"]}
+{"edge_id": "k024-e32", "user_id": "k024", "type": "EVENT", "title": "grandpa outing", "members": ["k024-s10B", "k024-s10A", "k024-s10C", "k024-s10D", "k024-s10E", "k024-s10F", "k024-s10G"]}
+{"edge_id": "k024-e33", "user_id": "k024", "type": "STATE", "title": "me", "members": ["k024-s10B", "k024-s10A", "k024-s10D", "k024-s10B2", "k024-s10F", "k024-s10D2", "k024-s10G"]}
+{"edge_id": "k024-e34", "user_id": "k024", "type": "DEPENDENCY", "title": "belongs together", "members": ["k024-s10B", "k024-s10C"]}
+{"edge_id": "k025-e01", "user_id": "k025", "type": "EVENT", "title": "where the camping stove went", "members": ["k025-s1A", "k025-s1B", "k025-s1C"]}
+{"edge_id": "k025-e02", "user_id": "k025", "type": "STATE", "title": "things that were lent or found", "members": ["k025-s1A", "k025-s1D"]}
+{"edge_id": "k025-e03", "user_id": "k025", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k025-s2C", "k025-s2A", "k025-s2D", "k025-s2B"]}
+{"edge_id": "k025-e04", "user_id": "k025", "type": "STATE", "title": "the time was changed", "members": ["k025-s2O", "k025-s2A"]}
+{"edge_id": "k025-e05", "user_id": "k025", "type": "STATE", "title": "how long the way takes", "members": ["k025-s2P", "k025-s2C"]}
+{"edge_id": "k025-e06", "user_id": "k025", "type": "EVENT", "title": "the appointment", "members": ["k025-s2O", "k025-s2C", "k025-s2F", "k025-s2E", "k025-s2A", "k025-s2D", "k025-s2B"]}
+{"edge_id": "k025-e07", "user_id": "k025", "type": "EVENT", "title": "home dinner", "members": ["k025-s3D", "k025-s3A", "k025-s3B", "k025-s3C", "k025-s3E", "k025-s3F", "k025-s3G"]}
+{"edge_id": "k025-e08", "user_id": "k025", "type": "STATE", "title": "me", "members": ["k025-s3D", "k025-s3A", "k025-s3F"]}
+{"edge_id": "k025-e09", "user_id": "k025", "type": "STATE", "title": "Celeste", "members": ["k025-s3B", "k025-s3E", "k025-s3G2"]}
+{"edge_id": "k025-e10", "user_id": "k025", "type": "STATE", "title": "Matteo", "members": ["k025-s3C", "k025-s3G", "k025-s3C2"]}
+{"edge_id": "k025-e11", "user_id": "k025", "type": "DEPENDENCY", "title": "belongs together", "members": ["k025-s3A", "k025-s3B"]}
+{"edge_id": "k025-e12", "user_id": "k025", "type": "DEPENDENCY", "title": "belongs together", "members": ["k025-s3F", "k025-s3G"]}
+{"edge_id": "k025-e13", "user_id": "k025", "type": "STATE", "title": "who is busy on which day", "members": ["k025-s4C", "k025-s4A", "k025-s4B", "k025-s4E"]}
+{"edge_id": "k025-e14", "user_id": "k025", "type": "DEPENDENCY", "title": "finding a day for the dinner at Kitchen Nine", "members": ["k025-s4C", "k025-s4A", "k025-s4D", "k025-s4B"]}
+{"edge_id": "k025-e15", "user_id": "k025", "type": "EVENT", "title": "messages from these weeks", "members": ["k025-s4G", "k025-s4C", "k025-s4F", "k025-s4A", "k025-s4D", "k025-s4B", "k025-s4E"]}
+{"edge_id": "k025-e16", "user_id": "k025", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k025-s5A", "k025-s5B", "k025-s5C", "k025-s5D", "k025-s5E"]}
+{"edge_id": "k025-e17", "user_id": "k025", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k025-s5B", "k025-s5C", "k025-s5D", "k025-s5E", "k025-s5G", "k025-s5H"]}
+{"edge_id": "k025-e18", "user_id": "k025", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k025-s6B", "k025-s6A", "k025-s6C", "k025-s6D"]}
+{"edge_id": "k025-e19", "user_id": "k025", "type": "INTENT", "title": "preparing the trip", "members": ["k025-s6A", "k025-s6F", "k025-s6E"]}
+{"edge_id": "k025-e20", "user_id": "k025", "type": "STATE", "title": "the passport", "members": ["k025-s6B", "k025-s6D"]}
+{"edge_id": "k025-e21", "user_id": "k025", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k025-s7C", "k025-s7A", "k025-s7B", "k025-s7H"]}
+{"edge_id": "k025-e22", "user_id": "k025", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k025-s7D", "k025-s7E", "k025-s7G"]}
+{"edge_id": "k025-e23", "user_id": "k025", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k025-s7D", "k025-s7A", "k025-s7B", "k025-s7E", "k025-s7G"]}
+{"edge_id": "k025-e24", "user_id": "k025", "type": "EVENT", "title": "messages from these weeks", "members": ["k025-s7C", "k025-s7D", "k025-s7A", "k025-s7B", "k025-s7E", "k025-s7G", "k025-s7H", "k025-s7I"]}
+{"edge_id": "k025-e25", "user_id": "k025", "type": "STATE", "title": "Liv", "members": ["k025-s8B", "k025-s8C", "k025-s8A", "k025-s8D"]}
+{"edge_id": "k025-e26", "user_id": "k025", "type": "STATE", "title": "Bastien", "members": ["k025-s8H", "k025-s8F", "k025-s8E", "k025-s8G"]}
+{"edge_id": "k025-e27", "user_id": "k025", "type": "EVENT", "title": "favours that friends did for me", "members": ["k025-s8A", "k025-s8E"]}
+{"edge_id": "k025-e28", "user_id": "k025", "type": "STATE", "title": "what my friends don't eat", "members": ["k025-s8H", "k025-s8B", "k025-s8C"]}
+{"edge_id": "k025-e29", "user_id": "k025", "type": "EVENT", "title": "solo trip", "members": ["k025-s9A", "k025-s9B", "k025-s9C", "k025-s9D", "k025-s9E", "k025-s9F", "k025-s9G"]}
+{"edge_id": "k025-e30", "user_id": "k025", "type": "STATE", "title": "me", "members": ["k025-s9A", "k025-s9D", "k025-s9E", "k025-s9E2", "k025-s9G"]}
+{"edge_id": "k025-e31", "user_id": "k025", "type": "STATE", "title": "changed over time", "members": ["k025-s9A", "k025-s9E"]}
+{"edge_id": "k025-e32", "user_id": "k025", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k025-s10B", "k025-s10C", "k025-s10A"]}
+{"edge_id": "k025-e33", "user_id": "k025", "type": "STATE", "title": "rules", "members": ["k025-s10A", "k025-s10E"]}
+{"edge_id": "k025-e34", "user_id": "k025", "type": "EVENT", "title": "the matter", "members": ["k025-s10B", "k025-s10C", "k025-s10A", "k025-s10F", "k025-s10D", "k025-s10E"]}
+{"edge_id": "k026-e01", "user_id": "k026", "type": "EVENT", "title": "strength training", "members": ["k026-s1A", "k026-s1B", "k026-s1C", "k026-s1H", "k026-s1D", "k026-s1E", "k026-s1F", "k026-s1I", "k026-s1G"]}
+{"edge_id": "k026-e02", "user_id": "k026", "type": "STATE", "title": "me", "members": ["k026-s1A", "k026-s1C", "k026-s1D", "k026-s1F", "k026-s1F2", "k026-s1G", "k026-s1G2"]}
+{"edge_id": "k026-e03", "user_id": "k026", "type": "STATE", "title": "changed over time", "members": ["k026-s1A", "k026-s1C", "k026-s1F"]}
+{"edge_id": "k026-e04", "user_id": "k026", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k026-s2A", "k026-s2D", "k026-s2C", "k026-s2B", "k026-s2E"]}
+{"edge_id": "k026-e05", "user_id": "k026", "type": "STATE", "title": "who has the permit", "members": ["k026-s2D", "k026-s2C", "k026-s2B"]}
+{"edge_id": "k026-e06", "user_id": "k026", "type": "EVENT", "title": "messages of the week", "members": ["k026-s2A", "k026-s2D", "k026-s2C", "k026-s2F", "k026-s2B", "k026-s2G", "k026-s2E"]}
+{"edge_id": "k026-e07", "user_id": "k026", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k026-s3A", "k026-s3C", "k026-s3B", "k026-s3H"]}
+{"edge_id": "k026-e08", "user_id": "k026", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k026-s3E", "k026-s3G", "k026-s3F", "k026-s3D"]}
+{"edge_id": "k026-e09", "user_id": "k026", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k026-s3E", "k026-s3G", "k026-s3F", "k026-s3A", "k026-s3C", "k026-s3B", "k026-s3D"]}
+{"edge_id": "k026-e10", "user_id": "k026", "type": "EVENT", "title": "messages from these weeks", "members": ["k026-s3I", "k026-s3E", "k026-s3G", "k026-s3F", "k026-s3A", "k026-s3C", "k026-s3B", "k026-s3D", "k026-s3H"]}
+{"edge_id": "k026-e11", "user_id": "k026", "type": "STATE", "title": "Percival", "members": ["k026-s4A", "k026-s4D", "k026-s4C", "k026-s4B"]}
+{"edge_id": "k026-e12", "user_id": "k026", "type": "STATE", "title": "Elif", "members": ["k026-s4H", "k026-s4E", "k026-s4G", "k026-s4F"]}
+{"edge_id": "k026-e13", "user_id": "k026", "type": "EVENT", "title": "favours that friends did for me", "members": ["k026-s4A", "k026-s4E"]}
+{"edge_id": "k026-e14", "user_id": "k026", "type": "STATE", "title": "what my friends don't eat", "members": ["k026-s4H", "k026-s4C", "k026-s4B"]}
+{"edge_id": "k026-e15", "user_id": "k026", "type": "EVENT", "title": "home dinner", "members": ["k026-s5D", "k026-s5A", "k026-s5B", "k026-s5C", "k026-s5E", "k026-s5F", "k026-s5G"]}
+{"edge_id": "k026-e16", "user_id": "k026", "type": "STATE", "title": "me", "members": ["k026-s5D", "k026-s5A", "k026-s5F"]}
+{"edge_id": "k026-e17", "user_id": "k026", "type": "STATE", "title": "Theodora", "members": ["k026-s5B", "k026-s5E", "k026-s5G2"]}
+{"edge_id": "k026-e18", "user_id": "k026", "type": "STATE", "title": "Omar", "members": ["k026-s5C", "k026-s5G", "k026-s5C2"]}
+{"edge_id": "k026-e19", "user_id": "k026", "type": "DEPENDENCY", "title": "belongs together", "members": ["k026-s5A", "k026-s5B"]}
+{"edge_id": "k026-e20", "user_id": "k026", "type": "DEPENDENCY", "title": "belongs together", "members": ["k026-s5F", "k026-s5G"]}
+{"edge_id": "k026-e21", "user_id": "k026", "type": "EVENT", "title": "where the suitcase went", "members": ["k026-s6A", "k026-s6B", "k026-s6C"]}
+{"edge_id": "k026-e22", "user_id": "k026", "type": "STATE", "title": "things that were lent or found", "members": ["k026-s6A", "k026-s6D"]}
+{"edge_id": "k026-e23", "user_id": "k026", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k026-s7A", "k026-s7C", "k026-s7B"]}
+{"edge_id": "k026-e24", "user_id": "k026", "type": "EVENT", "title": "the project", "members": ["k026-s7A", "k026-s7E", "k026-s7C", "k026-s7D", "k026-s7B"]}
+{"edge_id": "k026-e25", "user_id": "k026", "type": "INTENT", "title": "dates to remember", "members": ["k026-s7A", "k026-s7C", "k026-s7F", "k026-s7B"]}
+{"edge_id": "k026-e26", "user_id": "k026", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k026-s8B", "k026-s8C", "k026-s8A"]}
+{"edge_id": "k026-e27", "user_id": "k026", "type": "STATE", "title": "rules", "members": ["k026-s8A", "k026-s8E"]}
+{"edge_id": "k026-e28", "user_id": "k026", "type": "EVENT", "title": "the matter", "members": ["k026-s8B", "k026-s8C", "k026-s8A", "k026-s8D", "k026-s8E", "k026-s8F"]}
+{"edge_id": "k026-e29", "user_id": "k026", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k026-s9A", "k026-s9D", "k026-s9B", "k026-s9C"]}
+{"edge_id": "k026-e30", "user_id": "k026", "type": "STATE", "title": "the time was changed", "members": ["k026-s9O", "k026-s9A"]}
+{"edge_id": "k026-e31", "user_id": "k026", "type": "STATE", "title": "how long the way takes", "members": ["k026-s9P", "k026-s9C"]}
+{"edge_id": "k026-e32", "user_id": "k026", "type": "EVENT", "title": "the appointment", "members": ["k026-s9O", "k026-s9A", "k026-s9D", "k026-s9B", "k026-s9F", "k026-s9E", "k026-s9C"]}
+{"edge_id": "k026-e33", "user_id": "k026", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k026-s10D", "k026-s10A", "k026-s10B", "k026-s10C"]}
+{"edge_id": "k026-e34", "user_id": "k026", "type": "STATE", "title": "the halls", "members": ["k026-s10A", "k026-s10C"]}
+{"edge_id": "k026-e35", "user_id": "k026", "type": "EVENT", "title": "flowers", "members": ["k026-s10D", "k026-s10B"]}
+{"edge_id": "k027-e01", "user_id": "k027", "type": "STATE", "title": "Noemi", "members": ["k027-s1A", "k027-s1C", "k027-s1D", "k027-s1B"]}
+{"edge_id": "k027-e02", "user_id": "k027", "type": "STATE", "title": "Sven", "members": ["k027-s1E", "k027-s1H", "k027-s1G", "k027-s1F"]}
+{"edge_id": "k027-e03", "user_id": "k027", "type": "EVENT", "title": "favours that friends did for me", "members": ["k027-s1E", "k027-s1A"]}
+{"edge_id": "k027-e04", "user_id": "k027", "type": "STATE", "title": "what my friends don't eat", "members": ["k027-s1H", "k027-s1C", "k027-s1B"]}
+{"edge_id": "k027-e05", "user_id": "k027", "type": "STATE", "title": "who is busy on which day", "members": ["k027-s2A", "k027-s2B", "k027-s2C", "k027-s2E"]}
+{"edge_id": "k027-e06", "user_id": "k027", "type": "DEPENDENCY", "title": "finding a day for the game night at Oscar's place", "members": ["k027-s2A", "k027-s2B", "k027-s2D", "k027-s2C"]}
+{"edge_id": "k027-e07", "user_id": "k027", "type": "EVENT", "title": "messages from these weeks", "members": ["k027-s2G", "k027-s2A", "k027-s2F", "k027-s2B", "k027-s2D", "k027-s2C", "k027-s2E"]}
+{"edge_id": "k027-e08", "user_id": "k027", "type": "EVENT", "title": "warehouse stock", "members": ["k027-s3A", "k027-s3B", "k027-s3C", "k027-s3D", "k027-s3E", "k027-s3F", "k027-s3G", "k027-s3H"]}
+{"edge_id": "k027-e09", "user_id": "k027", "type": "STATE", "title": "Birgit", "members": ["k027-s3A", "k027-s3E", "k027-s3F"]}
+{"edge_id": "k027-e10", "user_id": "k027", "type": "STATE", "title": "Fiona", "members": ["k027-s3C", "k027-s3G", "k027-s3C2"]}
+{"edge_id": "k027-e11", "user_id": "k027", "type": "STATE", "title": "changed over time", "members": ["k027-s3A", "k027-s3B", "k027-s3C"]}
+{"edge_id": "k027-e12", "user_id": "k027", "type": "DEPENDENCY", "title": "belongs together", "members": ["k027-s3A", "k027-s3B", "k027-s3C", "k027-s3F"]}
+{"edge_id": "k027-e13", "user_id": "k027", "type": "DEPENDENCY", "title": "belongs together", "members": ["k027-s3C", "k027-s3G"]}
+{"edge_id": "k027-e14", "user_id": "k027", "type": "DEPENDENCY", "title": "keeping the dog in the garden", "members": ["k027-s4B", "k027-s4A", "k027-s4C", "k027-s4D"]}
+{"edge_id": "k027-e15", "user_id": "k027", "type": "STATE", "title": "Biscuit", "members": ["k027-s4B", "k027-s4F"]}
+{"edge_id": "k027-e16", "user_id": "k027", "type": "EVENT", "title": "the storm", "members": ["k027-s4C", "k027-s4E", "k027-s4D"]}
+{"edge_id": "k027-e17", "user_id": "k027", "type": "INTENT", "title": "what my aunt likes and doesn't like", "members": ["k027-s5B", "k027-s5A", "k027-s5C"]}
+{"edge_id": "k027-e18", "user_id": "k027", "type": "STATE", "title": "my aunt", "members": ["k027-s5B", "k027-s5D", "k027-s5A", "k027-s5C"]}
+{"edge_id": "k027-e19", "user_id": "k027", "type": "STATE", "title": "Dad", "members": ["k027-s5F", "k027-s5E", "k027-s5G"]}
+{"edge_id": "k027-e20", "user_id": "k027", "type": "STATE", "title": "health in the family", "members": ["k027-s5D", "k027-s5G"]}
+{"edge_id": "k027-e21", "user_id": "k027", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k027-s6A", "k027-s6B", "k027-s6C", "k027-s6D", "k027-s6F"]}
+{"edge_id": "k027-e22", "user_id": "k027", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k027-s6B", "k027-s6C", "k027-s6D", "k027-s6F", "k027-s6G", "k027-s6H"]}
+{"edge_id": "k027-e23", "user_id": "k027", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k027-s7C", "k027-s7B", "k027-s7H", "k027-s7A"]}
+{"edge_id": "k027-e24", "user_id": "k027", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k027-s7F", "k027-s7D", "k027-s7E", "k027-s7G"]}
+{"edge_id": "k027-e25", "user_id": "k027", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k027-s7F", "k027-s7C", "k027-s7D", "k027-s7B", "k027-s7E", "k027-s7G", "k027-s7A"]}
+{"edge_id": "k027-e26", "user_id": "k027", "type": "EVENT", "title": "messages from these weeks", "members": ["k027-s7F", "k027-s7I", "k027-s7C", "k027-s7D", "k027-s7B", "k027-s7E", "k027-s7H", "k027-s7G", "k027-s7A"]}
+{"edge_id": "k027-e27", "user_id": "k027", "type": "EVENT", "title": "my plants", "members": ["k027-s8D", "k027-s8B", "k027-s8A", "k027-s8C"]}
+{"edge_id": "k027-e28", "user_id": "k027", "type": "EVENT", "title": "everything about plants", "members": ["k027-s8D", "k027-s8B", "k027-s8A", "k027-s8C", "k027-s8G", "k027-s8H", "k027-s8F"]}
+{"edge_id": "k027-e29", "user_id": "k027", "type": "INTENT", "title": "plans", "members": ["k027-s8H", "k027-s8F"]}
+{"edge_id": "k027-e30", "user_id": "k027", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k027-s9A", "k027-s9B", "k027-s9C", "k027-s9D", "k027-s9E"]}
+{"edge_id": "k027-e31", "user_id": "k027", "type": "STATE", "title": "who has the permit", "members": ["k027-s9B", "k027-s9C", "k027-s9D"]}
+{"edge_id": "k027-e32", "user_id": "k027", "type": "EVENT", "title": "messages of the week", "members": ["k027-s9A", "k027-s9B", "k027-s9C", "k027-s9G", "k027-s9D", "k027-s9E", "k027-s9F"]}
+{"edge_id": "k027-e33", "user_id": "k027", "type": "EVENT", "title": "house plants", "members": ["k027-s10A", "k027-s10B", "k027-s10C", "k027-s10H", "k027-s10D", "k027-s10I", "k027-s10E", "k027-s10F", "k027-s10G"]}
+{"edge_id": "k027-e34", "user_id": "k027", "type": "STATE", "title": "me", "members": ["k027-s10A", "k027-s10C", "k027-s10D", "k027-s10E", "k027-s10D2", "k027-s10G", "k027-s10G2"]}
+{"edge_id": "k027-e35", "user_id": "k027", "type": "DEPENDENCY", "title": "belongs together", "members": ["k027-s10B", "k027-s10C", "k027-s10D", "k027-s10I"]}
+{"edge_id": "k027-e36", "user_id": "k027", "type": "STATE", "title": "changed over time", "members": ["k027-s10A", "k027-s10G"]}
+{"edge_id": "k028-e01", "user_id": "k028", "type": "EVENT", "title": "money in and out of the wedding budget", "members": ["k028-s1A", "k028-s1B", "k028-s1C", "k028-s1D", "k028-s1F"]}
+{"edge_id": "k028-e02", "user_id": "k028", "type": "EVENT", "title": "spending around the wedding budget", "members": ["k028-s1B", "k028-s1C", "k028-s1D", "k028-s1F", "k028-s1G", "k028-s1H"]}
+{"edge_id": "k028-e03", "user_id": "k028", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k028-s2B", "k028-s2A", "k028-s2C"]}
+{"edge_id": "k028-e04", "user_id": "k028", "type": "EVENT", "title": "the project", "members": ["k028-s2E", "k028-s2D", "k028-s2B", "k028-s2A", "k028-s2C"]}
+{"edge_id": "k028-e05", "user_id": "k028", "type": "INTENT", "title": "dates to remember", "members": ["k028-s2F", "k028-s2B", "k028-s2A", "k028-s2C"]}
+{"edge_id": "k028-e06", "user_id": "k028", "type": "EVENT", "title": "home dinner", "members": ["k028-s3D", "k028-s3A", "k028-s3B", "k028-s3C", "k028-s3E", "k028-s3F", "k028-s3G"]}
+{"edge_id": "k028-e07", "user_id": "k028", "type": "STATE", "title": "me", "members": ["k028-s3D", "k028-s3A", "k028-s3F"]}
+{"edge_id": "k028-e08", "user_id": "k028", "type": "STATE", "title": "Danika", "members": ["k028-s3B", "k028-s3E", "k028-s3G2"]}
+{"edge_id": "k028-e09", "user_id": "k028", "type": "STATE", "title": "Bastien", "members": ["k028-s3C", "k028-s3G", "k028-s3C2"]}
+{"edge_id": "k028-e10", "user_id": "k028", "type": "DEPENDENCY", "title": "belongs together", "members": ["k028-s3A", "k028-s3B"]}
+{"edge_id": "k028-e11", "user_id": "k028", "type": "DEPENDENCY", "title": "belongs together", "members": ["k028-s3F", "k028-s3G"]}
+{"edge_id": "k028-e12", "user_id": "k028", "type": "EVENT", "title": "toddler routine", "members": ["k028-s4A", "k028-s4B", "k028-s4C", "k028-s4D", "k028-s4E", "k028-s4F", "k028-s4G"]}
+{"edge_id": "k028-e13", "user_id": "k028", "type": "STATE", "title": "me", "members": ["k028-s4A", "k028-s4B", "k028-s4E", "k028-s4B2", "k028-s4F", "k028-s4A2"]}
+{"edge_id": "k028-e14", "user_id": "k028", "type": "STATE", "title": "Ulla", "members": ["k028-s4C", "k028-s4D", "k028-s4G"]}
+{"edge_id": "k028-e15", "user_id": "k028", "type": "DEPENDENCY", "title": "belongs together", "members": ["k028-s4B", "k028-s4C"]}
+{"edge_id": "k028-e16", "user_id": "k028", "type": "DEPENDENCY", "title": "belongs together", "members": ["k028-s4A", "k028-s4D"]}
+{"edge_id": "k028-e17", "user_id": "k028", "type": "STATE", "title": "who is busy on which day", "members": ["k028-s5O", "k028-s5E", "k028-s5C", "k028-s5B", "k028-s5A"]}
+{"edge_id": "k028-e18", "user_id": "k028", "type": "DEPENDENCY", "title": "finding a day for the dinner at Harbour Table", "members": ["k028-s5C", "k028-s5B", "k028-s5A", "k028-s5D"]}
+{"edge_id": "k028-e19", "user_id": "k028", "type": "STATE", "title": "a fixed date that has moved", "members": ["k028-s5O", "k028-s5A"]}
+{"edge_id": "k028-e20", "user_id": "k028", "type": "EVENT", "title": "messages from these weeks", "members": ["k028-s5E", "k028-s5C", "k028-s5B", "k028-s5A", "k028-s5F", "k028-s5D", "k028-s5G"]}
+{"edge_id": "k028-e21", "user_id": "k028", "type": "DEPENDENCY", "title": "a time for the client call", "members": ["k028-s6A", "k028-s6B", "k028-s6C", "k028-s6D"]}
+{"edge_id": "k028-e22", "user_id": "k028", "type": "STATE", "title": "where everybody is", "members": ["k028-s6A", "k028-s6C"]}
+{"edge_id": "k028-e23", "user_id": "k028", "type": "INTENT", "title": "the new prices", "members": ["k028-s6D", "k028-s6F"]}
+{"edge_id": "k028-e24", "user_id": "k028", "type": "INTENT", "title": "what my old teacher likes and doesn't like", "members": ["k028-s7B", "k028-s7C", "k028-s7A"]}
+{"edge_id": "k028-e25", "user_id": "k028", "type": "STATE", "title": "my old teacher", "members": ["k028-s7B", "k028-s7D", "k028-s7C", "k028-s7A"]}
+{"edge_id": "k028-e26", "user_id": "k028", "type": "STATE", "title": "Dad", "members": ["k028-s7E", "k028-s7F", "k028-s7G"]}
+{"edge_id": "k028-e27", "user_id": "k028", "type": "STATE", "title": "health in the family", "members": ["k028-s7D", "k028-s7G"]}
+{"edge_id": "k028-e28", "user_id": "k028", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k028-s8B", "k028-s8A", "k028-s8C"]}
+{"edge_id": "k028-e29", "user_id": "k028", "type": "STATE", "title": "rules", "members": ["k028-s8A", "k028-s8E"]}
+{"edge_id": "k028-e30", "user_id": "k028", "type": "EVENT", "title": "the matter", "members": ["k028-s8B", "k028-s8A", "k028-s8D", "k028-s8F", "k028-s8E", "k028-s8C"]}
+{"edge_id": "k028-e31", "user_id": "k028", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k028-s9A", "k028-s9C", "k028-s9B", "k028-s9D", "k028-s9E"]}
+{"edge_id": "k028-e32", "user_id": "k028", "type": "STATE", "title": "who has the permit", "members": ["k028-s9C", "k028-s9B", "k028-s9D"]}
+{"edge_id": "k028-e33", "user_id": "k028", "type": "EVENT", "title": "messages of the week", "members": ["k028-s9A", "k028-s9C", "k028-s9B", "k028-s9F", "k028-s9D", "k028-s9G", "k028-s9E"]}
+{"edge_id": "k028-e34", "user_id": "k028", "type": "EVENT", "title": "my plants", "members": ["k028-s10B", "k028-s10D", "k028-s10C", "k028-s10A"]}
+{"edge_id": "k028-e35", "user_id": "k028", "type": "EVENT", "title": "everything about plants", "members": ["k028-s10H", "k028-s10F", "k028-s10B", "k028-s10D", "k028-s10C", "k028-s10G", "k028-s10A"]}
+{"edge_id": "k028-e36", "user_id": "k028", "type": "INTENT", "title": "plans", "members": ["k028-s10H", "k028-s10F"]}
+{"edge_id": "k029-e01", "user_id": "k029", "type": "STATE", "title": "Ingrid", "members": ["k029-s1D", "k029-s1A", "k029-s1B", "k029-s1C"]}
+{"edge_id": "k029-e02", "user_id": "k029", "type": "STATE", "title": "Nora", "members": ["k029-s1H", "k029-s1G", "k029-s1E", "k029-s1F"]}
+{"edge_id": "k029-e03", "user_id": "k029", "type": "EVENT", "title": "favours that friends did for me", "members": ["k029-s1E", "k029-s1A"]}
+{"edge_id": "k029-e04", "user_id": "k029", "type": "STATE", "title": "what my friends don't eat", "members": ["k029-s1H", "k029-s1B", "k029-s1C"]}
+{"edge_id": "k029-e05", "user_id": "k029", "type": "EVENT", "title": "where the tent went", "members": ["k029-s2A", "k029-s2B", "k029-s2C"]}
+{"edge_id": "k029-e06", "user_id": "k029", "type": "STATE", "title": "things that were lent or found", "members": ["k029-s2A", "k029-s2D"]}
+{"edge_id": "k029-e07", "user_id": "k029", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k029-s3C", "k029-s3A", "k029-s3B"]}
+{"edge_id": "k029-e08", "user_id": "k029", "type": "STATE", "title": "the time was changed", "members": ["k029-s3O", "k029-s3A"]}
+{"edge_id": "k029-e09", "user_id": "k029", "type": "STATE", "title": "how long the way takes", "members": ["k029-s3P", "k029-s3C"]}
+{"edge_id": "k029-e10", "user_id": "k029", "type": "EVENT", "title": "the appointment", "members": ["k029-s3O", "k029-s3E", "k029-s3C", "k029-s3A", "k029-s3F", "k029-s3B"]}
+{"edge_id": "k029-e11", "user_id": "k029", "type": "DEPENDENCY", "title": "storing the flowers", "members": ["k029-s4D", "k029-s4A", "k029-s4B", "k029-s4C"]}
+{"edge_id": "k029-e12", "user_id": "k029", "type": "STATE", "title": "the halls", "members": ["k029-s4A", "k029-s4C"]}
+{"edge_id": "k029-e13", "user_id": "k029", "type": "EVENT", "title": "flowers", "members": ["k029-s4D", "k029-s4B"]}
+{"edge_id": "k029-e14", "user_id": "k029", "type": "EVENT", "title": "my museums", "members": ["k029-s5C", "k029-s5D", "k029-s5E", "k029-s5B", "k029-s5A"]}
+{"edge_id": "k029-e15", "user_id": "k029", "type": "EVENT", "title": "everything about museums", "members": ["k029-s5C", "k029-s5D", "k029-s5G", "k029-s5F", "k029-s5E", "k029-s5B", "k029-s5A", "k029-s5H"]}
+{"edge_id": "k029-e16", "user_id": "k029", "type": "INTENT", "title": "plans", "members": ["k029-s5F", "k029-s5H"]}
+{"edge_id": "k029-e17", "user_id": "k029", "type": "EVENT", "title": "money in and out of the class fund", "members": ["k029-s6A", "k029-s6B", "k029-s6C", "k029-s6F"]}
+{"edge_id": "k029-e18", "user_id": "k029", "type": "EVENT", "title": "spending around the class fund", "members": ["k029-s6B", "k029-s6C", "k029-s6F", "k029-s6G", "k029-s6H"]}
+{"edge_id": "k029-e19", "user_id": "k029", "type": "EVENT", "title": "cinema night", "members": ["k029-s7F", "k029-s7A", "k029-s7B", "k029-s7C", "k029-s7D", "k029-s7E"]}
+{"edge_id": "k029-e20", "user_id": "k029", "type": "STATE", "title": "me", "members": ["k029-s7F", "k029-s7B", "k029-s7F2"]}
+{"edge_id": "k029-e21", "user_id": "k029", "type": "STATE", "title": "Katya", "members": ["k029-s7C", "k029-s7D", "k029-s7C2"]}
+{"edge_id": "k029-e22", "user_id": "k029", "type": "DEPENDENCY", "title": "belongs together", "members": ["k029-s7A", "k029-s7E"]}
+{"edge_id": "k029-e23", "user_id": "k029", "type": "DEPENDENCY", "title": "belongs together", "members": ["k029-s7B", "k029-s7C"]}
+{"edge_id": "k029-e24", "user_id": "k029", "type": "STATE", "title": "who is busy on which day", "members": ["k029-s8C", "k029-s8E", "k029-s8A", "k029-s8B"]}
+{"edge_id": "k029-e25", "user_id": "k029", "type": "DEPENDENCY", "title": "finding a day for our meeting in the big room", "members": ["k029-s8C", "k029-s8A", "k029-s8B", "k029-s8D"]}
+{"edge_id": "k029-e26", "user_id": "k029", "type": "EVENT", "title": "messages from these weeks", "members": ["k029-s8C", "k029-s8E", "k029-s8F", "k029-s8A", "k029-s8B", "k029-s8D", "k029-s8G"]}
+{"edge_id": "k029-e27", "user_id": "k029", "type": "INTENT", "title": "what my aunt likes and doesn't like", "members": ["k029-s9A", "k029-s9C", "k029-s9B"]}
+{"edge_id": "k029-e28", "user_id": "k029", "type": "STATE", "title": "my aunt", "members": ["k029-s9A", "k029-s9D", "k029-s9C", "k029-s9B"]}
+{"edge_id": "k029-e29", "user_id": "k029", "type": "STATE", "title": "my grandfather", "members": ["k029-s9F", "k029-s9E", "k029-s9G"]}
+{"edge_id": "k029-e30", "user_id": "k029", "type": "STATE", "title": "health in the family", "members": ["k029-s9D", "k029-s9G"]}
+{"edge_id": "k029-e31", "user_id": "k029", "type": "EVENT", "title": "kids party", "members": ["k029-s10A", "k029-s10B", "k029-s10C", "k029-s10H", "k029-s10D", "k029-s10E", "k029-s10F", "k029-s10G", "k029-s10I"]}
+{"edge_id": "k029-e32", "user_id": "k029", "type": "STATE", "title": "me", "members": ["k029-s10A", "k029-s10C", "k029-s10E", "k029-s10C2", "k029-s10F", "k029-s10E2", "k029-s10G"]}
+{"edge_id": "k029-e33", "user_id": "k029", "type": "DEPENDENCY", "title": "belongs together", "members": ["k029-s10C", "k029-s10H"]}
+{"edge_id": "k029-e34", "user_id": "k029", "type": "DEPENDENCY", "title": "belongs together", "members": ["k029-s10A", "k029-s10B", "k029-s10F"]}
+{"edge_id": "k030-e01", "user_id": "k030", "type": "EVENT", "title": "outage review", "members": ["k030-s1A", "k030-s1B", "k030-s1C", "k030-s1D", "k030-s1E", "k030-s1F", "k030-s1G", "k030-s1H"]}
+{"edge_id": "k030-e02", "user_id": "k030", "type": "STATE", "title": "Amara", "members": ["k030-s1B", "k030-s1E", "k030-s1B2", "k030-s1H", "k030-s1H2"]}
+{"edge_id": "k030-e03", "user_id": "k030", "type": "DEPENDENCY", "title": "belongs together", "members": ["k030-s1E", "k030-s1H"]}
+{"edge_id": "k030-e04", "user_id": "k030", "type": "DEPENDENCY", "title": "belongs together", "members": ["k030-s1F", "k030-s1G"]}
+{"edge_id": "k030-e05", "user_id": "k030", "type": "EVENT", "title": "where the sleeping bag went", "members": ["k030-s2A", "k030-s2B", "k030-s2C"]}
+{"edge_id": "k030-e06", "user_id": "k030", "type": "STATE", "title": "things that were lent or found", "members": ["k030-s2A", "k030-s2D"]}
+{"edge_id": "k030-e07", "user_id": "k030", "type": "DEPENDENCY", "title": "a rule and the case it applies to", "members": ["k030-s3B", "k030-s3A", "k030-s3C"]}
+{"edge_id": "k030-e08", "user_id": "k030", "type": "STATE", "title": "rules", "members": ["k030-s3A", "k030-s3E"]}
+{"edge_id": "k030-e09", "user_id": "k030", "type": "EVENT", "title": "the matter", "members": ["k030-s3B", "k030-s3A", "k030-s3E", "k030-s3D", "k030-s3F", "k030-s3C"]}
+{"edge_id": "k030-e10", "user_id": "k030", "type": "EVENT", "title": "wedding toast", "members": ["k030-s4A", "k030-s4B", "k030-s4C", "k030-s4H", "k030-s4D", "k030-s4I", "k030-s4E", "k030-s4F", "k030-s4G"]}
+{"edge_id": "k030-e11", "user_id": "k030", "type": "STATE", "title": "me", "members": ["k030-s4A", "k030-s4C", "k030-s4C2", "k030-s4D", "k030-s4E", "k030-s4E2", "k030-s4G"]}
+{"edge_id": "k030-e12", "user_id": "k030", "type": "DEPENDENCY", "title": "what has to happen before we can treat the first patient in the trial", "members": ["k030-s5A", "k030-s5B", "k030-s5C"]}
+{"edge_id": "k030-e13", "user_id": "k030", "type": "EVENT", "title": "the project", "members": ["k030-s5A", "k030-s5D", "k030-s5E", "k030-s5B", "k030-s5C"]}
+{"edge_id": "k030-e14", "user_id": "k030", "type": "INTENT", "title": "dates to remember", "members": ["k030-s5A", "k030-s5F", "k030-s5B", "k030-s5C"]}
+{"edge_id": "k030-e15", "user_id": "k030", "type": "STATE", "title": "who is busy on which day", "members": ["k030-s6C", "k030-s6A", "k030-s6B", "k030-s6E"]}
+{"edge_id": "k030-e16", "user_id": "k030", "type": "DEPENDENCY", "title": "finding a day for the dinner at The Fig Tree", "members": ["k030-s6D", "k030-s6C", "k030-s6A", "k030-s6B"]}
+{"edge_id": "k030-e17", "user_id": "k030", "type": "EVENT", "title": "messages from these weeks", "members": ["k030-s6D", "k030-s6F", "k030-s6C", "k030-s6A", "k030-s6G", "k030-s6B", "k030-s6E"]}
+{"edge_id": "k030-e18", "user_id": "k030", "type": "STATE", "title": "what everybody needs at the moment", "members": ["k030-s7A", "k030-s7H", "k030-s7B", "k030-s7C"]}
+{"edge_id": "k030-e19", "user_id": "k030", "type": "EVENT", "title": "restaurants that were mentioned", "members": ["k030-s7E", "k030-s7G", "k030-s7F", "k030-s7D"]}
+{"edge_id": "k030-e20", "user_id": "k030", "type": "DEPENDENCY", "title": "a restaurant that suits everybody", "members": ["k030-s7E", "k030-s7A", "k030-s7G", "k030-s7F", "k030-s7B", "k030-s7D", "k030-s7C"]}
+{"edge_id": "k030-e21", "user_id": "k030", "type": "EVENT", "title": "messages from these weeks", "members": ["k030-s7E", "k030-s7I", "k030-s7A", "k030-s7H", "k030-s7G", "k030-s7F", "k030-s7B", "k030-s7D", "k030-s7C"]}
+{"edge_id": "k030-e22", "user_id": "k030", "type": "DEPENDENCY", "title": "getting there on time", "members": ["k030-s8C", "k030-s8B", "k030-s8A"]}
+{"edge_id": "k030-e23", "user_id": "k030", "type": "STATE", "title": "the time was changed", "members": ["k030-s8O", "k030-s8A"]}
+{"edge_id": "k030-e24", "user_id": "k030", "type": "STATE", "title": "how long the way takes", "members": ["k030-s8P", "k030-s8C"]}
+{"edge_id": "k030-e25", "user_id": "k030", "type": "EVENT", "title": "the appointment", "members": ["k030-s8O", "k030-s8E", "k030-s8C", "k030-s8F", "k030-s8B", "k030-s8A"]}
+{"edge_id": "k030-e26", "user_id": "k030", "type": "DEPENDENCY", "title": "who is able and allowed to do it", "members": ["k030-s9A", "k030-s9C", "k030-s9E", "k030-s9B", "k030-s9D"]}
+{"edge_id": "k030-e27", "user_id": "k030", "type": "STATE", "title": "who has the permit", "members": ["k030-s9C", "k030-s9B", "k030-s9D"]}
+{"edge_id": "k030-e28", "user_id": "k030", "type": "EVENT", "title": "messages of the week", "members": ["k030-s9A", "k030-s9C", "k030-s9F", "k030-s9E", "k030-s9G", "k030-s9B", "k030-s9D"]}
+{"edge_id": "k030-e29", "user_id": "k030", "type": "DEPENDENCY", "title": "getting into the country", "members": ["k030-s10B", "k030-s10A", "k030-s10C", "k030-s10D"]}
+{"edge_id": "k030-e30", "user_id": "k030", "type": "INTENT", "title": "preparing the trip", "members": ["k030-s10A", "k030-s10F", "k030-s10E"]}
+{"edge_id": "k030-e31", "user_id": "k030", "type": "STATE", "title": "the passport", "members": ["k030-s10B", "k030-s10D"]}

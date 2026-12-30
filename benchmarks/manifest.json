@@ -1,0 +1,110 @@
+{
+  "status": "final",
+  "encoding": "UTF-8",
+  "datasets": {
+    "locomo_plus_act": {
+      "questions": 2387,
+      "histories": 18,
+      "messages": 5817,
+      "non_null_answers": 2070,
+      "rubric_only": 317,
+      "evidence_links": 3462,
+      "categories": {
+        "adversarial": 387,
+        "cognitive": 597,
+        "commonsense": 99,
+        "multi-hop": 266,
+        "single-hop": 755,
+        "temporal": 283
+      },
+      "questions_sha256": "8a7e9009b0c2c75f4c8d6322496ba1a71afe9dcebfd73a23d5f73d2ec767a78a",
+      "contexts_sha256": "ece594df4f8485181b3a11e86cf4f15bc26c987026f851f860c45eae4a32f465",
+      "parts": [
+        {
+          "path": "contexts/locomo_plus_act/part-001.jsonl",
+          "bytes": 1344383,
+          "sha256": "ece594df4f8485181b3a11e86cf4f15bc26c987026f851f860c45eae4a32f465",
+          "histories": 18
+        }
+      ],
+      "references_sha256": "eaa771e65505cb79e2fabe6acbac1a30d44f1bc42b45d96945eec0cf35ef8643",
+      "inputs_sha256": "ca851c6873b953dcd86e9a636716ba54e4b05190077eb7258402c692535bb733"
+    },
+    "evermembench_act": {
+      "questions": 2400,
+      "histories": 5,
+      "messages": 41960,
+      "non_null_answers": 2400,
+      "rubric_only": 0,
+      "evidence_links": 58387,
+      "categories": {
+        "multiple-choice": 1638,
+        "open-ended": 762
+      },
+      "questions_sha256": "b87873b045ed9479d2077655b29349ac0116e762041cfabbbae0a5676ad90d46",
+      "contexts_sha256": "18a2762b5746652bc52a60d2d0bd29a830f7164b4388dcb1f3f23986f1a2ee0b",
+      "parts": [
+        {
+          "path": "contexts/evermembench_act/part-001.jsonl",
+          "bytes": 15260178,
+          "sha256": "18a2762b5746652bc52a60d2d0bd29a830f7164b4388dcb1f3f23986f1a2ee0b",
+          "histories": 5
+        }
+      ],
+      "references_sha256": "8698d7dfa93bdb59338f37ee768587f1f3e8d0a97c843b148fd9d4624c91aa8f",
+      "inputs_sha256": "242f2b2ea954d5306764c31ffcd2e83326492cadd0697ef7a7733a3e0d882cfc"
+    },
+    "longmemeval_act": {
+      "questions": 500,
+      "histories": 500,
+      "messages": 220313,
+      "non_null_answers": 500,
+      "rubric_only": 0,
+      "evidence_links": 873,
+      "categories": {
+        "knowledge-update": 78,
+        "multi-session": 133,
+        "single-session-assistant": 56,
+        "single-session-preference": 30,
+        "single-session-user": 70,
+        "temporal-reasoning": 133
+      },
+      "questions_sha256": "086232863bb6d4afcb3f140dade4e40e61534bc9d2a23a9d5b3c9de082afdeb1",
+      "contexts_sha256": "3ea969e0628cbe5ff4d662d0b43e8a5b3c34b678ddc0b6a31447276cf57b35b1",
+      "parts": [
+        {
+          "path": "contexts/longmemeval_act/part-001.jsonl",
+          "bytes": 43606688,
+          "sha256": "cc30682064f8be04e346437864635562adb130b8cede550ec7f8c59b6befb3bc",
+          "histories": 101
+        },
+        {
+          "path": "contexts/longmemeval_act/part-002.jsonl",
+          "bytes": 43953501,
+          "sha256": "c323410cba9ca042076638fae95f542279edeba9aaaefc4e26628e5956cb4691",
+          "histories": 94
+        },
+        {
+          "path": "contexts/longmemeval_act/part-003.jsonl",
+          "bytes": 43558563,
+          "sha256": "4c2903e92453b94714a8415f8ee063302b10a01b4493712f1e6c854ac0240388",
+          "histories": 103
+        },
+        {
+          "path": "contexts/longmemeval_act/part-004.jsonl",
+          "bytes": 43672647,
+          "sha256": "e28c9f17344e18024b420a3b623b798a5a1d1a820971eeae1410036b3b2ec845",
+          "histories": 97
+        },
+        {
+          "path": "contexts/longmemeval_act/part-005.jsonl",
+          "bytes": 46437507,
+          "sha256": "4cc37de9f10855a7851885de552775faff692d4c94e64cfffc6c6a6f0f12814c",
+          "histories": 105
+        }
+      ],
+      "references_sha256": "b393ef474de54d654066dc6c9e7f5946ec10e92d5b723f020c2b885e03357a0c",
+      "inputs_sha256": "7fdf32ce29d6eda7cdeed863adc738c221fb5b087f802ae0479adf86e82143da"
+    }
+  }
+}

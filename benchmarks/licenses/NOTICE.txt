@@ -1,0 +1,20 @@
+Third-party notices
+
+LoCoMo
+Adyasha Maharana, Dong-Ho Lee, Sergey Tulyakov, Mohit Bansal, Francesco Barbieri and Yuwei Fang
+https://github.com/snap-research/locomo
+CC BY-NC 4.0 (LOCOMO.txt)
+Changes include filtering histories, inserting cues and normalizing messages, categories and evidence references.
+
+LoCoMo-Plus
+https://github.com/xjtuleeyf/Locomo-Plus
+No additional license is granted for third-party material.
+
+LongMemEval
+Copyright (c) 2024 Di Wu
+MIT (LONGMEMEVAL.txt)
+
+EverMemBench-Dynamic
+EverMind
+Apache License 2.0 (EVERMEMBENCH.txt)
+Changes include message formatting, evidence mapping, question categories and topic selection.
